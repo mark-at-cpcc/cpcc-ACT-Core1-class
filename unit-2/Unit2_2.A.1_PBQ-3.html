@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Unit 2 &mdash; 2.A.1 PBQ 3: Match the Connector Type | CompTIA A+ Core 1</title>
+    <link rel="stylesheet" href="_design/cpcc-course-design.css">
+    <link rel="stylesheet" href="_design/cpcc-engine.css">
+    <script src="_design/cpcc-course-design.js" defer></script>
+    <style>
+        /* Page-level figure styles, carried from the Core 1 page (Style Rule: documented exception) */
+        .pbq-container { border-radius: var(--radius-lg); overflow: hidden; border: 2px solid var(--primary-main); margin: var(--space-lg) 0; -webkit-user-select: none; user-select: none; }
+        .pbq-header { display: flex; align-items: center; padding: 0.875rem 1.5rem; border-bottom: 2px solid var(--primary-main); background: var(--primary-pale); gap: 1rem; }
+        .header-btn { font-family: var(--font-heading), sans-serif; font-weight: 700; font-size: 0.8125rem; background: var(--primary-dark); color: var(--white); border: none; padding: 0.5rem 1.125rem; border-radius: var(--radius-md); cursor: pointer; transition: background 0.2s, transform 0.1s; white-space: nowrap; letter-spacing: 0.5px; flex-shrink: 0; }
+        .header-btn:hover { background: #333333; transform: translateY(-1px); }
+        .header-btn:active { transform: translateY(0); }
+        .pbq-title { font-family: var(--font-heading), sans-serif; font-size: 1.1875rem; font-weight: 700; color: var(--text-black); flex: 1; text-align: center; }
+        .pbq-body { padding: 1.5rem; background: var(--white); }
+        .instruction { font-size: 1.0625rem; color: var(--text-black); text-align: center; margin-bottom: 1.5rem; line-height: 1.5; }
+        .columns { display: flex; gap: 1.25rem; align-items: stretch; }
+        .col-flow { flex: 1.1; min-width: 0; display: flex; flex-direction: column; }
+        .col-images { flex: 1.3; min-width: 0; display: flex; flex-direction: column; }
+        .col-label { font-family: var(--font-heading), sans-serif; font-size: 0.75rem; font-weight: 700; color: var(--neutral-500); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 0.75rem; text-align: center; }
+        .flow-list { display: flex; flex-direction: column; align-items: stretch; gap: 0.5rem; flex: 1; }
+        .image-list { display: flex; flex-direction: column; gap: 0.5rem; flex: 1; }
+        .image-cell { height: var(--tile-h); border: 2px solid var(--neutral-300); border-radius: var(--radius-md); overflow: hidden; background: var(--white); display: flex; align-items: center; justify-content: center; }
+        .image-cell img { height: 100%; width: 100%; object-fit: contain; }
+        .pool-section { margin-top: 1.5rem; }
+        .pool { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; padding: 0.75rem; border: 2px dashed var(--neutral-300); border-radius: var(--radius-lg); background: var(--neutral-100); transition: background 0.2s, border-color 0.2s; }
+        .pool.drag-over-pool { background: var(--accent-teal-light); border-color: var(--accent-teal); }
+        .pool .tile { width: 100%; }
+        .step-box, .tile { width: var(--tile-w); height: var(--tile-h); max-width: 100%; padding: 0.375rem 0.75rem; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; text-align: center; font-family: var(--font-heading), sans-serif; font-size: 0.8rem; font-weight: 700; line-height: 1.3; position: relative; flex-shrink: 0; }
+        .step-box { width: 100%; }
+        .step-box { background: var(--neutral-100); border: 2px solid var(--neutral-300); color: var(--neutral-500); transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s, transform 0.15s; }
+        .step-box .empty-text { font-weight: 700; opacity: 0.6; font-size: 0.8125rem; }
+        .step-box .slot-letter { display: inline-flex; align-items: center; justify-content: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--primary-main); color: var(--text-black); font-weight: 800; margin-right: 0.5rem; flex-shrink: 0; }
+        .step-box.filled .slot-letter { background: var(--white); color: var(--primary-dark); }
+        .step-box.drag-over { border-color: var(--accent-teal); background: var(--accent-teal-light); box-shadow: 0 0 0 4px rgba(138, 111, 31, 0.15); transform: scale(1.03); }
+        .step-box.filled { background: var(--primary-dark); color: var(--white); border: 2px solid var(--primary-dark); cursor: grab; box-shadow: var(--shadow-sm); }
+        .step-box.filled:hover { box-shadow: var(--shadow-md); transform: translateY(-1px); }
+        .step-box.filled:active { cursor: grabbing; }
+        .step-box.filled.dragging-out { opacity: 0.35; transform: scale(0.96); }
+        .step-box.score-correct { border: 3px solid var(--accent-green) !important; box-shadow: 0 0 0 4px rgba(78,122,81,0.25) !important; }
+        .step-box.score-incorrect { border: 3px solid var(--alert-danger) !important; box-shadow: 0 0 0 4px rgba(161,58,58,0.2) !important; }
+        .step-box.score-empty { border: 3px solid var(--alert-danger) !important; background: var(--alert-danger-bg) !important; }
+        .tile-flash { animation: dropFlash 0.55s ease-out; }
+        .tile { background: var(--primary-dark); color: var(--white); border: 2px solid var(--primary-dark); cursor: grab; -webkit-user-select: none; user-select: none; transition: background 0.2s, transform 0.15s, box-shadow 0.2s; }
+        .tile:hover { background: #333333; transform: translateY(-2px); box-shadow: var(--shadow-md); }
+        .tile:active { cursor: grabbing; transform: scale(0.97); }
+        .tile.dragging { opacity: 0.3; transform: scale(0.95); }
+        .touch-clone { position: fixed !important; z-index: 9999 !important; pointer-events: none !important; opacity: 0.88 !important; transform: scale(1.06) rotate(1.5deg) !important; box-shadow: 0 12px 30px rgba(0,0,0,0.3) !important; width: var(--tile-w) !important; height: var(--tile-h) !important; max-width: 220px !important; }
+        .score-display { font-family: var(--font-heading), sans-serif; font-size: 1rem; font-weight: 700; min-height: 1.5rem; text-align: center; margin-top: 1.25rem; }
+        .score-display .score-perfect { color: var(--accent-green); }
+        .score-display .score-partial { color: var(--alert-warning); }
+        .score-display .score-low { color: var(--alert-danger); }
+        @media (max-width: 768px) { .columns { flex-direction: column; gap: 1.25rem; } }
+        @media (max-width: 768px) { .step-box, .tile { width: 100%; max-width: 340px; font-size: 0.78rem; } }
+        @keyframes dropFlash { 0%{filter:brightness(1)} 20%{filter:brightness(1.4)} 50%{filter:brightness(1.2)} 100%{filter:brightness(1)} }
+    </style>
+</head>
+<body>
+    <div class="course-container">
+<header class="module-header">
+    <div class="module-label">Unit 2 &middot; Storage, Displays, and Peripherals &middot; Section 2.A.1</div>
+    <h1 class="module-title">PBQ 3: Match the Connector Type</h1>
+    <p class="module-subtitle">CompTIA A+ Core 1 - Domains 3.0 and 5.0</p>
+</header>
+        <nav class="toc" id="tocNav">
+            <div class="toc-header">Unit 2 Index</div>
+            <div class="toc-item"><a href="Unit2_2.1_Overview.html">2.1 &mdash; Unit Overview and Schedule</a></div>
+            <div class="toc-item"><a href="Unit2_2.2_Pre-Assessment.html">2.2 &mdash; Unit Pre-Assessment</a></div>
+            <div class="toc-item"><a href="Unit2_2.3_Reading-Assignment.html">2.3 &mdash; Reading Assignment</a></div>
+            <div class="toc-item"><a href="Unit2_2.4_Video-Assignment.html">2.4 &mdash; Video Assignment</a></div>
+            <div class="toc-item"><a href="Unit2_2.5_Content-Review.html">2.5 &mdash; Content Review</a></div>
+            <div class="toc-item"><a href="Unit2_2.6_Labs.html">2.6 &mdash; Classroom/Home Labs</a></div>
+            <div class="toc-item"><a href="Unit2_2.7_Practice-Question.html">2.7 &mdash; Practice Question</a></div>
+            <div class="toc-item"><a href="Unit2_2.8_NETLAB-Labs.html">2.8 &mdash; Online Labs: NETLAB</a></div>
+            <div class="toc-item"><a href="Unit2_2.9_Reflection.html">2.9 &mdash; Reflection Activity</a></div>
+            <div class="toc-item"><a href="Unit2_2.10_Unit-Test.html">2.10 &mdash; Unit Test</a></div>
+            <div class="toc-item"><a href="Unit2_2.11_Ticket-Exercises.html">2.11 &mdash; Unit 2 Ticket Exercises</a></div>
+            <div class="toc-item current" id="tocCurrent">2.A.1 &mdash; PBQ 3: Match the Connector Type</div>
+            <div class="toc-item"><a href="Unit2_2.A.2_PBQ-4.html">2.A.2 &mdash; PBQ 4: Diagnose the Display Issue</a></div>
+            <div class="toc-item"><a href="Unit2_2.A.3_PBQ-5.html">2.A.3 &mdash; PBQ 5: Diagnose the Printer Issue</a></div>
+            <div class="toc-item"><a href="../index.html" data-contents-link>Return to Course Index</a></div>
+        </nav>
+        <div class="content-area">
+<div class="pbq-container"><div class="pbq-header"><button class="header-btn" id="resetBtn">&laquo; RESET</button><h1 class="pbq-title">Match Each Letter to Its Connector</h1><button class="header-btn" id="checkBtn">SCORE &raquo;</button></div><div class="pbq-body"><p class="text-muted" style="text-align:center;">A performance-based question, matching the drag-and-drop format used on the real CompTIA exam.</p><div class="callout callout-info"><div class="callout-title">How This Works</div><div class="callout-content"><p>Seven connector photos are shown in the center column, each labeled A through G. Drag the correct name for each connector from the pool on the right onto its matching lettered slot on the left. Some tiles are decoys — they name a real connector, just not one of the seven pictured. Click <strong>Score</strong> to check your answers, and <strong>Reset</strong> to shuffle and try again.</p></div></div><div class="callout callout-warning"><div class="callout-title">Cable or Port?</div><div class="callout-content"><p>Three of these connector types appear twice below — once as the cable end, once as the port it plugs into. Read each photo closely; a cable and its matching port share a name, but that name still needs the right ending on the tile.</p></div></div><p class="instruction">Drag the correct connector name into each lettered slot.</p><div class="columns"><div class="col-flow"><div class="col-label">Lettered Slots</div><div class="flow-list" id="flowList">
+                                <div class="step-box" id="slot-A" data-position="A"><span class="slot-letter">A</span><span class="empty-text">Drop Here</span></div>
+                                <div class="step-box" id="slot-B" data-position="B"><span class="slot-letter">B</span><span class="empty-text">Drop Here</span></div>
+                                <div class="step-box" id="slot-C" data-position="C"><span class="slot-letter">C</span><span class="empty-text">Drop Here</span></div>
+                                <div class="step-box" id="slot-D" data-position="D"><span class="slot-letter">D</span><span class="empty-text">Drop Here</span></div>
+                                <div class="step-box" id="slot-E" data-position="E"><span class="slot-letter">E</span><span class="empty-text">Drop Here</span></div>
+                                <div class="step-box" id="slot-F" data-position="F"><span class="slot-letter">F</span><span class="empty-text">Drop Here</span></div>
+                                <div class="step-box" id="slot-G" data-position="G"><span class="slot-letter">G</span><span class="empty-text">Drop Here</span></div>
+                            </div></div><div class="col-images"><div class="col-label">Connector Photos</div><div class="image-list"><div class="image-cell"><img src="images/2.A.1_fig-01.jpg" alt="Connector A"></div><div class="image-cell"><img src="images/2.A.1_fig-02.jpg" alt="Connector B"></div><div class="image-cell"><img src="images/2.A.1_fig-03.jpg" alt="Connector C"></div><div class="image-cell"><img src="images/2.A.1_fig-04.jpg" alt="Connector D"></div><div class="image-cell"><img src="images/2.A.1_fig-05.jpg" alt="Connector E"></div><div class="image-cell"><img src="images/2.A.1_fig-06.jpg" alt="Connector F"></div><div class="image-cell"><img src="images/2.A.1_fig-07.jpg" alt="Connector G"></div></div></div></div><div class="pool-section"><div class="col-label">Answer Tiles</div><div class="pool" id="pool"></div></div><div class="score-display" id="scoreDisplay"></div></div></div>
+        </div>
+        <footer class="module-footer">
+            <p class="footer-text">CompTIA A+ Core 1 Training &nbsp;|&nbsp; &copy; 2027 Charlotte Academy of Technology Services &nbsp;|&nbsp; All Rights Reserved - Mark E Turner</p>
+        </footer>
+    </div>
+    <script>
+const ALL_TILES = [
+    { id: 'vga-cable',  text: 'VGA (Cable)' },
+    { id: 'hdmi-cable', text: 'HDMI (Cable)' },
+    { id: 'vga-port',   text: 'VGA (Port)' },
+    { id: 'hdmi-port',  text: 'HDMI (Port)' },
+    { id: 'dvi-cable',  text: 'DVI (Cable)' },
+    { id: 'dp-port',    text: 'DisplayPort (Port)' },
+    { id: 'dp-cable',   text: 'DisplayPort (Cable)' },
+    { id: 'distractor-1', text: 'Thunderbolt' },
+    { id: 'distractor-2', text: 'eSATA' },
+    { id: 'distractor-3', text: 'RJ-45' },
+];
+
+const CORRECT = {
+    A: 'vga-cable', B: 'hdmi-cable', C: 'vga-port',
+    D: 'hdmi-port', E: 'dvi-cable', F: 'dp-port', G: 'dp-cable'
+};
+
+const POSITIONS = ['A','B','C','D','E','F','G'];
+const TOTAL = 7;
+
+let state = { slots:{}, poolOrder:[], isScored:false };
+function initSlots(){ state.slots={}; POSITIONS.forEach(p=>state.slots[p]=null); }
+function shuffle(a){ const b=[...a]; for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];} return b; }
+function tile(id){ return ALL_TILES.find(t=>t.id===id); }
+
+function render(){
+    POSITIONS.forEach(pos=>{
+        const el=document.getElementById(`slot-${pos}`);
+        const tid=state.slots[pos];
+        el.classList.remove('score-correct','score-incorrect','score-empty','dragging-out');
+        if(tid){
+            el.innerHTML=`<span class="slot-letter">${pos}</span><span>${tile(tid).text}</span>`;
+            el.classList.add('filled');
+            el.setAttribute('draggable','true');
+            el.dataset.tileId=tid;
+        }else{
+            el.innerHTML=`<span class="slot-letter">${pos}</span><span class="empty-text">Drop Here</span>`;
+            el.classList.remove('filled');
+            el.removeAttribute('draggable');
+            delete el.dataset.tileId;
+        }
+    });
+
+    const poolEl=document.getElementById('pool');
+    poolEl.innerHTML='';
+    const placed=Object.values(state.slots).filter(Boolean);
+    state.poolOrder.filter(id=>!placed.includes(id)).forEach(id=>{
+        const el=document.createElement('div');
+        el.className='tile';
+        el.textContent=tile(id).text;
+        el.dataset.tileId=id;
+        el.setAttribute('draggable','true');
+        poolEl.appendChild(el);
+    });
+
+    if(!state.isScored){
+        POSITIONS.forEach(p=>{
+            document.getElementById(`slot-${p}`).classList.remove('score-correct','score-incorrect','score-empty');
+        });
+        document.getElementById('scoreDisplay').innerHTML='';
+    }
+}
+
+function flash(pos){
+    const el=document.getElementById(`slot-${pos}`);
+    el.classList.remove('tile-flash');
+    void el.offsetWidth;
+    el.classList.add('tile-flash');
+    setTimeout(()=>el.classList.remove('tile-flash'),600);
+}
+
+function placeTile(tid,target,source){
+    if(source===target)return;
+    const existing=state.slots[target];
+    if(typeof source==='string') state.slots[source]=null;
+    if(existing && typeof source==='string') state.slots[source]=existing;
+    state.slots[target]=tid;
+    state.isScored=false;
+    render();
+    flash(target);
+    if(existing && typeof source==='string') flash(source);
+}
+
+function returnToPool(pos){
+    if(typeof pos==='string'&&state.slots[pos]){
+        state.slots[pos]=null;
+        state.isScored=false;
+        render();
+    }
+}
+
+let drag=null;
+
+function setupDrag(){
+    const poolEl=document.getElementById('pool');
+
+    poolEl.addEventListener('dragstart',e=>{
+        const t=e.target.closest('.tile');
+        if(!t)return;
+        drag={tileId:t.dataset.tileId,source:'pool'};
+        t.classList.add('dragging');
+        e.dataTransfer.effectAllowed='move';
+        e.dataTransfer.setData('text/plain',t.dataset.tileId);
+    });
+    poolEl.addEventListener('dragend',e=>{
+        const t=e.target.closest('.tile');
+        if(t)t.classList.remove('dragging');
+        drag=null;
+    });
+
+    POSITIONS.forEach(pos=>{
+        const slot=document.getElementById(`slot-${pos}`);
+        slot.addEventListener('dragstart',e=>{
+            if(!state.slots[pos]){e.preventDefault();return;}
+            drag={tileId:state.slots[pos],source:pos};
+            slot.classList.add('dragging-out');
+            e.dataTransfer.effectAllowed='move';
+            e.dataTransfer.setData('text/plain',state.slots[pos]);
+        });
+        slot.addEventListener('dragend',()=>{slot.classList.remove('dragging-out');drag=null;});
+        slot.addEventListener('dragover',e=>{if(drag&&drag.source!==pos){e.preventDefault();e.dataTransfer.dropEffect='move';}});
+        slot.addEventListener('dragenter',e=>{if(drag&&drag.source!==pos){e.preventDefault();slot.classList.add('drag-over');}});
+        slot.addEventListener('dragleave',e=>{if(!slot.contains(e.relatedTarget))slot.classList.remove('drag-over');});
+        slot.addEventListener('drop',e=>{
+            e.preventDefault();slot.classList.remove('drag-over');
+            if(!drag||drag.source===pos)return;
+            placeTile(drag.tileId,pos,drag.source);drag=null;
+        });
+    });
+
+    poolEl.addEventListener('dragover',e=>{if(drag&&drag.source!=='pool'){e.preventDefault();e.dataTransfer.dropEffect='move';}});
+    poolEl.addEventListener('dragenter',e=>{if(drag&&drag.source!=='pool'){e.preventDefault();poolEl.classList.add('drag-over-pool');}});
+    poolEl.addEventListener('dragleave',e=>{if(!poolEl.contains(e.relatedTarget))poolEl.classList.remove('drag-over-pool');});
+    poolEl.addEventListener('drop',e=>{
+        e.preventDefault();poolEl.classList.remove('drag-over-pool');
+        if(!drag||drag.source==='pool')return;
+        returnToPool(drag.source);drag=null;
+    });
+}
+
+let ts={active:false,tileId:null,source:null,el:null,clone:null,sx:0,sy:0,moved:false};
+
+function setupTouch(){
+    document.addEventListener('touchstart',e=>{
+        const pt=e.target.closest('.pool .tile');
+        const fs=e.target.closest('.step-box.filled');
+        const tgt=pt||fs;
+        if(!tgt)return;
+        const tid=tgt.dataset.tileId;
+        if(!tid)return;
+        const t=e.touches[0];
+        ts={active:true,tileId:tid,el:tgt,source:pt?'pool':fs.dataset.position,sx:t.clientX,sy:t.clientY,moved:false,clone:null};
+    },{passive:false});
+
+    document.addEventListener('touchmove',e=>{
+        if(!ts.active)return;
+        const t=e.touches[0];
+        if(!ts.moved&&Math.abs(t.clientX-ts.sx)+Math.abs(t.clientY-ts.sy)>8){
+            ts.moved=true;e.preventDefault();
+            const c=document.createElement('div');
+            c.className='tile touch-clone';
+            c.textContent=tile(ts.tileId).text;
+            c.style.left=(t.clientX-110)+'px';
+            c.style.top=(t.clientY-26)+'px';
+            document.body.appendChild(c);
+            ts.clone=c;
+            ts.el.style.opacity='0.25';
+        }
+        if(!ts.moved)return;
+        e.preventDefault();
+        if(ts.clone){ts.clone.style.left=(t.clientX-110)+'px';ts.clone.style.top=(t.clientY-26)+'px';}
+        if(ts.clone)ts.clone.style.display='none';
+        const below=document.elementFromPoint(t.clientX,t.clientY);
+        if(ts.clone)ts.clone.style.display='';
+        document.querySelectorAll('.drag-over').forEach(x=>x.classList.remove('drag-over'));
+        document.getElementById('pool').classList.remove('drag-over-pool');
+        if(below){
+            const dz=below.closest('.step-box');
+            if(dz){const p=dz.dataset.position;if(p!==ts.source)dz.classList.add('drag-over');}
+            if(below.closest('#pool')&&ts.source!=='pool')document.getElementById('pool').classList.add('drag-over-pool');
+        }
+    },{passive:false});
+
+    document.addEventListener('touchend',e=>{
+        if(!ts.active)return;
+        document.querySelectorAll('.drag-over').forEach(x=>x.classList.remove('drag-over'));
+        document.getElementById('pool').classList.remove('drag-over-pool');
+        if(!ts.moved){cleanTouch();return;}
+        const t=e.changedTouches[0];
+        if(ts.clone)ts.clone.style.display='none';
+        const below=document.elementFromPoint(t.clientX,t.clientY);
+        if(ts.clone)ts.clone.style.display='';
+        let done=false;
+        if(below){
+            const dz=below.closest('.step-box');
+            if(dz){const p=dz.dataset.position;if(p!==ts.source){placeTile(ts.tileId,p,ts.source);done=true;}}
+            if(!done&&below.closest('#pool')&&typeof ts.source==='string'){returnToPool(ts.source);done=true;}
+        }
+        if(!done)render();
+        cleanTouch();
+    });
+
+    document.addEventListener('touchcancel',()=>{
+        if(!ts.active)return;
+        document.querySelectorAll('.drag-over').forEach(x=>x.classList.remove('drag-over'));
+        document.getElementById('pool').classList.remove('drag-over-pool');
+        render();cleanTouch();
+    });
+}
+
+function cleanTouch(){
+    if(ts.clone&&ts.clone.parentNode)ts.clone.parentNode.removeChild(ts.clone);
+    if(ts.el)ts.el.style.opacity='';
+    ts={active:false,tileId:null,source:null,el:null,clone:null,sx:0,sy:0,moved:false};
+}
+
+function checkScore(){
+    let correct=0,filled=0;
+    POSITIONS.forEach(pos=>{
+        const el=document.getElementById(`slot-${pos}`);
+        const tid=state.slots[pos];
+        el.classList.remove('score-correct','score-incorrect','score-empty');
+        if(tid){
+            filled++;
+            el.classList.add(tid===CORRECT[pos]?'score-correct':'score-incorrect');
+            if(tid===CORRECT[pos])correct++;
+        }else{
+            el.classList.add('score-empty');
+        }
+    });
+    state.isScored=true;
+    const d=document.getElementById('scoreDisplay');
+    if(correct===TOTAL)d.innerHTML=`<span class="score-perfect">Perfect! ${correct}/${TOTAL} &mdash; outstanding work.</span>`;
+    else if(correct>=5)d.innerHTML=`<span class="score-partial">Score: ${correct}/${TOTAL} &mdash; almost there.</span>`;
+    else if(correct>=3)d.innerHTML=`<span class="score-partial">Score: ${correct}/${TOTAL} &mdash; good effort, keep refining.</span>`;
+    else if(filled>0)d.innerHTML=`<span class="score-low">Score: ${correct}/${TOTAL} &mdash; give it another try.</span>`;
+    else d.innerHTML=`<span class="score-low">Place the tiles first, then check your score.</span>`;
+}
+
+function reset(){
+    initSlots();
+    state.poolOrder=shuffle(ALL_TILES.map(t=>t.id));
+    state.isScored=false;
+    document.getElementById('scoreDisplay').innerHTML='';
+    render();
+}
+
+document.addEventListener('DOMContentLoaded',()=>{
+    initSlots();
+    state.poolOrder=shuffle(ALL_TILES.map(t=>t.id));
+    render();
+    setupDrag();
+    setupTouch();
+    document.getElementById('resetBtn').addEventListener('click',reset);
+    document.getElementById('checkBtn').addEventListener('click',checkScore);
+});
+    </script>
+</body>
+</html>

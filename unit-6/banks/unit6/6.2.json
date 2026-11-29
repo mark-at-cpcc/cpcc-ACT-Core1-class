@@ -1,0 +1,112 @@
+[
+ {
+  "q": "A technician has established a theory of probable cause and tested it, and the test confirmed the theory. What is the next step?",
+  "opts": [
+   "Identify the problem",
+   "Establish a plan of action and implement the solution",
+   "Document findings, actions, and outcomes",
+   "Escalate the ticket to a senior technician"
+  ],
+  "correct": 1,
+  "obj": "5.0 Hardware and Network Troubleshooting"
+ },
+ {
+  "q": "A desktop powers on and the fans spin, but there is no video output and no POST activity. Nothing has changed recently. Which action best isolates the fault first?",
+  "opts": [
+   "Replace the power supply",
+   "Reinstall the operating system",
+   "Update the graphics driver",
+   "Reseat the memory modules"
+  ],
+  "correct": 3,
+  "obj": "5.0 Hardware and Network Troubleshooting"
+ },
+ {
+  "q": "A build requires a storage device with no moving parts that seats directly on the motherboard without a separate data cable. Which form factor fits?",
+  "opts": [
+   "M.2",
+   "2.5-inch SATA",
+   "3.5-inch SATA",
+   "eSATA"
+  ],
+  "correct": 0,
+  "obj": "3.0 Hardware"
+ },
+ {
+  "q": "A dedicated graphics card is being added to an existing desktop. Which power supply specification determines whether the unit can support it?",
+  "opts": [
+   "Efficiency certification",
+   "Form factor",
+   "Wattage",
+   "Modular cabling"
+  ],
+  "correct": 2,
+  "obj": "3.0 Hardware"
+ },
+ {
+  "q": "A workstation reports the address 169.254.14.7 and cannot reach any internal or external resource. What does this most likely indicate?",
+  "opts": [
+   "The gateway is blocking outbound traffic",
+   "A static address was entered incorrectly",
+   "The subnet mask does not match the network",
+   "The host could not reach a DHCP server"
+  ],
+  "correct": 3,
+  "obj": "2.0 Networking"
+ },
+ {
+  "q": "Which port carries encrypted web traffic by default?",
+  "opts": [
+   "443",
+   "80",
+   "22",
+   "25"
+  ],
+  "correct": 0,
+  "obj": "2.0 Networking"
+ },
+ {
+  "q": "A phone charges very slowly and grows warm while doing so. The user recently began using a replacement cable and wall adapter. What is the most likely cause?",
+  "opts": [
+   "The adapter supplies less power than the device expects",
+   "The battery has swollen past tolerance",
+   "The digitizer is drawing additional current",
+   "The cellular radio is locked at full transmit power"
+  ],
+  "correct": 0,
+  "obj": "1.0 Mobile Devices"
+ },
+ {
+  "q": "A company wants to rent server capacity but keep control of the operating system and everything installed on it. Which service model fits?",
+  "opts": [
+   "SaaS",
+   "PaaS",
+   "IaaS",
+   "DaaS"
+  ],
+  "correct": 2,
+  "obj": "4.0 Virtualization and Cloud Computing"
+ },
+ {
+  "q": "A laser printer produces a smear that repeats at the same vertical position on every page. Which component should be checked first?",
+  "opts": [
+   "The paper tray rollers",
+   "The imaging drum",
+   "The network print queue",
+   "The power supply"
+  ],
+  "correct": 1,
+  "obj": "5.0 Hardware and Network Troubleshooting"
+ },
+ {
+  "q": "Users on a single floor of a building lose network access while every other floor continues working normally. Where should troubleshooting begin?",
+  "opts": [
+   "The workstation network adapters",
+   "The service provider circuit",
+   "The switch serving that floor",
+   "The external DNS records"
+  ],
+  "correct": 2,
+  "obj": "5.0 Hardware and Network Troubleshooting"
+ }
+]

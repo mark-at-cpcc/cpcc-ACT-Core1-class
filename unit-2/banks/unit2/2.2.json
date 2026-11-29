@@ -1,0 +1,102 @@
+[
+ {
+  "q": "Which storage interface is generally fastest for a consumer desktop or laptop in 2026?",
+  "opts": [
+   "SATA III",
+   "USB 2.0",
+   "NVMe over PCIe",
+   "Parallel ATA (PATA)"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A drive spins physical platters and uses a moving read/write head. What type of storage device is this?",
+  "opts": [
+   "SSD",
+   "HDD",
+   "NVMe drive",
+   "Optical drive"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which RAID level mirrors data across two drives with no capacity gain, for redundancy only?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 10"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which RAID level stripes data across at least three drives and can survive one drive failure using parity?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "JBOD"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A peripheral that scans a physical document and produces a digital image is a:",
+  "opts": [
+   "Plotter",
+   "Scanner",
+   "Digitizer",
+   "KVM switch"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which connector type is most commonly used today for connecting an external mouse or keyboard?",
+  "opts": [
+   "PS/2",
+   "USB",
+   "Serial (RS-232)",
+   "Parallel (LPT)"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which print technology uses a laser to charge a drum, then fuses toner to paper with heat?",
+  "opts": [
+   "Inkjet",
+   "Thermal",
+   "Laser",
+   "Impact/dot-matrix"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which print technology is commonly used for receipt printers and relies on heat-sensitive paper with no ink or toner?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "3D printing"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A user reports a laptop screen that shows only a dim image, visible in a bright room but not in normal light. What is the most likely failing component?",
+  "opts": [
+   "The GPU",
+   "The backlight or inverter",
+   "The RAM",
+   "The storage drive"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A printed page comes out of a laser printer with a repeating vertical streak at the same spot on every page. What is the most likely cause?",
+  "opts": [
+   "Low paper",
+   "A damaged or worn imaging drum",
+   "Wrong paper size selected",
+   "The network cable is loose"
+  ],
+  "correct": 1
+ }
+]

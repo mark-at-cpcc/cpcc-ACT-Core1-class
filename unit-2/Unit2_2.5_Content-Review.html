@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Unit 2 &mdash; 2.5 Content Review | CompTIA A+ Core 1</title>
+    <link rel="stylesheet" href="_design/cpcc-course-design.css">
+    <link rel="stylesheet" href="_design/cpcc-engine.css">
+    <script src="_design/cpcc-course-design.js" defer></script>
+</head>
+<body>
+    <div class="course-container">
+<header class="module-header">
+    <div class="module-label">Unit 2 &middot; Storage, Displays, and Peripherals &middot; Section 2.5</div>
+    <h1 class="module-title">Content Review</h1>
+    <p class="module-subtitle">CompTIA A+ Core 1 - Domains 3.0 and 5.0</p>
+</header>
+        <nav class="toc" id="tocNav">
+            <div class="toc-header">Unit 2 Index</div>
+            <div class="toc-item"><a href="Unit2_2.1_Overview.html">2.1 &mdash; Unit Overview and Schedule</a></div>
+            <div class="toc-item"><a href="Unit2_2.2_Pre-Assessment.html">2.2 &mdash; Unit Pre-Assessment</a></div>
+            <div class="toc-item"><a href="Unit2_2.3_Reading-Assignment.html">2.3 &mdash; Reading Assignment</a></div>
+            <div class="toc-item"><a href="Unit2_2.4_Video-Assignment.html">2.4 &mdash; Video Assignment</a></div>
+            <div class="toc-item current" id="tocCurrent">2.5 &mdash; Content Review</div>
+            <div class="toc-item"><a href="Unit2_2.6_Labs.html">2.6 &mdash; Classroom/Home Labs</a></div>
+            <div class="toc-item"><a href="Unit2_2.7_Practice-Question.html">2.7 &mdash; Practice Question</a></div>
+            <div class="toc-item"><a href="Unit2_2.8_NETLAB-Labs.html">2.8 &mdash; Online Labs: NETLAB</a></div>
+            <div class="toc-item"><a href="Unit2_2.9_Reflection.html">2.9 &mdash; Reflection Activity</a></div>
+            <div class="toc-item"><a href="Unit2_2.10_Unit-Test.html">2.10 &mdash; Unit Test</a></div>
+            <div class="toc-item"><a href="Unit2_2.11_Ticket-Exercises.html">2.11 &mdash; Unit 2 Ticket Exercises</a></div>
+            <div class="toc-item"><a href="Unit2_2.A.1_PBQ-3.html">2.A.1 &mdash; PBQ 3: Match the Connector Type</a></div>
+            <div class="toc-item"><a href="Unit2_2.A.2_PBQ-4.html">2.A.2 &mdash; PBQ 4: Diagnose the Display Issue</a></div>
+            <div class="toc-item"><a href="Unit2_2.A.3_PBQ-5.html">2.A.3 &mdash; PBQ 5: Diagnose the Printer Issue</a></div>
+            <div class="toc-item"><a href="../index.html" data-contents-link>Return to Course Index</a></div>
+        </nav>
+        <div class="content-area">
+<p class="text-muted">The core concepts for this week, in plain terms, before you go deep in the full chapter reading.</p>
+<div class="tech-box"><div class="callout-title">Technical Overview</div><div class="callout-content"><p>This section walks through the core concepts for Unit 2 before you hit the full chapter reading in 2.3: storage device types and interfaces, RAID, common peripherals and their connectors, and the four major print technologies with a close look at the laser imaging process.</p></div></div>
+<div class="plain-box"><div class="callout-title">In Plain Terms</div><div class="callout-content"><p>Think of this section as the trailer, not the movie. It gives you the shape of the week so the full reading in 2.3 has something to attach to, instead of hitting you cold.</p></div></div>
+<h2>Storage Devices &amp; Interfaces</h2>
+<div class="definition"><div class="definition-term">HDD (Hard Disk Drive)</div><p class="definition-text">Mechanical storage using spinning magnetic platters and a moving read/write head. Slower and more failure-prone than solid-state storage, but cheaper per gigabyte at high capacities.</p></div>
+<div class="definition"><div class="definition-term">SSD (Solid State Drive)</div><p class="definition-text">Storage with no moving parts, built on flash memory chips. Faster, quieter, and more shock-resistant than an HDD.</p></div>
+<div class="definition"><div class="definition-term">NVMe (Non-Volatile Memory Express)</div><p class="definition-text">A protocol that lets an SSD communicate directly over the PCIe bus instead of the older SATA interface, cutting latency dramatically. Most NVMe drives use the M.2 form factor.</p></div>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Interface</th><th>Typical Use</th><th>Relative Speed</th></tr></thead>
+                    <tbody>
+                        <tr><td>SATA III</td><td>HDDs, budget SSDs</td><td>Up to ~600 MB/s</td></tr>
+                        <tr><td>NVMe (PCIe)</td><td>High-performance SSDs</td><td>2,000&ndash;7,000+ MB/s</td></tr>
+                        <tr><td>USB 3.x (external)</td><td>External drives, flash drives</td><td>Varies by USB generation</td></tr>
+                        <tr><td>eSATA</td><td>External drives (legacy)</td><td>Comparable to internal SATA</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<h2>Displays</h2>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Display Type</th><th>How It Works</th><th>Common Use</th></tr></thead>
+                    <tbody>
+                        <tr><td>LED (LCD-backlit)</td><td>Liquid crystal panel with an LED backlight illuminating pixels from behind</td><td>Most laptops and budget monitors</td></tr>
+                        <tr><td>OLED</td><td>Each pixel emits its own light &mdash; no separate backlight</td><td>High-end monitors, phones, some laptops</td></tr>
+                        <tr><td>Mini LED</td><td>LCD with a densely zoned LED backlight for finer local dimming</td><td>Higher-end LCD monitors and laptops</td></tr>
+                        <tr><td>Touchscreen</td><td>A digitizer layer over the display senses touch input</td><td>Tablets, 2-in-1 laptops, POS terminals</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="definition"><div class="definition-term">Digitizer</div><p class="definition-text">The layer of a touchscreen that senses and translates a touch or stylus input into coordinates the system can use. A cracked digitizer can leave the image intact while touch stops responding, and vice versa.</p></div>
+<div class="definition"><div class="definition-term">Inverter</div><p class="definition-text">On older CCFL-backlit displays, the inverter powers the backlight. A failing inverter is a classic cause of a screen that's visible only in bright light with a flashlight test — the image is there, but the backlight isn't lighting it.</p></div>
+<div class="key-concept"><h4>Display Attributes to Know</h4><ul><li><strong>Resolution</strong> — the number of pixels, width by height (e.g., 1920x1080). Higher resolution means more detail packed into the same physical screen.</li><li><strong>Refresh rate</strong> — how many times per second the image redraws, in Hz. Higher refresh rates show smoother motion; gaming monitors push well past the old 60 Hz standard.</li><li><strong>Pixel density (PPI)</strong> — pixels packed into each inch of screen. The same resolution looks sharper on a smaller panel because the pixels sit closer together.</li><li><strong>Color gamut</strong> — the range of colors a display can reproduce. Matters most for photo/video editing, where accurate color reproduction is the whole point.</li></ul></div>
+<div class="callout callout-tip"><div class="callout-title">Telling OLED and LCD Apart on the Exam</div><div class="callout-content"><p>If a question mentions a backlight at all — LED, Mini LED, or an inverter — it's describing an LCD variant. OLED has no separate backlight because each pixel lights itself, which is also why OLED can produce a true black (the pixel simply turns off) and why OLED panels are more prone to burn-in on static images.</p></div></div>
+<h3>RAID (Redundant Array of Independent Disks)</h3>
+<div class="key-concept"><h4>Know These Five Cold</h4><ul><li><strong>RAID 0</strong> — striping. Faster, more storage, zero redundancy. One drive fails, you lose everything.</li><li><strong>RAID 1</strong> — mirroring. Two drives hold identical data. Full redundancy, no capacity gain.</li><li><strong>RAID 5</strong> — striping with parity, minimum 3 drives. Survives one drive failure; good balance of speed, capacity, and safety.</li><li><strong>RAID 6 (5+1)</strong> — striping with dual parity, minimum 4 drives. Survives two simultaneous drive failures, at a greater capacity cost than RAID 5.</li><li><strong>RAID 10 (1+0)</strong> — a mirrored pair of striped sets, minimum 4 drives. Fast and redundant, but capacity cost is steep.</li></ul></div>
+<div class="callout callout-tip"><div class="callout-title">Memory Hook</div><div class="callout-content"><p>RAID 0 = "0 protection." RAID 1 = "1-to-1 mirror." RAID 5 = "5 letters, parity spreads across the drives." If a question describes surviving a single drive failure without doubling your hardware cost, it's almost always RAID 5.</p></div></div>
+<h2>Peripheral Devices</h2>
+<p>A peripheral is any device connected to a computer that isn't part of the core system — input devices (keyboard, mouse, scanner, webcam), output devices (monitor, speakers), and hybrid devices (touchscreens). Most modern peripherals connect over USB; older systems may still use PS/2, serial, or parallel ports, which you may encounter on legacy equipment.</p>
+<h3>Peripheral, Video, and Storage Cabling</h3>
+<p>The cable and connector on a peripheral tells you almost as much as the device itself. Four families matter most for this unit:</p>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Cable Family</th><th>Common Connectors</th><th>Typical Use</th></tr></thead>
+                    <tbody>
+                        <tr><td>Peripheral cables</td><td>USB-A, USB-C, USB Micro-B, Thunderbolt, Serial (RS-232)</td><td>Keyboards, mice, scanners, webcams, docking stations</td></tr>
+                        <tr><td>Video cables</td><td>HDMI, DisplayPort, DVI, VGA, video over USB-C</td><td>Connecting a monitor or projector to a system</td></tr>
+                        <tr><td>Storage cables</td><td>SATA, eSATA</td><td>Connecting internal and external drives</td></tr>
+                        <tr><td>Adapters/converters</td><td>DVI-to-HDMI, DVI-to-VGA, USB-to-Ethernet, USB-C-to-USB-A, USB hubs</td><td>Bridging two connector types, or adding ports</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Cable Type</th><th>Usage</th><th>Transmission</th></tr></thead>
+                    <tbody>
+                        <tr><td>USB-A</td><td>Current</td><td>Digital</td></tr>
+                        <tr><td>USB-C</td><td>New</td><td>Digital</td></tr>
+                        <tr><td>USB Micro-B</td><td>Legacy</td><td>Digital</td></tr>
+                        <tr><td>Serial (RS-232)</td><td>Legacy</td><td>Digital</td></tr>
+                        <tr><td>Thunderbolt</td><td>New</td><td>Digital</td></tr>
+                        <tr><td>HDMI</td><td>Current</td><td>Digital</td></tr>
+                        <tr><td>DisplayPort</td><td>Current</td><td>Digital</td></tr>
+                        <tr><td>DVI</td><td>Legacy</td><td>Digital/Analog</td></tr>
+                        <tr><td>VGA</td><td>Legacy</td><td>Analog</td></tr>
+                        <tr><td>SATA</td><td>Current</td><td>Digital</td></tr>
+                        <tr><td>eSATA</td><td>Legacy</td><td>Digital</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="callout callout-warning"><div class="callout-title">Digital vs. Analog Video</div><div class="callout-content"><p>HDMI and DisplayPort carry a fully digital signal; VGA is analog. DVI can actually be either, depending on the specific connector variant (DVI-D is digital-only, DVI-A is analog-only, DVI-I carries both). A fuzzy or shimmering image over a VGA cable is often just the analog signal doing what analog signals do — it's not automatically a sign of a failing display.</p></div></div>
+<div class="callout callout-info"><div class="callout-title">Installation Pattern to Remember</div><div class="callout-content"><p>For most modern peripherals: connect → let the OS detect and install a driver automatically → verify in Device Manager (Windows) or System Settings (macOS) → install manufacturer software only if extra features are needed. If a device isn't recognized, the driver — not the cable — is the first thing to suspect.</p></div></div>
+<h2>Print Technologies &amp; Imaging</h2>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Technology</th><th>How It Works</th><th>Common Use</th></tr></thead>
+                    <tbody>
+                        <tr><td>Laser</td><td>Laser charges a drum; toner adheres and is fused to paper with heat</td><td>Office/high-volume printing</td></tr>
+                        <tr><td>Inkjet</td><td>Liquid ink sprayed through tiny nozzles onto paper</td><td>Home printing, photo quality</td></tr>
+                        <tr><td>Thermal</td><td>Heat applied to heat-sensitive paper, no ink or toner</td><td>Receipts, labels</td></tr>
+                        <tr><td>Impact</td><td>Pins strike an ink ribbon against paper</td><td>Multi-part forms, industrial</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="key-concept"><h4>The Laser Imaging Process — Seven Steps</h4><ol><li><strong>Processing</strong> — the print job is rendered into a raster image in the printer's memory.</li><li><strong>Charging</strong> — a charging roller applies a uniform negative charge to the drum.</li><li><strong>Exposing</strong> — a laser selectively discharges areas of the drum to "write" the image.</li><li><strong>Developing</strong> — toner clings to the discharged areas of the drum.</li><li><strong>Transferring</strong> — a transfer roller charges the paper so toner moves from drum to page.</li><li><strong>Fusing</strong> — heat and pressure melt the toner permanently onto the paper.</li><li><strong>Cleaning</strong> — excess toner is removed from the drum before the cycle repeats.</li></ol></div>
+<div class="callout callout-warning"><div class="callout-title">Common Exam Trap</div><div class="callout-content"><p>Students often reverse Charging and Exposing, or mix up Transferring and Fusing. Anchor it this way: charge first (blank canvas), expose second (draw the image), develop third (toner sticks to the drawing), transfer fourth (move it to paper), fuse fifth (make it permanent).</p></div></div>
+<h2>The Print Spooling Process</h2>
+<p>When you click "Print," the document doesn't go straight to the printer. It goes through a spooler — a background service that manages the print queue and hands jobs to the printer one at a time. Understanding this process is what separates "the printer is broken" from "the spooler is stuck," which are two very different repairs.</p>
+<div class="key-concept"><h4>From Click to Printed Page — Four Steps</h4><ol><li><strong>Rendering</strong> — the application converts the document into a print-ready format the printer's driver understands.</li><li><strong>Spooling</strong> — the rendered job is written to disk as a temporary spool file and placed in the print queue.</li><li><strong>Queuing</strong> — if other jobs are ahead of it, the job waits its turn. You can see this queue, pause it, or cancel jobs from it.</li><li><strong>De-spooling</strong> — the spooler sends the job to the printer in the order the printer can actually accept it, and deletes the spool file once printing completes successfully.</li></ol></div>
+<div class="definition"><div class="definition-term">Print Spooler (Service)</div><p class="definition-text">A background operating system service (<code>spoolsv.exe</code> on Windows) that manages every print job on the system. If this service crashes or hangs, print jobs pile up in the queue and nothing prints — even though the printer itself, the driver, and the network connection are all working fine.</p></div>
+<div class="callout callout-tip"><div class="callout-title">The Classic Fix</div><div class="callout-content"><p>A stuck queue where nothing will print and nothing will cancel is one of the most common print problems in the field. The standard fix is stopping the Print Spooler service, deleting the stuck files in the spool folder, and restarting the service — not restarting the printer, and not reinstalling the driver.</p></div></div>
+<h2>Printer Installation: The Four Layers</h2>
+<p>When a printer stops working, "which layer is broken" is the single most useful diagnostic question you can ask. A printer installation is really four separate layers stacked on top of each other, and each one fails in its own distinct way.</p>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Layer</th><th>What It Is</th><th>What Fails Here</th></tr></thead>
+                    <tbody>
+                        <tr><td>Hardware layer</td><td>The physical printer, its cable or network connection, its consumables (toner, ink, paper), and the printer's own firmware</td><td>Power issues, bad cables, empty consumables, paper jams, worn rollers or drums, outdated or corrupted firmware</td></tr>
+                        <tr><td>Driver layer</td><td>The software that translates OS print commands into a language the specific printer model understands</td><td>Wrong, outdated, or corrupted drivers; driver conflicts after an OS update</td></tr>
+                        <tr><td>Printer object layer</td><td>The printer's representation inside the operating system &mdash; its icon, queue, port assignment, and settings in Devices and Printers</td><td>Wrong port assignment, printer set offline, jobs stuck in the object's queue, incorrect default printer selected</td></tr>
+                        <tr><td>Application layer</td><td>The program the user is printing from and how it hands the job to the printer</td><td>Wrong printer selected in the print dialog, application-specific formatting or page-size settings, a frozen application</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="key-concept"><h4>Work Top-Down, Not Randomly</h4><p>The four layers form a stack, and a problem lower in the stack can look identical to a problem higher up. A printer that "won't print from Word" might be an application-layer setting — or it might be a dead print spooler that would also stop every other application from printing. Check whether the problem is isolated to one application (top of the stack) or affects everything (further down) before you start replacing parts.</p></div>
+<div class="callout callout-info"><div class="callout-title">Working Through the Layers</div><div class="callout-content"><p>A practical order: confirm the application layer first (is the right printer selected in this program's print dialog?), then the printer object layer (is the printer online, is the default printer correct, is a job stuck in this printer's queue?), then the driver layer (is the correct driver installed, does reinstalling it help?), and only then the hardware layer (power, cable, network, consumables, physical jam). Working top-down is faster because the higher layers are quicker to check and rule out.</p></div></div>
+<div class="tech-box"><div class="callout-title">Connected Printers</div><div class="callout-content"><p>Not every printer a computer can use is actually attached to that computer. How a printer is connected changes where you go to troubleshoot it.</p><ul><li><strong>Locally installed printer</strong> — the printer is directly connected to this computer (typically by USB) and this computer holds the driver and manages the print queue itself. If it fails, the problem lives entirely on this machine — check the four layers above on this computer only.</li><li><strong>Shared printer from a network computer</strong> — the printer is locally installed on a different computer, and that computer has shared it out for others to use. Your print job travels across the network to that host computer first, which then sends it on to the printer. A failure here can originate on your computer, on the network, or on the host computer sharing the printer — three places to check instead of one.</li><li><strong>Print server</strong> — a dedicated device or service (not a regular user's workstation) whose entire job is managing print queues and drivers for one or more printers on the network. It removes the dependency on any one person's computer being powered on and logged in, which is exactly the weakness a shared printer setup has.</li></ul></div></div>
+        </div>
+        <footer class="module-footer">
+            <p class="footer-text">CompTIA A+ Core 1 Training &nbsp;|&nbsp; &copy; 2027 Charlotte Academy of Technology Services &nbsp;|&nbsp; All Rights Reserved - Mark E Turner</p>
+        </footer>
+    </div>
+</body>
+</html>

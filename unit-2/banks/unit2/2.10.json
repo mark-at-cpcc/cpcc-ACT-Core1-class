@@ -1,0 +1,1002 @@
+[
+ {
+  "q": "Which storage type has no moving parts?",
+  "opts": [
+   "HDD",
+   "SSD",
+   "CD/DVD",
+   "USB drive"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A drive that spins physical platters is a:",
+  "opts": [
+   "SSD",
+   "HDD",
+   "NVMe drive",
+   "RAM module"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which form factor is standard for a laptop's internal SSD?",
+  "opts": [
+   "3.5-inch",
+   "5.25-inch",
+   "M.2",
+   "PCIe card"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which interface communicates directly over PCIe?",
+  "opts": [
+   "SATA",
+   "USB 2.0",
+   "NVMe",
+   "eSATA"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A user wants the fastest possible internal drive. Which should be chosen?",
+  "opts": [
+   "5400 RPM HDD",
+   "SATA SSD",
+   "NVMe SSD",
+   "USB flash drive"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which interface is generally the slowest listed?",
+  "opts": [
+   "NVMe",
+   "SATA III",
+   "USB 3.2",
+   "Thunderbolt"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A drive with clicking or grinding noises is likely:",
+  "opts": [
+   "A healthy SSD",
+   "A healthy HDD",
+   "A failing drive",
+   "A failing power supply"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which storage advantage does an HDD retain over an SSD?",
+  "opts": [
+   "Faster boot times",
+   "Silent operation",
+   "Lower cost per gigabyte",
+   "No moving parts"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "An SSD suddenly shows 0 bytes of usable space. What should be checked first?",
+  "opts": [
+   "Assume it's dead",
+   "Check Disk Management",
+   "The printer driver",
+   "The RAID array"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which RAID level stripes with zero redundancy?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 10"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which RAID level mirrors data with no capacity gain?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 10"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which RAID level needs at least three drives and uses parity?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 6"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which RAID level pairs mirroring with striping?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 10"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "What is the minimum drive count for RAID 5?",
+  "opts": [
+   "Two",
+   "Three",
+   "Four",
+   "Six"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "What is the minimum drive count for RAID 10?",
+  "opts": [
+   "Two",
+   "Three",
+   "Four",
+   "Six"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A budget allows only two drives and full redundancy is required. Which RAID level fits?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 10"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A RAID 5 array with four drives loses one drive. What happens?",
+  "opts": [
+   "Total data loss",
+   "The array runs in a degraded state",
+   "The array converts to RAID 0",
+   "The array becomes read-only"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which connector is standard on most modern peripherals?",
+  "opts": [
+   "PS/2",
+   "Serial",
+   "USB",
+   "Parallel"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which device turns a paper document into a digital file?",
+  "opts": [
+   "Plotter",
+   "Scanner",
+   "Digitizer",
+   "Webcam"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which cable family connects a monitor to a system?",
+  "opts": [
+   "Peripheral cables",
+   "Video cables",
+   "Storage cables",
+   "Network cables"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which cable type carries a fully analog signal?",
+  "opts": [
+   "HDMI",
+   "DVI",
+   "VGA",
+   "USB-C"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which connector type appears mainly on legacy equipment?",
+  "opts": [
+   "USB-C",
+   "PS/2",
+   "USB 3.0",
+   "USB 2.0"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A new peripheral is not recognized by the operating system. What should be checked first?",
+  "opts": [
+   "Replace the peripheral",
+   "Reinstall the driver",
+   "Reformat the drive",
+   "Replace the motherboard"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A USB device works in one port but not another. What is most likely wrong?",
+  "opts": [
+   "The device is broken",
+   "That port or its driver failed",
+   "The OS is corrupted",
+   "Firmware needs updating"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A wireless mouse suddenly stops responding. What is the most likely cause?",
+  "opts": [
+   "A driver conflict",
+   "Dead batteries",
+   "A corrupted file",
+   "A firmware mismatch"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which print technology charges a drum with a laser?",
+  "opts": [
+   "Inkjet",
+   "Thermal",
+   "Laser",
+   "Impact"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which print technology sprays liquid ink through nozzles?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which print technology uses heat-sensitive paper with no ink?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which print technology strikes a ribbon with pins?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which print technology suits multi-part carbon forms?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which print technology needs no ink or toner at all?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which print technology gives the best photo color for home use?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which print technology is fastest for high-volume black-and-white printing?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which maintenance task fits an inkjet printer?",
+  "opts": [
+   "Replace the drum",
+   "Run a nozzle cleaning cycle",
+   "Replace the fuser",
+   "Reseat the ribbon"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which maintenance task fits a laser printer?",
+  "opts": [
+   "Run a nozzle cleaning cycle",
+   "Check toner and drum condition",
+   "Replace thermal paper",
+   "Realign the ribbon"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "What does a print spooler manage?",
+  "opts": [
+   "Paper feed timing",
+   "The queue of waiting print jobs",
+   "Drum charging",
+   "Fuser temperature"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A page comes out entirely blank from a laser printer. What is a likely cause?",
+  "opts": [
+   "Empty toner cartridge",
+   "Wrong paper size",
+   "A charge-only cable",
+   "Backlight failure"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A networked printer is online but jobs sit stuck in the queue. What should be checked first?",
+  "opts": [
+   "The RAID array",
+   "The print spooler service",
+   "The GPU driver",
+   "The monitor cable"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which imaging step applies a uniform charge to the drum?",
+  "opts": [
+   "Processing",
+   "Charging",
+   "Exposing",
+   "Developing"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which imaging step uses a laser to discharge the drum?",
+  "opts": [
+   "Charging",
+   "Exposing",
+   "Transferring",
+   "Fusing"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which imaging step causes toner to stick to the drum?",
+  "opts": [
+   "Charging",
+   "Exposing",
+   "Developing",
+   "Cleaning"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which imaging step bonds toner permanently with heat?",
+  "opts": [
+   "Developing",
+   "Transferring",
+   "Fusing",
+   "Cleaning"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "How many total steps make up the laser imaging process?",
+  "opts": [
+   "Five",
+   "Six",
+   "Seven",
+   "Eight"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A page prints correctly but the toner smudges off easily. What likely failed?",
+  "opts": [
+   "The drum",
+   "The transfer roller",
+   "The fuser",
+   "The charging roller"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A screen is visible only in bright light. What is likely failing?",
+  "opts": [
+   "The GPU",
+   "The backlight",
+   "The RAM",
+   "The drive"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A monitor shows no image but the power light is on. What should be checked first?",
+  "opts": [
+   "The video cable",
+   "The RAID controller",
+   "The printer driver",
+   "The NVMe firmware"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A projector shows a distorted trapezoid shape. What setting fixes this?",
+  "opts": [
+   "Refresh rate",
+   "Keystone correction",
+   "Color depth",
+   "RAID level"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A drive clicks repeatedly and is not recognized by BIOS. What is likely?",
+  "opts": [
+   "A failing spooler",
+   "A failing drive",
+   "A firmware bug",
+   "A driver conflict"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "What is the first step in CompTIA's troubleshooting method?",
+  "opts": [
+   "Establish a theory",
+   "Identify the problem",
+   "Replace parts",
+   "Escalate to the vendor"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A print job jams repeatedly at the same spot. What is the best first step?",
+  "opts": [
+   "Replace the printer",
+   "Inspect that section of the paper path",
+   "Reformat the spooler drive",
+   "Replace the RAID array"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which storage device type uses flash memory chips?",
+  "opts": [
+   "HDD",
+   "SSD",
+   "CD/DVD",
+   "USB drive"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which form factor fits a traditional desktop HDD bay?",
+  "opts": [
+   "M.2",
+   "2.5-inch",
+   "3.5-inch",
+   "5.25-inch"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which interface fits a 2.5-inch external backup drive?",
+  "opts": [
+   "NVMe",
+   "USB 3.x",
+   "PATA",
+   "eSATA"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "What does NVMe primarily use to communicate?",
+  "opts": [
+   "SATA cabling",
+   "The PCIe bus",
+   "USB protocol",
+   "Ethernet"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which factor mainly explains an SSD's speed advantage over an HDD?",
+  "opts": [
+   "Higher rotation speed",
+   "No mechanical seek time",
+   "Larger capacity",
+   "Lower temperature"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A desktop needs a large, low-cost archive drive, not top speed. Which fits best?",
+  "opts": [
+   "NVMe SSD",
+   "SATA SSD",
+   "7200 RPM HDD",
+   "Flash drive"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which form factor lets an SSD plug directly into a motherboard slot without a cable?",
+  "opts": [
+   "3.5-inch",
+   "2.5-inch",
+   "M.2",
+   "5.25-inch"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "An SSD is best described by which trait?",
+  "opts": [
+   "Spinning platters",
+   "No moving parts",
+   "A laser reader",
+   "Magnetic tape"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A system fails to boot with a missing OS message, though the drive shows in BIOS. What should be checked next?",
+  "opts": [
+   "The print spooler",
+   "Boot order and partition integrity",
+   "The RAID stripe size",
+   "The scanner driver"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "What does RAID protect against, in general terms?",
+  "opts": [
+   "Slow networks",
+   "Drive failure",
+   "Weak Wi-Fi",
+   "Print errors"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which RAID level carries the highest capacity cost for its redundancy?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 10"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which RAID level suits a video editor who needs pure speed and no redundancy?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 10"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A RAID 0 array loses one drive. What happens to the array?",
+  "opts": [
+   "It keeps running normally",
+   "All data is lost",
+   "It becomes read-only",
+   "It rebuilds automatically"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A RAID 1 array reports one failed drive but keeps running. What is the correct next step?",
+  "opts": [
+   "Ignore it",
+   "Replace the drive soon",
+   "Wipe the array",
+   "Convert to RAID 0"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A NAS running RAID 5 loses two drives at once. What is true?",
+  "opts": [
+   "The array is unaffected",
+   "Data has likely been lost",
+   "It rebuilds with no loss",
+   "This never happens"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Two drives holding identical data describes which RAID level?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 10"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which RAID level combines striped sets that are also mirrored?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 10"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A small office needs redundancy but has only three drives to spare. Which level fits?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 10"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which cable family connects an internal or external drive?",
+  "opts": [
+   "Peripheral cables",
+   "Video cables",
+   "Storage cables",
+   "Network cables"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which of these is an output device rather than an input device?",
+  "opts": [
+   "Scanner",
+   "Webcam",
+   "Monitor",
+   "Mouse"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A webcam is detected but shows no video. What should be checked first?",
+  "opts": [
+   "The RAID configuration",
+   "Permission settings and the driver",
+   "The print spooler",
+   "The storage interface"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "USB peripherals disconnect intermittently. What is a common cause?",
+  "opts": [
+   "A loose cable or port",
+   "A full hard drive",
+   "A RAID misconfiguration",
+   "A dirty printer drum"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which imaging step moves toner from the drum to the paper?",
+  "opts": [
+   "Charging",
+   "Developing",
+   "Transferring",
+   "Cleaning"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which imaging step removes leftover toner before the next cycle?",
+  "opts": [
+   "Processing",
+   "Developing",
+   "Fusing",
+   "Cleaning"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which imaging step happens first, before any charge is applied?",
+  "opts": [
+   "Charging",
+   "Processing",
+   "Exposing",
+   "Developing"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "What is the correct order of the first three imaging steps?",
+  "opts": [
+   "Exposing, Charging, Developing",
+   "Charging, Exposing, Developing",
+   "Developing, Charging, Exposing",
+   "Charging, Developing, Exposing"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "What is the correct order of the final three imaging steps?",
+  "opts": [
+   "Transferring, Fusing, Cleaning",
+   "Fusing, Transferring, Cleaning",
+   "Cleaning, Transferring, Fusing",
+   "Transferring, Cleaning, Fusing"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Processing, as the first imaging step, refers to what?",
+  "opts": [
+   "Feeding paper into the tray",
+   "Rendering the job into a raster image",
+   "Cleaning the drum",
+   "Melting toner onto paper"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "What is the role of the laser during the Exposing step?",
+  "opts": [
+   "Melting toner",
+   "Discharging areas of the drum",
+   "Applying initial charge",
+   "Removing excess toner"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "The fuser fails but every other imaging step completes normally. What is the likely result?",
+  "opts": [
+   "No image at all",
+   "A smudge-prone image",
+   "Jams only",
+   "Color shifting"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A printout shows a faint repeated ghost image behind the main text. What is likely at fault?",
+  "opts": [
+   "The paper tray",
+   "An incompletely cleaned drum",
+   "The data cable",
+   "The RAID controller"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which two imaging steps are most often confused with each other?",
+  "opts": [
+   "Processing and Cleaning",
+   "Charging and Exposing",
+   "Developing and Processing",
+   "Cleaning and Charging"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which attribute measures redraw frequency per second?",
+  "opts": [
+   "Resolution",
+   "Refresh rate",
+   "Pixel density",
+   "Color gamut"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which attribute measures pixels packed per inch?",
+  "opts": [
+   "Resolution",
+   "Refresh rate",
+   "Pixel density",
+   "Color gamut"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A digitizer layer is mainly responsible for what?",
+  "opts": [
+   "Backlighting the panel",
+   "Sensing touch input",
+   "Adjusting color balance",
+   "Powering the inverter"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "An external monitor works, but the built-in laptop screen stays black with both connected. What should be checked first?",
+  "opts": [
+   "The display output mode",
+   "The RAID configuration",
+   "The print spooler",
+   "Drive health"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A monitor shows one persistent dead pixel in an otherwise normal image. What is the likely cause?",
+  "opts": [
+   "A software driver issue",
+   "A physical panel defect",
+   "A RAID misconfiguration",
+   "A spooler error"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which comes right after identifying the problem in CompTIA's troubleshooting method?",
+  "opts": [
+   "Document findings",
+   "Establish a theory of probable cause",
+   "Verify full system functionality",
+   "Escalate to the vendor"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A dot-matrix printout is faded on only one side of the page. What is a likely cause?",
+  "opts": [
+   "A worn or uneven ribbon",
+   "A clogged nozzle",
+   "A failing laser diode",
+   "A corrupted thermal head"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which print technology needs no cartridge, ribbon, or toner supply?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which print technology relies on a physical strike against a ribbon?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which print technology typically has the lowest per-page cost at high volume?",
+  "opts": [
+   "Inkjet",
+   "Laser",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A shipping label prints with no visible ink cartridge involved. Which technology is this?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which print technology is generally chosen for multi-copy forms made with carbon paper?",
+  "opts": [
+   "Laser",
+   "Inkjet",
+   "Thermal",
+   "Impact"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "An inkjet printer produces faded, streaky output after weeks of disuse. What is the likely cause?",
+  "opts": [
+   "A failed motherboard",
+   "Clogged nozzles",
+   "Wrong paper size",
+   "A corrupted driver"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A thermal receipt printer feeds blank paper while appearing to print. What is most likely wrong?",
+  "opts": [
+   "Paper loaded the wrong way",
+   "An empty toner cartridge",
+   "An overheating fuser",
+   "A charge-only cable"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Garbled, nonsensical printed text most likely points to what cause?",
+  "opts": [
+   "A wrong or corrupted driver",
+   "Low paper",
+   "A weak Wi-Fi signal",
+   "A full recycle bin"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A laser printout shows a repeating streak in the same spot on every page. What is likely worn?",
+  "opts": [
+   "The fuser only",
+   "The imaging drum",
+   "The paper tray",
+   "The data cable"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which task is a routine part of laser printer maintenance?",
+  "opts": [
+   "Cleaning print nozzles",
+   "Checking toner and drum condition",
+   "Replacing thermal paper",
+   "Realigning a ribbon"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A print job repeatedly jams at the same point in the paper path. What is the most efficient first step?",
+  "opts": [
+   "Replace the entire printer",
+   "Inspect that section for debris or wear",
+   "Reformat the spooler drive",
+   "Replace the RAID array"
+  ],
+  "correct": 1
+ }
+]

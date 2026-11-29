@@ -1,0 +1,552 @@
+[
+ {
+  "q": "A user wants to add storage to a tablet that has no accessible internal bay. Which option is available on many tablets?",
+  "opts": [
+   "An optical drive bay",
+   "A microSD card slot",
+   "A second M.2 socket",
+   "A 2.5-inch drive bay"
+  ],
+  "correct": 1,
+  "obj": "1.0"
+ },
+ {
+  "q": "A laptop screen shows a very faint image that becomes readable under a bright flashlight. Which component has failed?",
+  "opts": [
+   "The backlight",
+   "The video cable",
+   "The digitizer",
+   "The graphics processor"
+  ],
+  "correct": 0,
+  "obj": "1.0"
+ },
+ {
+  "q": "Which laptop component is most commonly replaced to restore a device that no longer holds a charge?",
+  "opts": [
+   "The battery",
+   "The power button",
+   "The cooling fan",
+   "The system board"
+  ],
+  "correct": 0,
+  "obj": "1.0"
+ },
+ {
+  "q": "A phone must transfer a payment credential by being held within a few centimeters of a reader. Which technology is in use?",
+  "opts": [
+   "Wi-Fi Direct",
+   "Bluetooth",
+   "Infrared",
+   "NFC"
+  ],
+  "correct": 3,
+  "obj": "1.0"
+ },
+ {
+  "q": "A user needs their work email on a personal phone while the company retains the ability to wipe only corporate data. Which approach supports this?",
+  "opts": [
+   "Biometric screen lock policy",
+   "Device management enrollment",
+   "Encrypted local backup",
+   "Personal hotspot configuration"
+  ],
+  "correct": 1,
+  "obj": "1.0"
+ },
+ {
+  "q": "A laptop trackpad is visibly lifting away from the chassis. What should the technician do first?",
+  "opts": [
+   "Recalibrate the trackpad sensor",
+   "Power down and stop charging",
+   "Update the trackpad driver",
+   "Tighten the chassis screws"
+  ],
+  "correct": 1,
+  "obj": "1.0"
+ },
+ {
+  "q": "Which connection allows a phone to share its cellular data with a laptop over a cable?",
+  "opts": [
+   "Infrared beaming",
+   "Cellular roaming",
+   "Tethering",
+   "Bluetooth pairing"
+  ],
+  "correct": 2,
+  "obj": "1.0"
+ },
+ {
+  "q": "Which port is used by a protocol that resolves host names to addresses?",
+  "opts": [
+   "67",
+   "110",
+   "161",
+   "53"
+  ],
+  "correct": 3,
+  "obj": "2.0"
+ },
+ {
+  "q": "A technician needs to connect two switches over a run of 300 meters. Which medium supports this distance?",
+  "opts": [
+   "Cat 5e twisted pair",
+   "Fiber optic",
+   "Coaxial",
+   "Cat 6 twisted pair"
+  ],
+  "correct": 1,
+  "obj": "2.0"
+ },
+ {
+  "q": "Which device forwards traffic between different networks based on destination address?",
+  "opts": [
+   "A router",
+   "A signal repeater",
+   "A layer 2 switch",
+   "A passive hub"
+  ],
+  "correct": 0,
+  "obj": "2.0"
+ },
+ {
+  "q": "A wireless network must operate on the 6 GHz band. Which standard supports this?",
+  "opts": [
+   "802.11n",
+   "802.11ac",
+   "802.11a",
+   "802.11ax"
+  ],
+  "correct": 3,
+  "obj": "2.0"
+ },
+ {
+  "q": "Which protocol assigns addressing information to hosts automatically?",
+  "opts": [
+   "DNS",
+   "DHCP",
+   "SNMP",
+   "SMTP"
+  ],
+  "correct": 1,
+  "obj": "2.0"
+ },
+ {
+  "q": "A workstation can reach hosts by address but not by name. Which service should be checked?",
+  "opts": [
+   "The switch uplink",
+   "The address lease",
+   "The gateway",
+   "The name resolver"
+  ],
+  "correct": 3,
+  "obj": "2.0"
+ },
+ {
+  "q": "Which wiring standard pair is used when terminating a straight-through patch cable?",
+  "opts": [
+   "Neither standard applies",
+   "568A on one end and 568B on the other",
+   "568B on both ends",
+   "568A crossed with coaxial"
+  ],
+  "correct": 2,
+  "obj": "2.0"
+ },
+ {
+  "q": "A small office needs a single public address shared by many internal hosts. Which function provides this?",
+  "opts": [
+   "Network address translation",
+   "Virtual local area networking",
+   "Quality of service",
+   "Port mirroring"
+  ],
+  "correct": 0,
+  "obj": "2.0"
+ },
+ {
+  "q": "Which port does a protocol for secure remote command line access use?",
+  "opts": [
+   "25",
+   "23",
+   "21",
+   "22"
+  ],
+  "correct": 3,
+  "obj": "2.0"
+ },
+ {
+  "q": "A technician wants to separate two departments on the same physical switch so their traffic does not mix. Which feature does this?",
+  "opts": [
+   "Spanning tree",
+   "Link aggregation",
+   "Power over Ethernet",
+   "VLAN assignment"
+  ],
+  "correct": 3,
+  "obj": "2.0"
+ },
+ {
+  "q": "Which tool identifies which wall jack a given cable run terminates at?",
+  "opts": [
+   "A toner probe",
+   "A cable certifier",
+   "A loopback plug",
+   "A punchdown tool"
+  ],
+  "correct": 0,
+  "obj": "2.0"
+ },
+ {
+  "q": "Which memory module type is designed for use in laptops?",
+  "opts": [
+   "Registered DIMM",
+   "DIMM",
+   "SODIMM",
+   "ECC DIMM"
+  ],
+  "correct": 2,
+  "obj": "3.0"
+ },
+ {
+  "q": "A motherboard supports a graphics card in a slot that provides the highest available bandwidth. Which slot is this?",
+  "opts": [
+   "PCIe x16",
+   "PCIe x4",
+   "PCIe x1",
+   "PCI"
+  ],
+  "correct": 0,
+  "obj": "3.0"
+ },
+ {
+  "q": "Which array configuration provides striping with no redundancy?",
+  "opts": [
+   "RAID 10",
+   "RAID 0",
+   "RAID 1",
+   "RAID 5"
+  ],
+  "correct": 1,
+  "obj": "3.0"
+ },
+ {
+  "q": "Which array configuration mirrors data across two drives?",
+  "opts": [
+   "RAID 0",
+   "RAID 1",
+   "RAID 5",
+   "RAID 6"
+  ],
+  "correct": 1,
+  "obj": "3.0"
+ },
+ {
+  "q": "A power supply is being selected for a system with a dedicated graphics card and several drives. Which specification matters most?",
+  "opts": [
+   "Total wattage",
+   "Fan diameter",
+   "Cable color coding",
+   "Physical depth"
+  ],
+  "correct": 0,
+  "obj": "3.0"
+ },
+ {
+  "q": "Which printer technology uses a heated element to bond dye to specialized paper?",
+  "opts": [
+   "Laser",
+   "Impact",
+   "Thermal",
+   "Inkjet"
+  ],
+  "correct": 2,
+  "obj": "3.0"
+ },
+ {
+  "q": "Which laser printing step applies toner to the areas of the drum that carry a charge?",
+  "opts": [
+   "Developing",
+   "Transferring",
+   "Charging",
+   "Exposing"
+  ],
+  "correct": 0,
+  "obj": "3.0"
+ },
+ {
+  "q": "Which cable standard is capable of carrying video, data, and power over a single reversible connector?",
+  "opts": [
+   "DVI",
+   "DisplayPort",
+   "USB-C",
+   "HDMI"
+  ],
+  "correct": 2,
+  "obj": "3.0"
+ },
+ {
+  "q": "Which cooling method moves heat away from a processor using a liquid loop?",
+  "opts": [
+   "Case exhaust fan",
+   "Closed-loop cooler",
+   "Thermal interface pad",
+   "Passive heat sink"
+  ],
+  "correct": 1,
+  "obj": "3.0"
+ },
+ {
+  "q": "A technician needs a drive interface that supports hot swapping on an external enclosure. Which interface fits?",
+  "opts": [
+   "PATA",
+   "Floppy",
+   "eSATA",
+   "IDE"
+  ],
+  "correct": 2,
+  "obj": "3.0"
+ },
+ {
+  "q": "Which motherboard form factor is the smallest of the common desktop sizes?",
+  "opts": [
+   "Micro ATX",
+   "Mini ITX",
+   "Extended ATX",
+   "ATX"
+  ],
+  "correct": 1,
+  "obj": "3.0"
+ },
+ {
+  "q": "Which display panel characteristic describes how many times per second the image is redrawn?",
+  "opts": [
+   "Color depth",
+   "Resolution",
+   "Refresh rate",
+   "Contrast ratio"
+  ],
+  "correct": 2,
+  "obj": "3.0"
+ },
+ {
+  "q": "Which hypervisor type installs directly onto the physical hardware with no host operating system beneath it?",
+  "opts": [
+   "Type 3",
+   "Type 4",
+   "Type 1",
+   "Type 2"
+  ],
+  "correct": 2,
+  "obj": "4.0"
+ },
+ {
+  "q": "A company keeps some workloads in its own data center and others with a public provider, connected together. Which deployment model is this?",
+  "opts": [
+   "Public",
+   "Hybrid",
+   "Community",
+   "Private"
+  ],
+  "correct": 1,
+  "obj": "4.0"
+ },
+ {
+  "q": "Which characteristic describes a cloud service that automatically adds capacity as demand rises and releases it as demand falls?",
+  "opts": [
+   "Metered service",
+   "Resource pooling",
+   "Rapid elasticity",
+   "Multi-tenancy"
+  ],
+  "correct": 2,
+  "obj": "4.0"
+ },
+ {
+  "q": "A developer wants a managed environment for building applications without administering the underlying operating system. Which model fits?",
+  "opts": [
+   "DaaS",
+   "SaaS",
+   "PaaS",
+   "IaaS"
+  ],
+  "correct": 2,
+  "obj": "4.0"
+ },
+ {
+  "q": "Which resource most commonly limits how many virtual machines a host can run at once?",
+  "opts": [
+   "Optical drives",
+   "System memory",
+   "Case fans",
+   "Expansion slots"
+  ],
+  "correct": 1,
+  "obj": "4.0"
+ },
+ {
+  "q": "Which cloud characteristic means customers are billed based on what they actually consume?",
+  "opts": [
+   "Measured service",
+   "Broad network access",
+   "Resource pooling",
+   "On-demand access"
+  ],
+  "correct": 0,
+  "obj": "4.0"
+ },
+ {
+  "q": "Which step of the troubleshooting methodology comes immediately after verifying full system functionality?",
+  "opts": [
+   "Identify the problem",
+   "Document the outcome",
+   "Establish a new theory",
+   "Test the theory of cause"
+  ],
+  "correct": 1,
+  "obj": "5.0"
+ },
+ {
+  "q": "A workstation emits a repeating beep pattern at power-on and never reaches a display. What does this indicate?",
+  "opts": [
+   "An expired software license",
+   "A failed power-on self-test",
+   "A corrupted user profile",
+   "A missing network cable"
+  ],
+  "correct": 1,
+  "obj": "5.0"
+ },
+ {
+  "q": "A desktop restarts under heavy load but runs indefinitely when idle. Which cause is most likely?",
+  "opts": [
+   "A corrupted print driver",
+   "An incorrect display resolution",
+   "A failed network adapter",
+   "A thermal or power problem"
+  ],
+  "correct": 3,
+  "obj": "5.0"
+ },
+ {
+  "q": "A printed page shows a defect repeating at the same interval down every sheet. What does the spacing identify?",
+  "opts": [
+   "The installed driver version",
+   "The depth of the print queue",
+   "The weight of the paper stock",
+   "The circumference of the part"
+  ],
+  "correct": 3,
+  "obj": "5.0"
+ },
+ {
+  "q": "A drive is making a rhythmic clicking sound and files have become inaccessible. What should the technician do first?",
+  "opts": [
+   "Reinstall the operating system",
+   "Update the storage controller firmware",
+   "Run a disk defragmentation",
+   "Stop using the drive and image it"
+  ],
+  "correct": 3,
+  "obj": "5.0"
+ },
+ {
+  "q": "Every workstation on one floor loses connectivity while all other floors are unaffected. Where should investigation begin?",
+  "opts": [
+   "The external name records",
+   "The individual network adapters",
+   "The provider circuit",
+   "The switch serving that floor"
+  ],
+  "correct": 3,
+  "obj": "5.0"
+ },
+ {
+  "q": "A monitor displays a stretched, fuzzy image after a new graphics card was installed. What should be checked first?",
+  "opts": [
+   "The video cable length",
+   "The configured refresh rate",
+   "The native resolution",
+   "The monitor power supply"
+  ],
+  "correct": 2,
+  "obj": "5.0"
+ },
+ {
+  "q": "Print jobs from one workstation fail while jobs from every other workstation succeed. What does this isolate?",
+  "opts": [
+   "The installed paper supply",
+   "The printer hardware itself",
+   "That workstation's driver",
+   "The network switch port"
+  ],
+  "correct": 2,
+  "obj": "5.0"
+ },
+ {
+  "q": "A redundant array reports a degraded state but the system is still running. What should the technician do?",
+  "opts": [
+   "Replace the member and rebuild",
+   "Delete the array and restore it",
+   "Add a second array controller",
+   "Reformat the surviving members"
+  ],
+  "correct": 0,
+  "obj": "5.0"
+ },
+ {
+  "q": "A technician is about to work on a machine holding the only copy of a user's files. What must happen first?",
+  "opts": [
+   "Back up the data",
+   "Order a replacement part",
+   "Notify the vendor",
+   "Document the symptom"
+  ],
+  "correct": 0,
+  "obj": "5.0"
+ },
+ {
+  "q": "Wireless performance degrades sharply as a user moves toward the far end of the building. What is the most likely cause?",
+  "opts": [
+   "Insufficient signal strength",
+   "A failed name resolver",
+   "An incorrect default gateway",
+   "An expired address lease"
+  ],
+  "correct": 0,
+  "obj": "5.0"
+ },
+ {
+  "q": "A tested theory turns out to be wrong. According to the methodology, what are the technician's options?",
+  "opts": [
+   "Verify full system functionality",
+   "Implement the solution anyway",
+   "Document and close the ticket",
+   "Establish a new theory or escalate"
+  ],
+  "correct": 3,
+  "obj": "5.0"
+ },
+ {
+  "q": "A laptop overheats and slows noticeably after about two minutes of use. Which cause should be investigated first?",
+  "opts": [
+   "A failed wireless adapter",
+   "An outdated audio driver",
+   "A loose keyboard ribbon",
+   "Obstructed airflow or old paste"
+  ],
+  "correct": 3,
+  "obj": "5.0"
+ },
+ {
+  "q": "A system fails to boot and firmware does not list the drive at all. What does this narrow the problem to?",
+  "opts": [
+   "A connection or drive failure",
+   "A user permission setting",
+   "A print spooler fault",
+   "The operating system install"
+  ],
+  "correct": 0,
+  "obj": "5.0"
+ }
+]
