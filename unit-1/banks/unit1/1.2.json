@@ -1,0 +1,102 @@
+[
+ {
+  "q": "What is the large circuit board that every other component connects to called?",
+  "opts": [
+   "Daughterboard",
+   "Motherboard",
+   "Riser card",
+   "Backplane"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Name the three common desktop motherboard form factors, from largest to smallest.",
+  "opts": [
+   "ATX, microATX, Mini-ITX",
+   "ATX, Mini-ITX, microATX",
+   "ATX, BTX, NLX",
+   "E-ATX, ATX, microATX"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "What does RAM stand for, and what happens to its contents when you power off the computer?",
+  "opts": [
+   "Read Access Memory; contents are lost",
+   "Random Access Memory; contents remain until cleared",
+   "Rapid Access Module; contents remain permanently",
+   "Random Access Memory; contents are lost"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "What is the difference between a DIMM and a SO-DIMM?",
+  "opts": [
+   "DIMM is desktop-size, SO-DIMM is laptop-size, and they are not interchangeable",
+   "DIMM handles storage, SO-DIMM handles memory",
+   "DIMM is desktop-size, SO-DIMM is laptop-size, but an adapter lets either fit either slot",
+   "They are the same module under two names"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "What does ESD stand for, and why should a technician care about it?",
+  "opts": [
+   "Electrical Surge Damage, caused by power outages",
+   "Electrostatic Discharge, which can cause damage that shows up later",
+   "Electrostatic Discharge, which only causes damage you can see immediately",
+   "Extended Storage Duration, how long data persists in memory"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "What expansion slot standard is used for modern video cards?",
+  "opts": [
+   "PCI",
+   "SATA",
+   "USB",
+   "PCIe"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "What is the firmware that runs when you first press the power button, before the operating system loads?",
+  "opts": [
+   "BIOS/UEFI",
+   "POST",
+   "Device Manager",
+   "The bootloader"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A computer powers on, but there is no display and it emits a repeating pattern of beeps. What is the system telling you?",
+  "opts": [
+   "The CMOS battery has died",
+   "A hardware fault is being reported through beep codes",
+   "The hard drive has failed and the OS cannot load",
+   "The power supply is failing and should be unplugged"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Why is thermal paste applied between a CPU and its heat sink?",
+  "opts": [
+   "It electrically insulates the CPU from the heat sink",
+   "It permanently bonds the heat sink to the CPU",
+   "It cools the CPU by evaporating during operation",
+   "It fills tiny gaps so heat transfers better"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "What is the first step in CompTIA's troubleshooting methodology?",
+  "opts": [
+   "Establish a theory of probable cause",
+   "Replace the suspected component",
+   "Identify the problem",
+   "Document the resolution"
+  ],
+  "correct": 2
+ }
+]

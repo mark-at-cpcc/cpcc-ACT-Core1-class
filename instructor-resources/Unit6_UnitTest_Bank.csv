@@ -1,0 +1,101 @@
+ID,Domain,Question,A,B,C,D,Correct
+U6-001,1.0 Mobile Devices,Which display technology places a backlight behind a liquid crystal layer?,A plasma panel,An IPS LCD panel,An OLED panel,An E-ink panel,B
+U6-002,1.0 Mobile Devices,Which connector type attaches a laptop keyboard to the system board?,A Molex connector,A SATA connector,A barrel connector,A ribbon cable,D
+U6-003,1.0 Mobile Devices,"Which laptop port carries charging, display output, and data on one connector?",HDMI,RJ45,USB-C,USB-A,C
+U6-004,1.0 Mobile Devices,A user wants to send a tablet screen to a conference display without cables. Which feature does this?,Device tethering,Port forwarding,Volume licensing,Screen mirroring,D
+U6-005,1.0 Mobile Devices,Which component converts touch gestures into input signals on a tablet?,The digitizer,The inverter,The backlight,The bezel,A
+U6-006,1.0 Mobile Devices,A phone shows no available networks and cannot place calls. Which setting is likely enabled?,Hotspot mode,Data saver,Airplane mode,Wi-Fi calling,C
+U6-007,1.0 Mobile Devices,Which laptop feature prevents cursor movement while the user is typing?,Pointer acceleration,Palm rejection,Gesture scrolling,Tap to click,B
+U6-008,1.0 Mobile Devices,A company requires that a lost phone can be erased without physical access. Which capability provides this?,Safe mode,Remote wipe,Local backup,Screen pinning,B
+U6-009,1.0 Mobile Devices,Which wireless technology pairs a headset to a phone over a short range?,Bluetooth,Cellular data,Satellite link,Infrared beam,A
+U6-010,1.0 Mobile Devices,A laptop panel stays dark while an attached external monitor works correctly. Which part is least likely at fault?,The display cable,The panel backlight,The graphics processor,The display panel,C
+U6-011,1.0 Mobile Devices,Which synchronization method stores mobile data with a provider rather than on a local machine?,Cloud synchronization,Cable synchronization,Local disk imaging,Direct dock transfer,A
+U6-012,1.0 Mobile Devices,A technician is about to open a laptop to replace memory. What must be done first?,Run a full disk integrity check,Install the latest chipset drivers,Disconnect power and battery,Update the system firmware version,C
+U6-013,1.0 Mobile Devices,Which storage standard is commonly used for an internal laptop drive that seats on the board?,PATA ribbon,M.2 NVMe,3.5-inch SATA,5.25-inch bay,B
+U6-014,2.0 Networking,Which port carries unencrypted web traffic by default?,80,443,8080,21,A
+U6-015,2.0 Networking,Which port is used for sending outbound mail between servers?,143,993,25,110,C
+U6-016,2.0 Networking,Which record type maps a host name to an IPv4 address?,An MX record,A TXT record,A CNAME record,An A record,D
+U6-017,2.0 Networking,Which record type identifies the mail servers responsible for a domain?,An MX record,An A record,A PTR record,An SRV record,A
+U6-018,2.0 Networking,How many bits make up an IPv6 address?,512,128,64,256,B
+U6-019,2.0 Networking,Which address range is reserved for private internal use?,10.0.0.0/8,11.0.0.0/8,9.0.0.0/8,12.0.0.0/8,A
+U6-020,2.0 Networking,Which device forwards frames based on hardware addresses within a single network?,A modem,A switch,A router,A firewall,B
+U6-021,2.0 Networking,Which twisted pair category is rated to carry 10 gigabit over short runs?,Cat 4,Cat 6a,Cat 3,Cat 5,B
+U6-022,2.0 Networking,Which connector terminates a twisted pair network cable?,RJ11,BNC,LC,RJ45,D
+U6-023,2.0 Networking,Which connector is used on fiber optic patch cables?,LC,RJ45,RJ11,DB9,A
+U6-024,2.0 Networking,Which wireless band offers longer range at lower throughput?,60 GHz,2.4 GHz,5.0 GHz,6.0 GHz,B
+U6-025,2.0 Networking,Which wireless security standard should be selected for a newly deployed network?,TKIP,WPA3,WEP,WPA,B
+U6-026,2.0 Networking,Which service translates many internal addresses to one public address at the network edge?,DHCP,NTP,NAT,DNS,C
+U6-027,2.0 Networking,Which protocol synchronizes clocks across network devices?,SMTP,LDAP,NTP,SNMP,C
+U6-028,2.0 Networking,Which protocol is used to monitor and manage network devices remotely?,NTP,IMAP,SNMP,SMTP,C
+U6-029,2.0 Networking,Which port is used by a directory services protocol in its unencrypted form?,143,389,443,636,B
+U6-030,2.0 Networking,Which utility verifies that a remote host responds on the network?,ipconfig,netstat,nslookup,ping,D
+U6-031,2.0 Networking,Which utility displays each hop along the path to a destination?,tracert,ping,arp,netstat,A
+U6-032,2.0 Networking,Which utility queries name resolution records directly from a resolver?,ipconfig,nslookup,netstat,pathping,B
+U6-033,2.0 Networking,Which internet connection type delivers service over existing telephone wiring?,Fiber,Cellular,DSL,Cable,C
+U6-034,2.0 Networking,Which internet connection type carries the highest latency of the common options?,DSL circuit,Satellite,Fiber optic,Cable modem,B
+U6-035,2.0 Networking,Which device gives wireless clients access to a wired network?,A signal repeater,A media converter,A patch panel,An access point,D
+U6-036,2.0 Networking,Which switch feature supplies electrical power to a connected device over the data cable?,Port mirroring sessions,Spanning tree protocol,Power over Ethernet,Link aggregation groups,C
+U6-037,3.0 Hardware,Which memory technology transfers data twice per clock cycle?,EDO,FPM,DDR,SDR,C
+U6-038,3.0 Hardware,Which memory feature detects and corrects single-bit errors?,ECC,Dual channel,Parity checking,Registered buffering,A
+U6-039,3.0 Hardware,Which processor socket style places the pins on the socket rather than the chip?,LGA,PGA,BGA,ZIF,A
+U6-040,3.0 Hardware,Which specification states how much heat a cooling solution must dissipate?,Operating core voltage,Thermal design power,Base clock multiplier,External bus width,B
+U6-041,3.0 Hardware,Which interface provides the highest throughput for a solid state drive?,SATA III,SATA II,PATA,NVMe,D
+U6-042,3.0 Hardware,Which array configuration uses striping with distributed parity?,RAID 0,RAID 1,RAID 10,RAID 5,D
+U6-043,3.0 Hardware,Which array configuration combines mirroring with striping?,RAID 0,RAID 10,RAID 5,RAID 6,B
+U6-044,3.0 Hardware,Which connector supplies main power to a modern desktop motherboard?,8-pin EPS,6-pin PCIe,4-pin Molex,24-pin ATX,D
+U6-045,3.0 Hardware,Which connector typically supplies supplemental power to a graphics card?,15-pin SATA,8-pin PCIe,24-pin ATX,4-pin fan,B
+U6-046,3.0 Hardware,Which firmware interface replaced the traditional startup firmware on modern boards?,UEFI,CMOS,POST,ACPI,A
+U6-047,3.0 Hardware,Which component stores keys used for full disk encryption?,A firmware ROM,A TPM module,A CMOS battery,A chipset bridge,B
+U6-048,3.0 Hardware,What does removing the CMOS battery accomplish?,It updates the firmware version,It resets the network adapter,It clears stored firmware settings,It erases the system drive,C
+U6-049,3.0 Hardware,Which printer type uses a print head that strikes an inked ribbon?,Inkjet,Thermal,Impact,Laser,C
+U6-050,3.0 Hardware,Which laser printing step removes residual toner from the drum surface?,Developing,Cleaning,Charging,Fusing,B
+U6-051,3.0 Hardware,Which laser printer component applies heat and pressure to bond toner to paper?,The fuser,The drum,The transfer roller,The pickup roller,A
+U6-052,3.0 Hardware,Which consumable is replaced most often on an inkjet printer?,The fuser unit,The imaging drum,The transfer belt,The ink cartridge,D
+U6-053,3.0 Hardware,Which display connection carries analog video only?,HDMI,DisplayPort,USB-C,VGA,D
+U6-054,3.0 Hardware,Which display specification states the number of pixels shown on screen?,Refresh rate,Response time,Aspect ratio,Resolution,D
+U6-055,3.0 Hardware,Which expansion slot standard is used by current add-in cards?,ISA,AGP,PCIe,PCI-X,C
+U6-056,3.0 Hardware,Which drive type uses flash storage with no moving parts?,An optical disc drive,A magnetic tape drive,A solid state drive,A hard disk drive,C
+U6-057,3.0 Hardware,Which tool measures voltage on a power supply rail?,A cable crimper,A multimeter,A tone probe,A punchdown tool,B
+U6-058,3.0 Hardware,Which practice protects components from electrostatic discharge during service?,A cotton work glove,A grounded wrist strap,A rubber floor mat,A plastic parts tray,B
+U6-059,3.0 Hardware,Which motherboard form factor is the standard full-size desktop board?,Nano ITX,ATX,Mini ITX,Micro ATX,B
+U6-060,3.0 Hardware,Which component provides temporary working storage that clears at power off?,System memory,The hard drive,The firmware chip,The optical drive,A
+U6-061,3.0 Hardware,Which material sits between the processor and the heat sink to improve heat transfer?,Thermal paste,A fan shroud,A dust filter,A drive caddy,A
+U6-062,4.0 Virtualization and Cloud Computing,Which hypervisor type runs as an application on top of an existing operating system?,Type 1,Type 0,Type 3,Type 2,D
+U6-063,4.0 Virtualization and Cloud Computing,Which cloud deployment model dedicates infrastructure to a single organization?,Community,Private,Public,Hybrid,B
+U6-064,4.0 Virtualization and Cloud Computing,Which cloud deployment model shares infrastructure among organizations with common needs?,Private,Public,Distributed,Community,D
+U6-065,4.0 Virtualization and Cloud Computing,Which cloud characteristic lets users provision resources without contacting the provider?,Measured billing service,Shared resource pooling,Broad network access,On-demand self-service,D
+U6-066,4.0 Virtualization and Cloud Computing,Which component allocates physical resources to virtual machines?,The file system,The hypervisor,The guest agent,The boot loader,B
+U6-067,4.0 Virtualization and Cloud Computing,Which file represents a virtual machine's storage on the host?,A system page file,A swap partition,A master boot record,A virtual disk file,D
+U6-068,4.0 Virtualization and Cloud Computing,What does a virtual machine snapshot provide?,A revert point for changes,A permanent archival backup,A faster processor clock,A larger memory allocation,A
+U6-069,4.0 Virtualization and Cloud Computing,Which virtual network mode gives a guest an address on the physical network?,Internal,Isolated,Bridged,Host-only,C
+U6-070,4.0 Virtualization and Cloud Computing,Which virtual network mode allows a guest to communicate with the host only?,Bridged mode,Routed mode,External mode,Host-only,D
+U6-071,4.0 Virtualization and Cloud Computing,Which processor feature must be enabled in firmware to run virtual machines efficiently?,Automatic frequency boosting,Secure boot enforcement,Hardware virtualization support,Simultaneous multithreading support,C
+U6-072,4.0 Virtualization and Cloud Computing,Which model delivers a full desktop operating system to a user from a remote server?,SaaS,PaaS,IaaS,DaaS,D
+U6-073,5.0 Hardware and Network Troubleshooting,Which step of the troubleshooting methodology comes first?,Test the theory,Document findings,Identify the problem,Establish a theory,C
+U6-074,5.0 Hardware and Network Troubleshooting,Which activity belongs to the identify the problem step?,Replacing the power supply,Writing the ticket summary,Verifying the completed repair,Asking the user what changed,D
+U6-075,5.0 Hardware and Network Troubleshooting,A technician tests a theory and it is confirmed. Which step comes next?,Document the outcome,Verify full functionality,Establish a plan of action,Establish a new theory,C
+U6-076,5.0 Hardware and Network Troubleshooting,During which step are preventive measures put in place?,Test the probable cause theory,Document findings and outcomes,Verify full system functionality,Identify the reported problem,C
+U6-077,5.0 Hardware and Network Troubleshooting,A workstation shows a blank screen while the power light blinks amber. What does this indicate?,A disconnected network cable,An incorrect display input,A power or hardware fault,A failed operating system update,C
+U6-078,5.0 Hardware and Network Troubleshooting,A system completes its self-test but reports no bootable device. What should be checked first?,The configured keyboard layout,Boot order and drive detection,The installed antivirus product,The attached monitor cable,B
+U6-079,5.0 Hardware and Network Troubleshooting,A computer emits a burning odor and shuts off. What is the correct first action?,Disconnect power immediately,Restart it in safe mode,Run a full memory test,Update the system firmware,A
+U6-080,5.0 Hardware and Network Troubleshooting,Memory tests fail intermittently on a desktop. What should the technician try?,Reseat the system processor,Replace the power supply,Reset the firmware settings,Test each module individually,D
+U6-081,5.0 Hardware and Network Troubleshooting,A laptop fan runs at full speed continuously. Which cause is most likely?,Blocked vents or dust buildup,An unseated memory module,A failing storage drive,An incorrect display scaling,A
+U6-082,5.0 Hardware and Network Troubleshooting,A drive begins reporting self-monitoring errors. What should the technician do?,Increase the page file size,Back up data and plan replacement,Defragment the affected volume,Reinstall the chipset driver,B
+U6-083,5.0 Hardware and Network Troubleshooting,One member drive fails in a mirrored array. What happens to the data?,It remains available on the mirror,It is lost until restored,It becomes permanently read-only,It must be rebuilt from backup,A
+U6-084,5.0 Hardware and Network Troubleshooting,A monitor reports no signal while the computer is clearly running. What should be checked first?,The graphics driver version,The power saving timeout,The cable and selected input,The display resolution setting,C
+U6-085,5.0 Hardware and Network Troubleshooting,A projected image looks washed out in a brightly lit room. Which factor is responsible?,A clogged intake air filter,Insufficient projector brightness,An incorrect aspect ratio,A failed internal color wheel,B
+U6-086,5.0 Hardware and Network Troubleshooting,A laser printer produces completely blank pages. Which cause is most likely?,An incorrect paper size setting,A worn paper pickup roller,A failed fuser assembly,An unseated toner cartridge,D
+U6-087,5.0 Hardware and Network Troubleshooting,Paper jams occur repeatedly at the same point inside a printer. What should be inspected?,The rollers and paper path,The installed printer driver,The network cable and port,The configured print quality,A
+U6-088,5.0 Hardware and Network Troubleshooting,A printer produces garbled characters on every page from every host. What is the likely cause?,An incorrect or corrupt driver,A low toner cartridge level,A misaligned input paper tray,A conflicting duplex setting,A
+U6-089,5.0 Hardware and Network Troubleshooting,A wireless client associates successfully but cannot reach any resource. What should be checked?,The wireless security type,The configured channel width,The adapter driver version,Addressing and gateway settings,D
+U6-090,5.0 Hardware and Network Troubleshooting,Several users report slow file access in the afternoon but not in the morning. What does the pattern suggest?,An expired address lease,A misconfigured default gateway,Congestion during peak hours,A failing switch uplink port,C
+U6-091,5.0 Hardware and Network Troubleshooting,One workstation cannot reach any network resource while its neighbors are unaffected. What is checked first?,The service provider circuit,The wireless channel plan,Its cable and link status,The building distribution switch,C
+U6-092,5.0 Hardware and Network Troubleshooting,Connectivity drops intermittently for devices near a microwave oven. What is the cause?,A failed name resolution service,An expired address lease,An incorrect subnet mask,Interference on the 2.4 GHz band,D
+U6-093,5.0 Hardware and Network Troubleshooting,A technician replaces a part and the symptom persists. What should happen next?,Document and close the ticket,Verify full system functionality,Replace the adjacent components,Return to establishing a theory,D
+U6-094,5.0 Hardware and Network Troubleshooting,Why is documentation the final step of the methodology?,It builds a record for future issues,It satisfies the ticket close requirement,It confirms the repair was effective,It notifies the user of completion,A
+U6-095,5.0 Hardware and Network Troubleshooting,A laptop runs hot and its case has bulged near the trackpad. What is the correct action?,Remove it from service immediately,Continue charging it to full,Apply pressure to reseat the panel,Run a battery calibration cycle,A
+U6-096,5.0 Hardware and Network Troubleshooting,What does asking whether a problem follows the device or the location accomplish?,It determines the remaining warranty status,It identifies the correct driver package,It narrows the fault to hardware or infrastructure,It satisfies the ticket documentation template,C
+U6-097,5.0 Hardware and Network Troubleshooting,"A desktop powers on only after several attempts, then runs normally for hours. Which component is suspect?",The power supply,The system memory,The storage drive,The cooling fan,A
+U6-098,5.0 Hardware and Network Troubleshooting,Which action confirms that a repair did not break something unrelated?,Rebooting the system one time,Asking the user to report back later,Recording the parts that were used,Testing other functions before closing,D
+U6-099,5.0 Hardware and Network Troubleshooting,A newly installed graphics card produces no output and the system beeps at power-on. What should be checked?,That the card is seated and powered,That the driver is the latest version,That the refresh rate is supported,That the operating system is current,A
+U6-100,5.0 Hardware and Network Troubleshooting,A user's files are inaccessible and firmware does not detect the drive at all. What does this indicate?,A physical or connection failure,A corrupted partition table,An unassigned drive letter,A missing storage driver,A

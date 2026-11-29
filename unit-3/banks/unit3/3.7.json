@@ -1,0 +1,502 @@
+[
+ {
+  "q": "Which cable type best resists electrical interference over a long run between buildings?",
+  "opts": [
+   "Fiber optic",
+   "Coaxial",
+   "Shielded twisted pair",
+   "Unshielded twisted pair"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which wiring standard uses the order White/Orange, Orange, White/Green, Blue, White/Blue, Green, White/Brown, Brown?",
+  "opts": [
+   "Cat 5e",
+   "RS-232",
+   "T568B",
+   "T568A"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A cable is wired T568A on one end and T568B on the other. This is a:",
+  "opts": [
+   "Loopback",
+   "Crossover",
+   "Straight-through",
+   "Rollover"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which connector terminates standard Ethernet twisted pair?",
+  "opts": [
+   "F-connector",
+   "BNC",
+   "RJ45",
+   "RJ11"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which connector terminates coaxial cable for cable internet?",
+  "opts": [
+   "RJ45",
+   "RJ11",
+   "LC",
+   "F-connector"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which fiber connector uses a round bayonet twist-lock?",
+  "opts": [
+   "MTP",
+   "SC",
+   "ST",
+   "LC"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which fiber connector uses a small push-pull body common in dense installs?",
+  "opts": [
+   "LC",
+   "MTRJ",
+   "SC",
+   "ST"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Plenum-rated cable is required primarily for:",
+  "opts": [
+   "Longer runs",
+   "Fire safety",
+   "Lower cost",
+   "Faster speed"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "STP adds which feature that UTP lacks?",
+  "opts": [
+   "A second connector",
+   "A built-in repeater",
+   "Interference shielding",
+   "A fiber core"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which connector is used on an analog telephone line?",
+  "opts": [
+   "RJ45",
+   "RJ11",
+   "F-connector",
+   "LC"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Multimode fiber is best suited for:",
+  "opts": [
+   "City-to-city backbone",
+   "Cable TV",
+   "Telephone wiring",
+   "In-building or campus runs"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Cable run above a drop ceiling used for HVAC airflow must be:",
+  "opts": [
+   "Standard PVC",
+   "Any UTP",
+   "Direct burial",
+   "Plenum-rated"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which device forwards traffic between two different networks?",
+  "opts": [
+   "Router",
+   "Patch panel",
+   "Access point",
+   "Switch"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which device forwards frames on one network by MAC address?",
+  "opts": [
+   "Modem",
+   "Firewall",
+   "Router",
+   "Switch"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which device bridges Wi-Fi clients onto the wired network?",
+  "opts": [
+   "Firewall",
+   "Patch panel",
+   "Access point",
+   "NIC"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A patch panel primarily serves as a:",
+  "opts": [
+   "Cable termination",
+   "Signal booster",
+   "DHCP source",
+   "Traffic filter"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which device converts an ISP fiber signal into Ethernet?",
+  "opts": [
+   "Patch panel",
+   "ONT",
+   "Router",
+   "Modem"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "PoE is used to:",
+  "opts": [
+   "Extend cable length",
+   "Power a device",
+   "Convert over fiber extension",
+   "Provide onboard encryption"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which device filters traffic between networks by rule?",
+  "opts": [
+   "Patch panel",
+   "Access point",
+   "Switch",
+   "Firewall"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A cable modem converts a signal arriving over:",
+  "opts": [
+   "Fiber",
+   "Coaxial",
+   "Cellular",
+   "Satellite"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "NIC stands for:",
+  "opts": [
+   "Node Identification Code",
+   "Network Interface Card",
+   "Network Integrity Check",
+   "Network Internet Connector"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A managed switch adds which capability over an unmanaged one?",
+  "opts": [
+   "MAC forwarding",
+   "Fiber ports only",
+   "A power supply",
+   "Port control"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A typical home 'router' usually also acts as a:",
+  "opts": [
+   "A standalone router unit",
+   "A switch, AP, and modem",
+   "A dedicated firewall box",
+   "A managed core switch"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which is a private IPv4 range?",
+  "opts": [
+   "10.0.0.0/8",
+   "172.32.0.0/16",
+   "8.8.8.0/24",
+   "1.1.1.0/24"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which is NOT a valid private IPv4 range?",
+  "opts": [
+   "172.16.0.0/12",
+   "172.32.0.0/16",
+   "192.168.0.0/16",
+   "10.0.0.0/8"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A device showing a 169.254.x.x address indicates:",
+  "opts": [
+   "APIPA",
+   "CIDR",
+   "Loopback",
+   "Static IP"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "An IPv4 address is how many bits?",
+  "opts": [
+   "32",
+   "16",
+   "64",
+   "128"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "An IPv6 address is how many bits?",
+  "opts": [
+   "32",
+   "128",
+   "64",
+   "256"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which class covers first-octet 1 to 126?",
+  "opts": [
+   "B",
+   "A",
+   "D",
+   "C"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which class covers first-octet 192 to 223?",
+  "opts": [
+   "D",
+   "B",
+   "C",
+   "A"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which class is reserved for multicast?",
+  "opts": [
+   "D",
+   "B",
+   "A",
+   "C"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "The 127.0.0.0/8 block is reserved for:",
+  "opts": [
+   "Private Class A",
+   "Loopback",
+   "Multicast",
+   "Tunneling"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Default mask for a Class C network:",
+  "opts": [
+   "255.255.255.255",
+   "255.255.0.0",
+   "255.255.255.0",
+   "255.0.0.0"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "The address 172.32.5.10 is:",
+  "opts": [
+   "Multicast",
+   "Private",
+   "Loopback",
+   "Public"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "An IPv6 address is written in:",
+  "opts": [
+   "Binary",
+   "Decimal",
+   "Octal",
+   "Hexadecimal"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which port is used by DNS?",
+  "opts": [
+   "80",
+   "21",
+   "443",
+   "53"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which port is used by HTTPS?",
+  "opts": [
+   "3389",
+   "443",
+   "445",
+   "80"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which ports are used by DHCP?",
+  "opts": [
+   "25",
+   "53",
+   "20 / 21",
+   "67 / 68"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which protocol is connection-oriented and confirms delivery?",
+  "opts": [
+   "ICMP",
+   "UDP",
+   "TCP",
+   "ARP"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which port is used by RDP?",
+  "opts": [
+   "389",
+   "445",
+   "3389",
+   "22"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which port is used by SSH?",
+  "opts": [
+   "25",
+   "22",
+   "23",
+   "21"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "DNS primarily provides:",
+  "opts": [
+   "Name resolution",
+   "Rule filtering",
+   "Traffic encryption",
+   "Address assignment"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "DHCP primarily provides:",
+  "opts": [
+   "Name resolution",
+   "Encrypted tunnels",
+   "Network segmentation",
+   "Automatic addressing"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A VLAN is used to:",
+  "opts": [
+   "Segment a network logically",
+   "Assign static IPs",
+   "Convert IPv4 to IPv6",
+   "Separate fiber and copper"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A VPN primarily provides:",
+  "opts": [
+   "A longer cable run",
+   "Automatic addressing",
+   "Name resolution",
+   "An encrypted tunnel"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which connection type runs over copper telephone lines?",
+  "opts": [
+   "Cable",
+   "Satellite",
+   "DSL",
+   "Fiber"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which connection type terminates fiber at an ONT in the home?",
+  "opts": [
+   "DSL",
+   "Cable",
+   "FTTH",
+   "Cellular"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A single home or small office network is a:",
+  "opts": [
+   "LAN",
+   "SAN",
+   "MAN",
+   "WAN"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which tool attaches a connector to a cable end?",
+  "opts": [
+   "Tone generator",
+   "Loopback plug",
+   "Crimper",
+   "Cable tester"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which tool checks a finished run for continuity and wiremap?",
+  "opts": [
+   "Wi-Fi analyzer",
+   "Crimper",
+   "Punch-down tool",
+   "Cable tester"
+  ],
+  "correct": 3
+ }
+]

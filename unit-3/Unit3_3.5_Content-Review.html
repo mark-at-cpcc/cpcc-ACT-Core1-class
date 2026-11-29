@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Unit 3 &mdash; 3.5 Content Review | CompTIA A+ Core 1</title>
+    <link rel="stylesheet" href="_design/cpcc-course-design.css">
+    <link rel="stylesheet" href="_design/cpcc-engine.css">
+    <script src="_design/cpcc-course-design.js" defer></script>
+    <style>
+        /* Page-level figure styles, carried from the Core 1 page (Style Rule: documented exception) */
+        .conn-img { max-width: 140px; max-height: 105px; width: auto; height: auto; display: inline-block; background: var(--white); padding: 4px; border: 2px solid var(--primary-main); border-radius: var(--radius-md); box-shadow: 0 2px 5px rgba(0,0,0,0.18); }
+    </style>
+</head>
+<body>
+    <div class="course-container">
+<header class="module-header">
+    <div class="module-label">Unit 3 &middot; Networking Foundations &middot; Section 3.5</div>
+    <h1 class="module-title">Content Review</h1>
+    <p class="module-subtitle">CompTIA A+ Core 1 - Domains 2.0 and 3.0</p>
+</header>
+        <nav class="toc" id="tocNav">
+            <div class="toc-header">Unit 3 Index</div>
+            <div class="toc-item"><a href="Unit3_3.1_Overview.html">3.1 &mdash; Unit Overview and Schedule</a></div>
+            <div class="toc-item"><a href="Unit3_3.2_Pre-Assessment.html">3.2 &mdash; Unit Pre-Assessment</a></div>
+            <div class="toc-item"><a href="Unit3_3.3_Reading-Assignment.html">3.3 &mdash; Reading Assignment</a></div>
+            <div class="toc-item"><a href="Unit3_3.4_Video-Assignment.html">3.4 &mdash; Video Assignment</a></div>
+            <div class="toc-item current" id="tocCurrent">3.5 &mdash; Content Review</div>
+            <div class="toc-item"><a href="Unit3_3.6_Labs.html">3.6 &mdash; Classroom/Home Labs</a></div>
+            <div class="toc-item"><a href="Unit3_3.7_Practice-Question.html">3.7 &mdash; Practice Question</a></div>
+            <div class="toc-item"><a href="Unit3_3.8_NETLAB-Labs.html">3.8 &mdash; Online Labs: NETLAB</a></div>
+            <div class="toc-item"><a href="Unit3_3.9_Reflection.html">3.9 &mdash; Reflection Activity</a></div>
+            <div class="toc-item"><a href="Unit3_3.10_Unit-Test.html">3.10 &mdash; Unit Test</a></div>
+            <div class="toc-item"><a href="Unit3_3.11_Ticket-Exercises.html">3.11 &mdash; Unit 3 Ticket Exercises</a></div>
+            <div class="toc-item"><a href="Unit3_3.A.1_PBQ-6.html">3.A.1 &mdash; PBQ 6: Match the Port to the Protocol</a></div>
+            <div class="toc-item"><a href="Unit3_3.A.2_PBQ-7.html">3.A.2 &mdash; PBQ 7: Identify Network Media and Connectors</a></div>
+            <div class="toc-item"><a href="../index.html" data-contents-link>Return to Course Index</a></div>
+        </nav>
+        <div class="content-area">
+<p class="text-muted">The core concepts for this week, in plain terms, before you go deep in the full chapter reading.</p>
+<div class="tech-box"><div class="callout-title">Technical Overview</div><div class="callout-content"><p>This section walks through the core concepts for Unit 3 before you hit the full chapter reading in 3.3: network cables and connectors, common network hardware, IPv4/IPv6 addressing fundamentals, ports and protocols, internet connection and network types, and the tools that go with all of it.</p></div></div>
+<div class="plain-box"><div class="callout-title">In Plain Terms</div><div class="callout-content"><p>Think of this section as the trailer, not the movie. It gives you the shape of the week so the full reading in 3.3 has something to attach to, instead of hitting you cold.</p></div></div>
+<h2>Network Cables &amp; Connectors</h2>
+<p>Every network relies on some form of <strong>network media</strong> — the physical pathway that carries data from one device to another. There are two types of network media: <strong>wired</strong> and <strong>wireless</strong>. Both are physical media. Wired media carries signals as electrical pulses over copper or as light over fiber; wireless media carries signals as radio waves through the air. Wireless is still a physical medium — the radio waves are real, physical signals traveling through space — it simply doesn't use a cable you can hold in your hand.</p>
+<p>This unit focuses entirely on <strong>wired</strong> connections: the cables, connectors, and wiring standards that make up a physical, cabled network. Wireless media — Wi-Fi standards, access point placement, and radio frequency behavior — is covered in a later unit. For now, every cable and connector below is part of the wired world.</p>
+<h3>Wired Media</h3>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Cable Type</th><th>Common Use</th><th>Typical Connector(s)</th><th>Type</th></tr></thead>
+                    <tbody>
+                        <tr><td>Twisted pair (UTP / STP)</td><td>Standard Ethernet networking, wall-to-closet runs</td><td>RJ45</td><td>Copper</td></tr>
+                        <tr><td>Coaxial</td><td>Cable internet, legacy networks, video distribution</td><td>F-connector</td><td>Copper</td></tr>
+                        <tr><td>Fiber optic (single-mode / multimode)</td><td>High-speed, long-distance, interference-free links</td><td>SC, ST, LC</td><td>Optical</td></tr>
+                        <tr><td>Phone lines (POTS)</td><td>Traditional analog telephone service</td><td>RJ11</td><td>Copper</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="definition"><div class="definition-term">UTP vs. STP</div><p class="definition-text">Unshielded twisted pair (UTP) is standard office/home cabling. Shielded twisted pair (STP) adds a foil or braided shield around the conductors to resist electrical interference — common near heavy machinery, elevator shafts, or long outdoor/direct-burial runs.</p></div>
+<div class="definition"><div class="definition-term">Plenum-Rated Cable</div><p class="definition-text">Cable jacketed with a fire-retardant, low-smoke material required by building code any time cable runs through a plenum space — the area above a drop ceiling or below a raised floor used for HVAC airflow.</p></div>
+<h3>Wire Pairs Inside the Cable</h3>
+<p>A standard twisted pair network cable contains <strong>four pairs of wires</strong> — eight individual conductors in total. Each pair is twisted together along the length of the cable, and the amount of twist is engineered specifically to cancel out electromagnetic interference between pairs. This is why it's called "twisted pair": the twisting isn't decorative, it's what keeps the signal clean. All four pairs (eight conductors) are what get terminated into an RJ45 connector following the T568A or T568B standard, and modern Gigabit Ethernet uses all four pairs to move data.</p>
+<p>By contrast, common <strong>telephone cable</strong> typically contains only <strong>two pairs of wires</strong> — four conductors — and often uses just one pair for a single phone line. This is one reason a telephone connector (RJ11) is physically narrower than a network connector (RJ45): it simply has fewer conductors to accommodate. You cannot reliably run modern Ethernet over standard telephone cable, because the missing pairs and the lower construction quality can't carry the signal.</p>
+<div class="callout callout-warning"><div class="callout-title">Don't Confuse the Two</div><div class="callout-content"><p>An RJ11 telephone jack and an RJ45 network jack look similar at a glance, and an RJ11 plug will even fit loosely into an RJ45 port. They are not interchangeable — the conductor count and wiring are different, and mixing them will not produce a working network connection.</p></div></div>
+<h3>Coaxial Cable Construction and Limitations</h3>
+<p>Coaxial cable is built very differently from twisted pair. Instead of multiple twisted pairs, it uses a <strong>single central copper conductor</strong> that carries the signal, surrounded in layers: a plastic insulating layer (the dielectric) around the center conductor, then a braided metal shield (and often a foil layer) that blocks outside interference, and finally an outer protective jacket. The name "coaxial" comes from the fact that the center conductor and the shield share the same central axis.</p>
+<p>That heavy shielding gives coaxial cable strong resistance to electromagnetic interference, which is why it was long used for cable television and cable internet service, terminated with an F-connector. Its main limitations compared to twisted pair and fiber are that it is thicker and less flexible, harder to route and terminate in tight spaces, and it carries a single signal path rather than the multiple pairs that let twisted pair handle full-duplex Gigabit traffic. In modern networking it survives mainly as the cable that delivers internet from the provider to a cable modem, rather than as wiring inside the local network itself.</p>
+<div class="key-concept"><h4>T568A and T568B Wiring Standards</h4><p>Both standards define the same eight-conductor color order, just with the green and orange pairs swapped:</p><ul><li><strong>T568A:</strong> White/Green, Green, White/Orange, Blue, White/Blue, Orange, White/Brown, Brown</li><li><strong>T568B:</strong> White/Orange, Orange, White/Green, Blue, White/Blue, Green, White/Brown, Brown</li></ul><p>A cable wired to the same standard on both ends is a <strong>straight-through</strong> cable, used for connecting dissimilar devices (computer to switch). A cable wired to T568A on one end and T568B on the other is a <strong>crossover</strong> cable, historically used to connect similar devices directly (switch to switch). Most modern NICs auto-detect and correct for this, a technology called Auto-MDIX — covered next.</p></div>
+<div class="key-concept"><h4>Auto-MDIX</h4><p>Auto-MDIX (Automatic Medium-Dependent Interface Crossover) is a technology built into modern network ports that automatically detects how a cable is wired and adjusts the port's transmit and receive pairs to match. In practical terms, it means the port figures out whether it needs a straight-through or a crossover connection and corrects for it on its own.</p><p>Because nearly all current NICs, switches, and routers include Auto-MDIX, the distinction between straight-through and crossover cables is effectively <strong>obsolete in the real world</strong> — you can generally plug any properly terminated twisted pair cable between two devices and it will work. That said, straight-through and crossover cables are still <strong>fully functional</strong>, and the wiring standards behind them remain fair game on the exam. Older equipment without Auto-MDIX still depends on the correct cable type, so knowing the difference matters even though the technology has made it a non-issue on modern hardware.</p></div>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Optical Media Connectors</th><th>Illustration</th><th>Shape</th><th>Notes</th></tr></thead>
+                    <tbody>
+                        <tr><td>SC (Subscriber Connector)</td><td style="text-align:center;"><img src="images/3.5_fig-01.jpg" alt="SC (Subscriber Connector)" class="conn-img"></td><td>Square, push-pull</td><td>Simple to use, common in patch panels</td></tr>
+                        <tr><td>ST (Straight Tip)</td><td style="text-align:center;"><img src="images/3.5_fig-02.jpg" alt="ST (Straight Tip)" class="conn-img"></td><td>Round, bayonet twist-lock</td><td>Older style, still found in legacy installs</td></tr>
+                        <tr><td>LC (Lucent Connector)</td><td style="text-align:center;"><img src="images/3.5_fig-03.jpg" alt="LC (Lucent Connector)" class="conn-img"></td><td>Small square, push-pull</td><td>Smaller form factor, common in dense installs</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<h3>Copper Media Connectors</h3>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Copper Media Connectors</th><th>Illustration</th><th>Wiring Number</th><th>Usage</th><th>Notes</th></tr></thead>
+                    <tbody>
+                        <tr><td>RJ45</td><td style="text-align:center;"><img src="images/3.5_fig-04.jpg" alt="RJ45" class="conn-img"></td><td>8P8C (8 conductors, 4 pairs)</td><td>LAN horizontal</td><td>Standard Ethernet termination for twisted pair; the connector at the wall jack and the workstation</td></tr>
+                        <tr><td>RJ11</td><td style="text-align:center;"><img src="images/3.5_fig-05.jpg" alt="RJ11" class="conn-img"></td><td>6P2C (2 conductors, 1 pair)</td><td>WAN</td><td>Analog telephone (POTS) line entering from the service provider</td></tr>
+                        <tr><td>F-connector</td><td style="text-align:center;"><img src="images/3.5_fig-06.jpg" alt="F-connector" class="conn-img"></td><td>1 conductor (coaxial)</td><td>WAN</td><td>Threaded coaxial connector for cable internet and cable TV from the provider</td></tr>
+                        <tr><td>Punchdown block (66/110)</td><td style="text-align:center;"><img src="images/3.5_fig-07.jpg" alt="Punchdown block (66/110)" class="conn-img"></td><td>Multiple pairs</td><td>LAN vertical</td><td>Fixed termination point where cable-run pairs are punched down in the telecom room or patch panel backbone</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="definition"><div class="definition-term">Copper Connectors</div><p class="definition-text"><strong>RJ11</strong> — telephone line connections (4 or 6 conductor). <strong>RJ45</strong> — standard Ethernet networking (8 conductor). <strong>F-connector</strong> — coaxial cable, used for cable internet and cable TV. <strong>Punchdown block</strong> — a fixed termination point where individual twisted-pair wires are pressed (punched down) into slotted contacts, commonly found on patch panels and 66/110 blocks in a wiring closet.</p></div>
+<h2>Network Hardware</h2>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Device</th><th>What It Does</th></tr></thead>
+                    <tbody>
+                        <tr><td>Router</td><td>Forwards traffic between different networks &mdash; the device that connects your home or office network to the internet</td></tr>
+                        <tr><td>Switch (unmanaged / managed)</td><td>Connects multiple devices on the same network, forwarding traffic by MAC address; managed switches add VLANs, port configuration, and monitoring</td></tr>
+                        <tr><td>Access point</td><td>Provides wireless connectivity, bridging Wi-Fi clients onto the wired network</td></tr>
+                        <tr><td>Patch panel</td><td>A fixed termination point for cable runs, allowing flexible reconnections at the switch side without disturbing the wall-to-closet wiring</td></tr>
+                        <tr><td>Firewall</td><td>Filters traffic between networks based on security rules</td></tr>
+                        <tr><td>Modem (cable / DSL)</td><td>Converts a signal from the ISP's network (coax or phone line) into Ethernet the router can use</td></tr>
+                        <tr><td>ONT (Optical Network Terminal)</td><td>Converts a fiber optic signal from the ISP into Ethernet, the fiber equivalent of a modem</td></tr>
+                        <tr><td>NIC (Network Interface Card)</td><td>The hardware in a device that provides its physical network connection, wired or wireless</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="definition"><div class="definition-term">Power over Ethernet (PoE)</div><p class="definition-text">A standard that delivers electrical power to a device — commonly an access point, IP camera, or VoIP phone — over the same twisted-pair cable that carries its network data, eliminating the need for a separate power outlet at the device.</p></div>
+<div class="callout callout-info"><div class="callout-title">One Box, Many Devices</div><div class="callout-content"><p>A typical home "router" is usually a router, switch, access point, modem, and basic firewall combined into a single unit. On the exam and in the field, be ready to identify each function separately even when they live in one physical box.</p></div></div>
+<h2>Logical and Physical Addressing</h2>
+<p>Every device on a network carries two different kinds of address at the same time, and they do two different jobs. Confusing the two is one of the most common early mistakes in networking, so it's worth getting straight before we go further into IP.</p>
+<div class="definition"><div class="definition-term">Physical Address (MAC Address)</div><p class="definition-text">A <strong>physical address</strong> is permanently tied to a piece of hardware — specifically the network interface that connects a device to the network. These are called <strong>MAC addresses</strong>. Every physical address is globally unique, burned into the hardware at the factory, and it identifies that one specific interface and no other. Physical addresses are <strong>not routed onto the Internet</strong>; they stay on the local network, which keeps a device's permanent hardware identity from being exposed publicly.</p></div>
+<div class="definition"><div class="definition-term">Logical Address (IP Address)</div><p class="definition-text">A <strong>logical address</strong> is assigned by software rather than built into hardware, and it can be reused. These are <strong>IP addresses</strong>, assigned to a known host or NIC connection either manually (static) or automatically by DHCP (dynamic). Because they are assigned rather than permanent, logical addresses can change — a laptop gets one address on the office network and a different one at home — and the same private address can be reused on thousands of separate networks.</p></div>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Characteristic</th><th>Physical Address (MAC)</th><th>Logical Address (IP)</th></tr></thead>
+                    <tbody>
+                        <tr><td>Assigned by</td><td>Manufacturer, burned into hardware</td><td>Software &mdash; static entry or DHCP</td></tr>
+                        <tr><td>Changeable</td><td>Permanent to the interface</td><td>Can change; reusable</td></tr>
+                        <tr><td>Uniqueness</td><td>Globally unique</td><td>Unique only within its network</td></tr>
+                        <tr><td>Scope</td><td>Local network only</td><td>Local network and, if public, the Internet</td></tr>
+                        <tr><td>Routed onto the Internet</td><td>No</td><td>Yes, when public</td></tr>
+                        <tr><td>Used by</td><td>Switches, on the local segment</td><td>Routers, between networks</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="key-concept"><h4>How the Two Work Together</h4><p>Think of the logical address as a street address and the physical address as the specific mailbox that address belongs to. Follow a single message from the moment you hit send:</p><ul><li><strong>Leaving your device.</strong> Your computer knows the destination's IP address, but it can't reach the Internet on its own. It looks at the destination IP, sees it isn't on the local network, and addresses the frame to the <strong>MAC address of the router</strong> — the local doorway out. The destination IP stays untouched inside the packet the whole time.</li><li><strong>Crossing your local network.</strong> The switch reads only the <strong>MAC address</strong> and forwards the frame to the correct port until it reaches the router. Switches never look at IP addresses.</li><li><strong>Going out to the Internet.</strong> The router strips off the local MAC addressing, applies its own public IP, and sends the packet on using the <strong>destination IP address</strong>. This is the security point from earlier: your device's MAC address never leaves the local network.</li><li><strong>Router to router.</strong> Across the Internet, each router reads the <strong>destination IP</strong> to decide the next hop, rewriting the MAC addressing at every step for the next link in the chain.</li><li><strong>Arriving at the destination network.</strong> The final router uses the IP address to know the packet has arrived, then uses the <strong>MAC address</strong> of the destination device to hand it to the exact machine.</li></ul><p>The pattern to remember: the <strong>IP address stays constant end to end</strong> and gets the message to the right network, while the <strong>MAC address changes at every hop</strong> and moves it across each individual network. Routers work on IP; switches work on MAC.</p></div>
+<h2>MAC Address Fundamentals</h2>
+<div class="definition"><div class="definition-term">MAC Address</div><p class="definition-text">A Media Access Control address is a <strong>48-bit</strong> address assigned to a network interface, written as <strong>twelve hexadecimal digits</strong> — six pairs separated by colons or hyphens, such as <strong>00:1A:2B:3C:4D:5E</strong>. Because it is hexadecimal, only the digits 0–9 and the letters A–F appear.</p></div>
+<div class="key-concept"><h4>The Two Halves of a MAC Address</h4><p>A MAC address splits evenly into two 24-bit halves, and knowing which half is which is commonly tested:</p><ul><li><strong>First half (first 6 hex digits) — OUI:</strong> the Organizationally Unique Identifier, assigned to the manufacturer. Every interface built by that manufacturer starts with the same OUI, which is why you can often identify a device's maker from its MAC address alone.</li><li><strong>Second half (last 6 hex digits):</strong> the unique serial value the manufacturer assigns to that specific interface.</li></ul><p>Together, the two halves guarantee that no two interfaces anywhere share the same address.</p></div>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Attribute</th><th>Detail</th></tr></thead>
+                    <tbody>
+                        <tr><td>Length</td><td>48 bits</td></tr>
+                        <tr><td>Written as</td><td>12 hexadecimal digits in 6 pairs</td></tr>
+                        <tr><td>Separators</td><td>Colons or hyphens</td></tr>
+                        <tr><td>Valid characters</td><td>0&ndash;9 and A&ndash;F</td></tr>
+                        <tr><td>First 24 bits</td><td>OUI &mdash; identifies the manufacturer</td></tr>
+                        <tr><td>Last 24 bits</td><td>Unique to the individual interface</td></tr>
+                        <tr><td>Operates at</td><td>The local network segment; used by switches</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="callout callout-tip"><div class="callout-title">Finding a MAC Address</div><div class="callout-content"><p>On Windows, <strong>ipconfig /all</strong> lists it as the Physical Address for each adapter. On Linux or macOS, <strong>ifconfig</strong> or <strong>ip a</strong> shows it. A device with both wired and wireless interfaces has a <strong>separate MAC address for each one</strong> — the address belongs to the interface, not to the computer as a whole.</p></div></div>
+<div class="callout callout-warning"><div class="callout-title">MAC Spoofing</div><div class="callout-content"><p>Although a MAC address is burned into the hardware, software can override the value a device reports. This is called <strong>MAC spoofing</strong>. It has legitimate uses, such as replacing a failed device without reconfiguring the network, but it is also used to bypass MAC filtering on a wireless network — which is why MAC filtering alone is not considered a strong security control.</p></div></div>
+<h2>IP Addressing Fundamentals</h2>
+<div class="definition"><div class="definition-term">IPv4</div><p class="definition-text">A 32-bit address written as four decimal numbers (octets) separated by periods, e.g. 192.168.1.10. Each octet is made up of <strong>8 bits</strong>, and 8 bits together form one <strong>byte</strong> — so every octet is exactly one byte, and the four octets add up to the full 32 bits of the address. The available address space is exhausted at the public internet level, which is part of why IPv6 exists.</p></div>
+<div class="callout callout-tip"><div class="callout-title">Test-Taking Tips — IPv4</div><div class="callout-content"><div class="table-container">
+                        <table>
+                            <thead><tr><th>Remember for IPv4</th></tr></thead>
+                            <tbody>
+                                <tr><td>32-bit address</td></tr>
+                                <tr><td>4 octets of 8 bits each (1 byte per octet), separated by periods</td></tr>
+                                <tr><td>Each octet ranges from 0 to 255</td></tr>
+                                <tr><td>Approximately 4.3 billion addresses available</td></tr>
+                                <tr><td>Requires a subnet mask</td></tr>
+                                <tr><td>No more than 4 sets of octets</td></tr>
+                            </tbody>
+                        </table>
+                    </div></div></div>
+<div class="definition"><div class="definition-term">IPv6</div><p class="definition-text">A 128-bit address written as eight groups of hexadecimal digits separated by colons, e.g. 2001:0db8:85a3:0000:0000:8a2e:0370:7334. The vastly larger address space removes the scarcity problem that drives IPv4 workarounds like NAT.</p></div>
+<div class="callout callout-tip"><div class="callout-title">Test-Taking Tips — IPv6</div><div class="callout-content"><div class="table-container">
+                        <table>
+                            <thead><tr><th>Remember for IPv6</th></tr></thead>
+                            <tbody>
+                                <tr><td>128-bit address</td></tr>
+                                <tr><td>8 hextets of 4 hexadecimal digits each</td></tr>
+                                <tr><td>Hextets are separated by colons</td></tr>
+                                <tr><td>Only the letters A&ndash;F and the numbers 0&ndash;9</td></tr>
+                                <tr><td>Repeating zeroes can be omitted only once, using a double colon (::)</td></tr>
+                                <tr><td>The double colon (::) may be used only once in an address</td></tr>
+                            </tbody>
+                        </table>
+                    </div></div></div>
+<div class="key-concept"><h4>Omitting Zeroes in an IPv6 Address</h4><p>IPv6 addresses are long, so the standard allows two shortcuts to make them easier to write. Take the full address <strong>2001:0db8:0000:0000:0000:0000:0370:7334</strong> as an example.</p><p><strong>Rule 1 — drop leading zeroes.</strong> Within any single hextet, leading zeroes can be removed. So <strong>0db8</strong> becomes <strong>db8</strong>, and <strong>0370</strong> becomes <strong>370</strong>. A hextet of <strong>0000</strong> can be shortened all the way down to a single <strong>0</strong>.</p><p><strong>Rule 2 — collapse one run of all-zero hextets with a double colon.</strong> A single continuous run of hextets that are all zeroes can be replaced entirely by a double colon (::). Applying both rules, the example above becomes <strong>2001:db8::370:7334</strong>.</p><p>The catch: the double colon can appear <strong>only once</strong> in an address. If two separate runs of zeroes existed, using :: for both would make it impossible to know how many zero hextets belong to each gap, so only the longer run gets collapsed and the other is written out. This one-time limit is the rule most often tested and most often missed.</p></div>
+<div class="key-concept"><h4>CIDR Notation</h4><p>CIDR (Classless Inter-Domain Routing) notation is a shorthand way to write a subnet mask by adding a slash and a number to the end of an IP address — for example, <strong>192.168.1.1/24</strong>. The number after the slash tells you how many bits, counting from the left, make up the network portion of the address.</p><p>Since an IPv4 address is 32 bits total, a <strong>/24</strong> means the first 24 bits identify the network and the remaining 8 bits identify the host — which is the same thing as the subnet mask 255.255.255.0. Likewise <strong>/16</strong> equals 255.255.0.0, and <strong>/8</strong> equals 255.0.0.0. CIDR simply lets you express that same mask with two or three characters instead of writing out all four octets, which is why you'll see it everywhere in modern networking.</p></div>
+<div class="key-concept"><h4>The Five Classes of IPv4 Addresses</h4><p>Before CIDR (Classless Inter-Domain Routing) became the modern standard, every IPv4 address belonged to one of five classes, determined by the value of the first octet. You'll still see class boundaries referenced constantly — especially because the private address ranges live inside them — so it's worth knowing all five, even though only <strong>Classes A, B, and C are the ones that actually matter day to day</strong>. Class D is reserved for multicast traffic and Class E is reserved for experimental use; neither is assigned to devices on a network.</p></div>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Class</th><th>First Octet Range</th><th>Default Subnet Mask</th><th>Default CIDR</th><th>Typical Use</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>A</strong></td><td>1 &ndash; 126</td><td>255.0.0.0</td><td>/8</td><td>Very large networks &mdash; millions of hosts per network</td></tr>
+                        <tr><td><strong>B</strong></td><td>128 &ndash; 191</td><td>255.255.0.0</td><td>/16</td><td>Medium to large networks &mdash; tens of thousands of hosts</td></tr>
+                        <tr><td><strong>C</strong></td><td>192 &ndash; 223</td><td>255.255.255.0</td><td>/24</td><td>Small networks &mdash; the size of most homes and small offices</td></tr>
+                        <tr><td>D</td><td>224 &ndash; 239</td><td>&mdash;</td><td>&mdash;</td><td>Reserved for multicast, not assigned to hosts</td></tr>
+                        <tr><td>E</td><td>240 &ndash; 255</td><td>&mdash;</td><td>&mdash;</td><td>Reserved for experimental use, not assigned to hosts</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="callout callout-warning"><div class="callout-title">Common Exam Trap</div><div class="callout-content"><p>127 falls inside the Class A numeric range, but the entire 127.0.0.0/8 block is reserved for loopback addresses (127.0.0.1 is "localhost") and is never assigned to a real host. The usable Class A range for host addressing is effectively 1–126.</p></div></div>
+<p>Each of the three usable classes sets aside its own private address block.</p>
+<p>Private range addresses are only usable on a LAN, and are not routable onto the WAN. Only public addresses can be used on the WAN and are not usable on a LAN. Routers are the only network device that can hold either of these addresses. All other devices are one or the other.</p>
+<p>Here's how the private ranges you'll be tested on map back to the classes they come from:</p>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Class</th><th>Full Class Range (Public + Private)</th><th>Private Range</th><th>Private CIDR</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>A</strong></td><td>1.0.0.0 &ndash; 126.255.255.255</td><td>10.0.0.0 &ndash; 10.255.255.255</td><td>10.0.0.0/8</td></tr>
+                        <tr><td><strong>B</strong></td><td>128.0.0.0 &ndash; 191.255.255.255</td><td>172.16.0.0 &ndash; 172.31.255.255</td><td>172.16.0.0/12</td></tr>
+                        <tr><td><strong>C</strong></td><td>192.0.0.0 &ndash; 223.255.255.255</td><td>192.168.0.0 &ndash; 192.168.255.255</td><td>192.168.0.0/16</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="callout callout-tip"><div class="callout-title">Why This Still Matters</div><div class="callout-content"><p>Real-world networks today use CIDR and variable-length subnet masks instead of rigid class boundaries, so you'll rarely hear someone say "that's a Class C network" in the field. But the class system is still the fastest way to recognize a private address on sight, and it explains why 172's private block is oddly narrow (172.16–172.31 only, not the full 172.0–172.255 Class B range) and why 192.168.0.0/16 is really 256 Class C–sized networks bundled together rather than one native Class B block.</p></div></div>
+<div class="callout callout-warning"><div class="callout-title">Common Exam Trap</div><div class="callout-content"><p>The 172 private range only covers 172.16.0.0 through 172.31.255.255. An address like 172.32.x.x or 172.10.x.x looks private at a glance but is actually a public address — check the second octet carefully.</p></div></div>
+<div class="definition"><div class="definition-term">APIPA (Automatic Private IP Addressing)</div><p class="definition-text">When a device is configured for DHCP but cannot reach a DHCP server, Windows assigns itself an address in the 169.254.0.0/16 range so it can still communicate on the local segment. Seeing a 169.254.x.x address on a device is a strong sign that DHCP is unreachable.</p></div>
+<div class="key-concept"><h4>Static vs. Dynamic Addressing</h4><p><strong>Static</strong> addressing means a technician manually assigns and fixes an IP address on a device — common for servers, printers, and network hardware that other devices need to find at a predictable address. <strong>Dynamic</strong> addressing means a DHCP server assigns the address automatically, typically for lease renewal after a set period — the default for most client devices.</p></div>
+<div class="definition"><div class="definition-term">DHCP (Dynamic Host Configuration Protocol)</div><p class="definition-text">DHCP is the service that makes dynamic addressing work. When a device joins the network, DHCP automatically hands it an IP address from a defined <strong>pool</strong> of available private addresses — for example, a range like 192.168.1.100 through 192.168.1.200 that the administrator sets aside for this purpose. The device borrows an address from that pool for a period of time (a lease) and returns it when it's no longer needed, so the same addresses can be reused by other devices. This is what lets a new laptop or phone connect and get on the network without anyone manually typing in an address.</p></div>
+<h2>Ports &amp; Protocols</h2>
+<div class="definition"><div class="definition-term">TCP vs. UDP</div><p class="definition-text"><strong>TCP</strong> is connection-oriented and reliable — it establishes a connection first and confirms delivery, at the cost of some overhead. Because it verifies that data arrives and re-sends anything that gets lost, TCP provides <strong>error correction</strong>, which makes it the right choice for important network traffic where every piece must arrive intact — file transfers, web pages, and email. <strong>UDP</strong> is connectionless and fast — it sends data without confirming delivery, favoring speed over reliability. That trade-off suits non-essential digital media traffic where a dropped piece here or there doesn't ruin the experience, such as streaming movies and music, live video, and online video games. Losing a single frame of video is better than pausing everything to re-send it, so that kind of traffic uses UDP.</p></div>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Port</th><th>Protocol</th><th>TCP</th><th>UDP</th></tr></thead>
+                    <tbody>
+                        <tr><td>20</td><td>FTP (data transfer)</td><td>&#10004;</td><td></td></tr>
+                        <tr><td>21</td><td>FTP (control / commands)</td><td>&#10004;</td><td></td></tr>
+                        <tr><td>22</td><td>SSH</td><td>&#10004;</td><td></td></tr>
+                        <tr><td>23</td><td>Telnet</td><td>&#10004;</td><td></td></tr>
+                        <tr><td>25</td><td>SMTP</td><td>&#10004;</td><td></td></tr>
+                        <tr><td>53</td><td>DNS</td><td>&#10004;</td><td>&#10004;</td></tr>
+                        <tr><td>80</td><td>HTTP</td><td>&#10004;</td><td></td></tr>
+                        <tr><td>110</td><td>POP3</td><td>&#10004;</td><td></td></tr>
+                        <tr><td>143</td><td>IMAP</td><td>&#10004;</td><td></td></tr>
+                        <tr><td>443</td><td>HTTPS</td><td>&#10004;</td><td></td></tr>
+                        <tr><td>3389</td><td>RDP</td><td>&#10004;</td><td>&#10004;</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<h2>Internet Connectivity Types</h2>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Connection Type</th><th>How It Works</th><th>ISP Examples (Charlotte area)</th></tr></thead>
+                    <tbody>
+                        <tr><td>DSL/ADSL</td><td>Data travels over existing copper telephone lines</td><td>EarthLink, Windstream</td></tr>
+                        <tr><td>Cable</td><td>Data travels over the same coaxial cable used for cable television</td><td>Spectrum, Xfinity</td></tr>
+                        <tr><td>Fiber (FTTH)</td><td>Fiber optic cable runs directly to the customer premises, terminated at an ONT</td><td>AT&amp;T Fiber, Google Fiber</td></tr>
+                        <tr><td>Satellite</td><td>Signal relayed through an orbiting satellite &mdash; useful where no wired infrastructure exists, at the cost of higher latency</td><td>Starlink, Viasat</td></tr>
+                        <tr><td>Cellular</td><td>Data travels over the cellular network (4G/5G), commonly used for mobile hotspots</td><td>Verizon, AT&amp;T</td></tr>
+                    </tbody>
+                </table>
+            </div>
+<div class="table-container">
+                <table>
+                    <thead><tr><th>Network Type</th><th>Scope</th></tr></thead>
+                    <tbody>
+                        <tr><td>LAN (Local Area Network)</td><td>A single home, office, or building</td></tr>
+                        <tr><td>WAN (Wide Area Network)</td><td>Connects LANs across a large geographic area &mdash; the internet is the largest WAN</td></tr>
+                        <tr><td>PAN (Personal Area Network)</td><td>Very short range &mdash; Bluetooth devices paired to a phone or laptop</td></tr>
+                        <tr><td>WLAN (Wireless LAN)</td><td>A LAN implemented over Wi-Fi instead of, or in addition to, cabling</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <footer class="module-footer">
+            <p class="footer-text">CompTIA A+ Core 1 Training &nbsp;|&nbsp; &copy; 2027 Charlotte Academy of Technology Services &nbsp;|&nbsp; All Rights Reserved - Mark E Turner</p>
+        </footer>
+    </div>
+</body>
+</html>

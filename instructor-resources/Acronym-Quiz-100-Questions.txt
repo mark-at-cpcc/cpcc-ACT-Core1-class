@@ -1,0 +1,410 @@
+CompTIA A+ Core 1 (220-1201) Acronym Quiz
+100 Questions | CTS-ITS7501-80
+============================================================
+
+INSTRUCTIONS: Each question describes what an acronym stands
+for or how it is used. Select the ONE acronym that correctly
+matches the description. Answers are listed at the end of
+each question.
+
+============================================================
+
+--- Question 1: Which acronym describes the following? A company that makes CPUs and GPUs, and one of the two major processor manufacturers a technician needs to recognize on sight.
+a) IDE b) ARM c) OEM d) SAS e) AMD
+Answer: e
+
+--- Question 2: Which acronym describes the following? The standard motherboard form factor and power connector layout used in most full-size desktop computers.
+a) SAS b) SATA c) ATX d) PCIe e) ITX
+Answer: c
+
+--- Question 3: Which acronym describes the following? The firmware that runs the instant a computer is powered on, before any operating system loads, to test hardware and locate a boot device.
+a) CMOS b) UEFI c) POST d) BIOS e) TPM
+Answer: d
+
+--- Question 4: Which acronym describes the following? The modern replacement for legacy BIOS firmware, adding support for drives over 2 TB, a graphical setup screen, faster boot, and Secure Boot.
+a) BIOS b) POST c) TPM d) CMOS e) UEFI
+Answer: e
+
+--- Question 5: Which acronym describes the following? The processor - the chip that executes instructions and is often called the brain of the computer.
+a) RAM b) ROM c) APU d) CPU e) GPU
+Answer: d
+
+--- Question 6: Which acronym describes the following? A specialized processor built to render images, video, and 3D graphics, either built into the CPU or on a dedicated expansion card.
+a) APU b) CPU c) GPU d) VGA e) DP
+Answer: c
+
+--- Question 7: Which acronym describes the following? Fast, volatile memory that holds the operating system and running programs while the computer is on; contents are lost when power is removed.
+a) ROM b) DDR c) RAM d) DIMM e) ECC
+Answer: c
+
+--- Question 8: Which acronym describes the following? Non-volatile memory that stores data permanently, typically used to hold firmware that shouldn't change during normal operation.
+a) DDR b) ROM c) RAM d) CMOS e) BIOS
+Answer: b
+
+--- Question 9: Which acronym describes the following? A memory technology that transfers data on both the rising and falling edge of the clock signal, doubling throughput over older single-rate memory.
+a) SO-DIMM b) DIMM c) DDR d) ECC e) RAM
+Answer: c
+
+--- Question 10: Which acronym describes the following? The full-size memory stick format used in desktop computers and servers.
+a) RAM b) DDR c) SO-DIMM d) DIMM e) ECC
+Answer: d
+
+--- Question 11: Which acronym describes the following? The compact memory module format used in laptops and small-form-factor computers.
+a) ECC b) DIMM c) SO-DIMM d) DDR e) ATX
+Answer: c
+
+--- Question 12: Which acronym describes the following? A type of memory that detects and automatically corrects single-bit errors on the fly, standard in servers where silent data corruption is unacceptable.
+a) DDR b) DIMM c) RAID d) ECC e) CMOS
+Answer: d
+
+--- Question 13: Which acronym describes the following? Traditional mechanical storage that reads and writes data on spinning magnetic platters.
+a) HDD b) SSD c) RAID d) NVMe e) SATA
+Answer: a
+
+--- Question 14: Which acronym describes the following? Storage built from flash memory chips with no moving parts, offering much faster access than a mechanical hard drive.
+a) SATA b) SSD c) NVMe d) HDD e) RAID
+Answer: b
+
+--- Question 15: Which acronym describes the following? A high-speed protocol for SSDs that connects directly over the PCIe bus instead of the older SATA interface, dramatically increasing throughput.
+a) SSD b) SAS c) PCIe d) SATA e) NVMe
+Answer: e
+
+--- Question 16: Which acronym describes the following? A method of combining multiple physical drives into one logical unit for redundancy, performance, or both.
+a) SAN b) NAS c) SAS d) RAID e) ECC
+Answer: d
+
+--- Question 17: Which acronym describes the following? The standard interface used to connect hard drives and SSDs to a motherboard, transmitting data serially over a thin cable.
+a) IDE b) SAS c) SATA d) NVMe e) SCSI
+Answer: c
+
+--- Question 18: Which acronym describes the following? A high-performance drive interface primarily used in servers, offering better reliability and multi-drive support than consumer SATA.
+a) SAS b) RAID c) NVMe d) SATA e) SCSI
+Answer: a
+
+--- Question 19: Which acronym describes the following? An older standard for connecting drives and peripherals to computers, largely superseded by SATA and SAS but still referenced on the exam.
+a) IDE b) RAID c) SATA d) SAS e) SCSI
+Answer: e
+
+--- Question 20: Which acronym describes the following? The high-speed expansion bus used for graphics cards, NVMe SSDs, and other add-in cards, organized into lanes (x1, x4, x8, x16).
+a) PCIe b) AGP c) SATA d) NVMe e) PCI
+Answer: a
+
+--- Question 21: Which acronym describes the following? The component that converts AC power from the wall into the DC voltages a computer's internal parts require.
+a) PSU b) SATA c) ATX d) UPS e) EPS
+Answer: a
+
+--- Question 22: Which acronym describes the following? The diagnostic routine firmware runs at power-on to check essential hardware before handing off to the boot device.
+a) CMOS b) UEFI c) ESD d) BIOS e) POST
+Answer: e
+
+--- Question 23: Which acronym describes the following? The low-power chip, backed by a small battery, that stores firmware settings and the system clock while the computer is unplugged.
+a) BIOS b) POST c) CMOS d) ROM e) TPM
+Answer: c
+
+--- Question 24: Which acronym describes the following? A chip or firmware feature that generates and stores cryptographic keys tied to a specific machine, required by features like BitLocker.
+a) UEFI b) HSM c) TPM d) CMOS e) AES
+Answer: c
+
+--- Question 25: Which acronym describes the following? A dedicated physical device that generates, stores, and manages cryptographic keys at scale, typically for servers and certificate authorities.
+a) AES b) TPM c) HSM d) AAA e) ACL
+Answer: c
+
+--- Question 26: Which acronym describes the following? The sudden transfer of static electricity between two objects, capable of silently damaging sensitive electronics well below the voltage a person can feel.
+a) ESD b) CMOS c) RFI d) TPM e) EMI
+Answer: a
+
+--- Question 27: Which acronym describes the following? A battery backup device that keeps equipment running briefly during a power outage and protects against surges.
+a) UPS b) PSU c) AC d) EPS e) SLA
+Answer: a
+
+--- Question 28: Which acronym describes the following? A type of LCD display panel technology known for wide, consistent viewing angles and accurate color, compared to older TN panels. (Note: in a security context, IPS instead means Intrusion Prevention System - a favorite exam trap.)
+a) VGA b) LED c) IPS d) LCD e) OLED
+Answer: c
+
+--- Question 29: Which acronym describes the following? A digital audio/video connector standard used to connect monitors, TVs, and projectors, carrying both picture and sound over one cable.
+a) DP b) DVI c) VGA d) USB e) HDMI
+Answer: e
+
+--- Question 30: Which acronym describes the following? An older digital video connector standard, video-only in most configurations, largely replaced by HDMI and DisplayPort.
+a) USB b) DVI c) VGA d) DP e) HDMI
+Answer: b
+
+--- Question 31: Which acronym describes the following? A legacy analog video connector, blue in color with a 15-pin trapezoidal connector, still occasionally found on older projectors and monitors.
+a) VGA b) DVI c) HDMI d) RGB e) DP
+Answer: a
+
+--- Question 32: Which acronym describes the following? A digital display connector standard competing with HDMI, common on higher-end monitors and capable of very high refresh rates and resolutions.
+a) HDMI b) DP c) VGA d) DVI e) USB
+Answer: b
+
+--- Question 33: Which acronym describes the following? The near-universal standard for connecting peripherals - keyboards, mice, storage, and more - to a computer, in multiple connector types and speeds.
+a) eSATA b) HDMI c) DP d) SATA e) USB
+Answer: e
+
+--- Question 34: Which acronym describes the following? The additive color model used by digital displays, where every color on screen is produced by combining red, green, and blue light.
+a) LCD b) LED c) CMYK d) DPI e) RGB
+Answer: e
+
+--- Question 35: Which acronym describes the following? A flat-panel display technology that uses liquid crystals and a backlight to produce an image; the basis for most modern monitors and laptop screens.
+a) CRT b) LED c) OLED d) LCD e) IPS
+Answer: d
+
+--- Question 36: Which acronym describes the following? A small semiconductor light source; in displays, LED usually refers to the backlighting technology behind an LCD panel.
+a) IPS b) LED c) OLED d) LCD e) CRT
+Answer: b
+
+--- Question 37: Which acronym describes the following? A display technology where each pixel produces its own light, allowing true blacks and very high contrast without a separate backlight.
+a) CRT b) IPS c) OLED d) LED e) LCD
+Answer: c
+
+--- Question 38: Which acronym describes the following? A measurement of print or image resolution, describing how many dots of ink or pixels are packed into one inch.
+a) MFP b) LCD c) ADF d) DPI e) RGB
+Answer: d
+
+--- Question 39: Which acronym describes the following? A mechanism on a scanner or multifunction printer that automatically feeds multiple pages through for scanning or copying without manual reloading.
+a) DPI b) MFP c) RGB d) ADF e) USB
+Answer: d
+
+--- Question 40: Which acronym describes the following? A device that combines printing, scanning, copying, and often faxing into a single unit.
+a) USB b) RGB c) MFP d) ADF e) DPI
+Answer: c
+
+--- Question 41: Which acronym describes the following? An external version of the SATA interface, allowing an external drive to connect at speeds close to an internal drive without the overhead of USB.
+a) USB b) SATA c) NVMe d) eSATA e) SAS
+Answer: d
+
+--- Question 42: Which acronym describes the following? A network confined to a single location, like an office or home, where devices connect directly rather than over the public internet.
+a) WLAN b) PAN c) MAN d) WAN e) LAN
+Answer: e
+
+--- Question 43: Which acronym describes the following? A network that spans a large geographic area, connecting multiple LANs together, with the internet being the largest example.
+a) WAN b) WLAN c) MAN d) LAN e) PAN
+Answer: a
+
+--- Question 44: Which acronym describes the following? A local network that uses Wi-Fi instead of physical cabling to connect devices.
+a) WLAN b) WPAN c) WAN d) WWAN e) LAN
+Answer: a
+
+--- Question 45: Which acronym describes the following? A very short-range network connecting devices immediately around one person, such as a phone and a wireless earbud.
+a) PAN b) WAN c) WPAN d) LAN e) MAN
+Answer: a
+
+--- Question 46: Which acronym describes the following? A network that spans a city or large campus, larger than a LAN but smaller than a WAN.
+a) PAN b) LAN c) WLAN d) WAN e) MAN
+Answer: e
+
+--- Question 47: Which acronym describes the following? A short-range wireless network, typically Bluetooth-based, connecting personal devices without cabling.
+a) PAN b) WWAN c) LAN d) WPAN e) WLAN
+Answer: d
+
+--- Question 48: Which acronym describes the following? The hardware component, built-in or add-on, that lets a computer physically connect to a network.
+a) LAN b) WAN c) NIC d) USB e) PAN
+Answer: c
+
+--- Question 49: Which acronym describes the following? The core protocol responsible for addressing and routing data packets so they reach the correct device on a network.
+a) NAT b) UDP c) DNS d) TCP e) IP
+Answer: e
+
+--- Question 50: Which acronym describes the following? A connection-oriented protocol that guarantees data arrives complete and in order, used for things like web browsing and email.
+a) UDP b) FTP c) HTTP d) TCP e) IP
+Answer: d
+
+--- Question 51: Which acronym describes the following? A connectionless protocol that sends data quickly without guaranteeing delivery or order, favored when speed matters more than reliability.
+a) TCP b) SNMP c) UDP d) DNS e) IP
+Answer: c
+
+--- Question 52: Which acronym describes the following? The system that translates human-readable domain names into the numeric IP addresses computers actually use to connect.
+a) NAT b) DHCP c) DNS d) APIPA e) SNMP
+Answer: c
+
+--- Question 53: Which acronym describes the following? The protocol responsible for automatically assigning IP addresses and network settings to devices when they join a network.
+a) SNMP b) NAT c) DHCP d) DNS e) APIPA
+Answer: c
+
+--- Question 54: Which acronym describes the following? A fallback feature that lets a Windows device assign itself a 169.254.x.x address when no DHCP server responds.
+a) APIPA b) VLAN c) DHCP d) NAT e) DNS
+Answer: a
+
+--- Question 55: Which acronym describes the following? The process that lets multiple devices on a private network share a single public IP address to reach the internet.
+a) APIPA b) VPN c) DHCP d) NAT e) DNS
+Answer: d
+
+--- Question 56: Which acronym describes the following? An encrypted tunnel that lets a device securely access a private network, or the internet, over an otherwise untrusted connection.
+a) RDP b) VLAN c) NAT d) SSH e) VPN
+Answer: e
+
+--- Question 57: Which acronym describes the following? A logical grouping of devices on a switch that behaves like a separate network, even though the devices share the same physical hardware.
+a) NAT b) WLAN c) SSID d) VPN e) VLAN
+Answer: e
+
+--- Question 58: Which acronym describes the following? The name of a wireless network that shows up in a device's list of available Wi-Fi connections.
+a) WEP b) WPA c) SSID d) WPS e) VLAN
+Answer: c
+
+--- Question 59: Which acronym describes the following? A wireless security protocol that encrypts Wi-Fi traffic; current versions (WPA2/WPA3) are the recommended standard, replacing older WEP.
+a) SSID b) WPA c) AES d) WPS e) WEP
+Answer: b
+
+--- Question 60: Which acronym describes the following? An outdated and easily broken Wi-Fi security protocol, now considered unsafe for any real use.
+a) WPA b) AES c) WPS d) SSID e) WEP
+Answer: e
+
+--- Question 61: Which acronym describes the following? A feature that lets a device join a Wi-Fi network by pressing a button or entering a short PIN instead of typing the full password.
+a) WPA b) WEP c) SSID d) NFC e) WPS
+Answer: e
+
+--- Question 62: Which acronym describes the following? A very short-range wireless technology, used for tap-to-pay and quick device pairing, that only works within a few centimeters.
+a) NFC b) WPS c) Bluetooth d) WPAN e) RFID
+Answer: a
+
+--- Question 63: Which acronym describes the following? A technology that uses radio waves to identify and track tags attached to objects, readable from a greater distance than NFC.
+a) IoT b) WPS c) RFID d) GPS e) NFC
+Answer: c
+
+--- Question 64: Which acronym describes the following? A set of techniques that prioritize certain types of network traffic over others to maintain performance for critical applications.
+a) TCP b) VLAN c) SNMP d) QoS e) NAT
+Answer: d
+
+--- Question 65: Which acronym describes the following? A standard protocol for transferring files between a client and a server over a network, unencrypted by default.
+a) FTP b) TCP c) SFTP d) HTTP e) SSH
+Answer: a
+
+--- Question 66: Which acronym describes the following? A secure file transfer protocol that runs over an encrypted SSH connection, unlike plain FTP.
+a) SSH b) SFTP c) HTTPS d) TCP e) FTP
+Answer: b
+
+--- Question 67: Which acronym describes the following? An encrypted protocol used to securely access and manage a remote computer's command line over a network.
+a) VPN b) RDP c) SFTP d) Telnet e) SSH
+Answer: e
+
+--- Question 68: Which acronym describes the following? The foundational protocol used to transfer web pages between a browser and a web server, unencrypted by default.
+a) SMTP b) HTTPS c) FTP d) TCP e) HTTP
+Answer: e
+
+--- Question 69: Which acronym describes the following? HTTP encrypted with TLS, protecting data exchanged between a browser and a website from being read in transit.
+a) VPN b) SFTP c) HTTPS d) HTTP e) SSH
+Answer: c
+
+--- Question 70: Which acronym describes the following? The protocol used to send email from a client to a server, or between mail servers.
+a) HTTP b) FTP c) POP3 d) SMTP e) IMAP
+Answer: d
+
+--- Question 71: Which acronym describes the following? An email retrieval protocol that keeps messages synced on the server, so they appear the same across every device a user checks email from.
+a) RDP b) SMTP c) IMAP d) FTP e) POP3
+Answer: c
+
+--- Question 72: Which acronym describes the following? An older email retrieval protocol that typically downloads messages to one device and can remove them from the server.
+a) IMAP b) FTP c) SMTP d) POP3 e) SNMP
+Answer: d
+
+--- Question 73: Which acronym describes the following? A Microsoft protocol that lets a user remotely control another Windows computer's full graphical desktop over a network.
+a) Telnet b) RDP c) SSH d) VPN e) VNC
+Answer: b
+
+--- Question 74: Which acronym describes the following? A protocol used to monitor and manage network devices like routers and switches, collecting status and performance data.
+a) SNMP b) RDP c) DHCP d) QoS e) DNS
+Answer: a
+
+--- Question 75: Which acronym describes the following? A widely used cellular network standard that identifies subscribers via a removable SIM card.
+a) GSM b) IMEI c) WWAN d) SIM e) LTE
+Answer: a
+
+--- Question 76: Which acronym describes the following? A high-speed cellular data standard, commonly marketed as 4G, that came before 5G.
+a) WWAN b) SIM c) GSM d) NFC e) LTE
+Answer: e
+
+--- Question 77: Which acronym describes the following? A unique serial number that identifies a specific physical mobile device on a cellular network.
+a) SSID b) MAC c) GSM d) SIM e) IMEI
+Answer: e
+
+--- Question 78: Which acronym describes the following? A small removable card that stores the information identifying a subscriber to a cellular network.
+a) NFC b) LTE c) SIM d) GSM e) IMEI
+Answer: c
+
+--- Question 79: Which acronym describes the following? Software that lets an organization remotely configure, secure, monitor, and wipe employee mobile devices.
+a) ACL b) BYOD c) MDM d) AAA e) COPE
+Answer: c
+
+--- Question 80: Which acronym describes the following? A workplace policy allowing employees to use their personal devices for work, typically under some management or security requirement.
+a) COPE b) BYOD c) VDI d) MDM e) VPN
+Answer: b
+
+--- Question 81: Which acronym describes the following? A device ownership model where the company owns and issues the device, but the employee may also use it for personal tasks.
+a) BYOD b) COPE c) VDI d) MDM e) SaaS
+Answer: b
+
+--- Question 82: Which acronym describes the following? A fully immersive, computer-generated environment that replaces the user's view of the real world, typically through a headset.
+a) LED b) GPU c) VR d) MDM e) AR
+Answer: c
+
+--- Question 83: Which acronym describes the following? Technology that overlays digital information onto the real world, viewed through a device's camera and screen rather than replacing it.
+a) AR b) GPS c) NFC d) VR e) IoT
+Answer: a
+
+--- Question 84: Which acronym describes the following? A satellite-based navigation system that lets a device determine its precise physical location.
+a) GPS b) LTE c) NFC d) RFID e) WWAN
+Answer: a
+
+--- Question 85: Which acronym describes the following? A software-based emulation of a complete computer, running its own operating system on top of a host system's hardware.
+a) VM b) IaaS c) NAS d) SAN e) VDI
+Answer: a
+
+--- Question 86: Which acronym describes the following? A system that hosts full desktop environments on a central server, letting users access their desktop remotely from thin clients or other devices.
+a) SaaS b) VM c) COPE d) VDI e) BYOD
+Answer: d
+
+--- Question 87: Which acronym describes the following? A cloud model where a provider rents out raw computing infrastructure - servers, storage, networking - that the customer configures themselves.
+a) VM b) PaaS c) VDI d) IaaS e) SaaS
+Answer: d
+
+--- Question 88: Which acronym describes the following? A cloud model where a provider supplies a ready-to-use platform for building and running applications, without the customer managing the underlying servers.
+a) VM b) VDI c) PaaS d) SaaS e) IaaS
+Answer: c
+
+--- Question 89: Which acronym describes the following? A cloud model where a fully built application is delivered over the internet, with no local installation or infrastructure management needed.
+a) PaaS b) SaaS c) IaaS d) VDI e) VM
+Answer: b
+
+--- Question 90: Which acronym describes the following? A dedicated storage device connected to a network, providing file-level storage accessible to multiple users and devices.
+a) SAN b) VM c) RAID d) IaaS e) NAS
+Answer: e
+
+--- Question 91: Which acronym describes the following? A dedicated high-speed network providing block-level storage to servers, typically used in enterprise and data center environments.
+a) RAID b) VM c) NAS d) SAN e) PaaS
+Answer: d
+
+--- Question 92: Which acronym describes the following? A framework describing three pillars of access control: verifying who you are, determining what you're allowed to do, and logging what you did.
+a) MFA b) AES c) AAA d) ACL e) HSM
+Answer: c
+
+--- Question 93: Which acronym describes the following? A set of rules that defines which users or systems are permitted or denied access to a specific resource.
+a) NAT b) VLAN c) AAA d) ACL e) MFA
+Answer: d
+
+--- Question 94: Which acronym describes the following? A widely used, highly secure symmetric encryption standard for protecting data.
+a) SSH b) HSM c) VPN d) AES e) TPM
+Answer: d
+
+--- Question 95: Which acronym describes the following? A security method requiring two or more independent forms of verification before granting access, such as a password plus a phone code.
+a) AES b) ACL c) MFA d) AAA e) SSH
+Answer: c
+
+--- Question 96: Which acronym describes the following? A wireless network that covers a very large area using cellular technology, giving devices internet access far beyond a single building.
+a) GSM b) WPAN c) WWAN d) LTE e) WLAN
+Answer: c
+
+--- Question 97: Which acronym describes the following? The broad category of everyday physical devices - thermostats, cameras, appliances - that connect to the internet and each other.
+a) RFID b) IoT c) WWAN d) GPS e) NFC
+Answer: b
+
+--- Question 98: Which acronym describes the following? A company that manufactures a component or product that is sold under another company's brand name.
+a) IDE b) OEM c) SAS d) AMD e) ARM
+Answer: b
+
+--- Question 99: Which acronym describes the following? Unwanted electrical noise from nearby devices or wiring that disrupts the normal operation of electronic equipment or signals.
+a) ESD b) AES c) RFI d) EMI e) QoS
+Answer: d
+
+--- Question 100: Which acronym describes the following? Interference specifically from radio frequency sources that disrupts wireless signals or nearby electronics.
+a) RFI b) ESD c) NFC d) WPS e) EMI
+Answer: a

@@ -1,0 +1,1002 @@
+[
+ {
+  "q": "Which cable type best resists electrical interference over a long run between buildings?",
+  "opts": [
+   "Coaxial",
+   "Fiber optic",
+   "Shielded twisted pair",
+   "Unshielded twisted pair"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which wiring standard uses the order White/Orange, Orange, White/Green, Blue, White/Blue, Green, White/Brown, Brown?",
+  "opts": [
+   "Cat 5e",
+   "RS-232",
+   "T568A",
+   "T568B"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A cable is wired T568A on one end and T568B on the other. This is a:",
+  "opts": [
+   "Crossover",
+   "Loopback",
+   "Straight-through",
+   "Rollover"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which connector terminates standard Ethernet twisted pair?",
+  "opts": [
+   "RJ11",
+   "RJ45",
+   "BNC",
+   "F-connector"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which connector terminates coaxial cable for cable internet?",
+  "opts": [
+   "LC",
+   "RJ45",
+   "F-connector",
+   "RJ11"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which fiber connector uses a round bayonet twist-lock?",
+  "opts": [
+   "ST",
+   "LC",
+   "SC",
+   "MTP"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which fiber connector uses a small push-pull body common in dense installs?",
+  "opts": [
+   "LC",
+   "SC",
+   "ST",
+   "MTRJ"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Plenum-rated cable is required primarily for:",
+  "opts": [
+   "Longer runs",
+   "Fire safety",
+   "Lower cost",
+   "Faster speed"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "STP adds which feature that UTP lacks?",
+  "opts": [
+   "A fiber core",
+   "A second connector",
+   "Interference shielding",
+   "A built-in repeater"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Cable rated for a run buried directly in the ground is:",
+  "opts": [
+   "Burial",
+   "Standard UTP",
+   "Plenum",
+   "Patch"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which connector is used on an analog telephone line?",
+  "opts": [
+   "F-connector",
+   "RJ11",
+   "LC",
+   "RJ45"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Multimode fiber is best suited for:",
+  "opts": [
+   "In-building or campus runs",
+   "Telephone wiring",
+   "City-to-city backbone",
+   "Cable TV"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Compared to multimode, single-mode fiber supports:",
+  "opts": [
+   "Redundancy",
+   "Faster speeds",
+   "Shorter distances",
+   "Longer distances"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Cable run above a drop ceiling used for HVAC airflow must be:",
+  "opts": [
+   "Direct burial",
+   "Standard PVC",
+   "Any UTP",
+   "Plenum-rated"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Two switches must be linked directly on gear without Auto-MDIX. Use a:",
+  "opts": [
+   "Loopback",
+   "Straight-through",
+   "Crossover",
+   "Rollover"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A dense server room needs a small push-pull fiber connector. Best fit:",
+  "opts": [
+   "LC",
+   "F-connector",
+   "SC",
+   "ST"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which device forwards traffic between two different networks?",
+  "opts": [
+   "Router",
+   "Patch panel",
+   "Access point",
+   "Switch"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which device forwards frames on one network by MAC address?",
+  "opts": [
+   "Switch",
+   "Modem",
+   "Firewall",
+   "Router"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which device bridges Wi-Fi clients onto the wired network?",
+  "opts": [
+   "Patch panel",
+   "Firewall",
+   "Access point",
+   "NIC"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A patch panel primarily serves as a:",
+  "opts": [
+   "Traffic filter",
+   "DHCP source",
+   "Signal booster",
+   "Cable termination"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which device converts an ISP fiber signal into Ethernet?",
+  "opts": [
+   "ONT",
+   "Modem",
+   "Patch panel",
+   "Router"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "PoE is used to:",
+  "opts": [
+   "Extend cable length",
+   "Power a device",
+   "Encrypt traffic",
+   "Convert to fiber"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which device filters traffic between networks by rule?",
+  "opts": [
+   "Switch",
+   "Patch panel",
+   "Access point",
+   "Firewall"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A cable modem converts a signal arriving over:",
+  "opts": [
+   "Cellular",
+   "Satellite",
+   "Fiber",
+   "Coaxial"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "NIC stands for:",
+  "opts": [
+   "Network Integrity Check",
+   "Node Identification Code",
+   "Network Interface Card",
+   "Network Internet Connector"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A managed switch adds which capability over an unmanaged one?",
+  "opts": [
+   "VLAN and port control",
+   "Fiber ports only",
+   "MAC forwarding",
+   "A power supply"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A home router's built-in firewall primarily:",
+  "opts": [
+   "Filters traffic",
+   "Runs DHCP",
+   "Converts coax to Ethernet",
+   "Boosts Wi-Fi range"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A typical home 'router' usually also acts as a:",
+  "opts": [
+   "A standalone router unit",
+   "AIO device",
+   "A dedicated firewall box",
+   "A managed core switch"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which device extends a wired run without adding wireless?",
+  "opts": [
+   "NIC",
+   "Patch panel",
+   "Access point",
+   "Switch"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A cable modem differs from a DSL modem in that it uses:",
+  "opts": [
+   "Fiber vs. satellite",
+   "Coax vs. phone line",
+   "No difference",
+   "Wireless vs. wired"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which is a private IPv4 range?",
+  "opts": [
+   "172.32.0.0/16",
+   "8.8.8.0/24",
+   "1.1.1.0/24",
+   "10.0.0.0/8"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which is NOT a valid private IPv4 range?",
+  "opts": [
+   "10.0.0.0/8",
+   "172.32.0.0/16",
+   "172.16.0.0/12",
+   "192.168.0.0/16"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A device showing a 169.254.x.x address indicates:",
+  "opts": [
+   "A firewall fault",
+   "APIPA",
+   "A static lease",
+   "A public address"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Static vs. dynamic addressing differs in that static is:",
+  "opts": [
+   "Faster",
+   "IPv6 only",
+   "Identical to dynamic",
+   "Manually assigned"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "An IPv4 address is how many bits?",
+  "opts": [
+   "16",
+   "128",
+   "64",
+   "32"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "An IPv6 address is how many bits?",
+  "opts": [
+   "128",
+   "32",
+   "64",
+   "256"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which class covers first-octet 1 to 126?",
+  "opts": [
+   "C",
+   "D",
+   "B",
+   "A"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which class covers first-octet 192 to 223?",
+  "opts": [
+   "B",
+   "D",
+   "C",
+   "A"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which class is reserved for multicast?",
+  "opts": [
+   "D",
+   "B",
+   "A",
+   "C"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "The 127.0.0.0/8 block is reserved for:",
+  "opts": [
+   "Private Class A",
+   "Loopback",
+   "Tunneling",
+   "Multicast"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "The 172.16.0.0/12 private range falls in which class?",
+  "opts": [
+   "D",
+   "B",
+   "A",
+   "C"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Default mask for a Class C network:",
+  "opts": [
+   "255.255.0.0",
+   "255.0.0.0",
+   "255.255.255.255",
+   "255.255.255.0"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which class is reserved for experimental use?",
+  "opts": [
+   "C",
+   "A",
+   "E",
+   "D"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Default mask for a Class A network:",
+  "opts": [
+   "255.255.255.0",
+   "255.0.0.0",
+   "255.255.255.255",
+   "255.255.0.0"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Default mask for a Class B network:",
+  "opts": [
+   "255.255.0.0",
+   "255.255.255.255",
+   "255.255.255.0",
+   "255.0.0.0"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "The full Class B range spans first-octet values:",
+  "opts": [
+   "224 to 239",
+   "1 to 126",
+   "128 to 191",
+   "192 to 223"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "The address 172.32.5.10 is:",
+  "opts": [
+   "Multicast",
+   "Public",
+   "Private",
+   "Loopback"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "The 192.168.0.0/16 range is used for:",
+  "opts": [
+   "Multicast only",
+   "APIPA",
+   "Local hosts",
+   "Public space"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A server other devices must reach at a fixed address should use:",
+  "opts": [
+   "Multicast",
+   "Static",
+   "APIPA",
+   "Dynamic"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "An IPv6 address is written in:",
+  "opts": [
+   "Binary",
+   "Octal",
+   "Decimal",
+   "Hexadecimal"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which port is used by DNS?",
+  "opts": [
+   "443",
+   "53",
+   "21",
+   "80"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which port is used by HTTPS?",
+  "opts": [
+   "80",
+   "3389",
+   "445",
+   "443"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which ports are used by DHCP?",
+  "opts": [
+   "25",
+   "20 / 21",
+   "53",
+   "67 / 68"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which protocol is connection-oriented and confirms delivery?",
+  "opts": [
+   "TCP",
+   "ARP",
+   "ICMP",
+   "UDP"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which protocol is connectionless and favors speed?",
+  "opts": [
+   "FTP",
+   "SSH",
+   "UDP",
+   "TCP"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which port is used by RDP?",
+  "opts": [
+   "389",
+   "445",
+   "22",
+   "3389"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which port is used by SSH?",
+  "opts": [
+   "25",
+   "21",
+   "22",
+   "23"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which port is used by SMTP?",
+  "opts": [
+   "25",
+   "110",
+   "21",
+   "53"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which port is used by POP3?",
+  "opts": [
+   "143",
+   "110",
+   "80",
+   "25"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which port is used by IMAP?",
+  "opts": [
+   "3389",
+   "443",
+   "110",
+   "143"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which port is used by Telnet?",
+  "opts": [
+   "23",
+   "21",
+   "25",
+   "22"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which port is used by LDAP?",
+  "opts": [
+   "389",
+   "3389",
+   "445",
+   "443"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which port is used by SMB?",
+  "opts": [
+   "389",
+   "143",
+   "445",
+   "3389"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which port is used by FTP?",
+  "opts": [
+   "22",
+   "443",
+   "20 / 21",
+   "67 / 68"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "DNS primarily provides:",
+  "opts": [
+   "Traffic encryption",
+   "Name resolution",
+   "Address assignment",
+   "Rule filtering"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "DHCP primarily provides:",
+  "opts": [
+   "Network segmentation",
+   "Encrypted tunnels",
+   "Name resolution",
+   "Automatic addressing"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A VLAN is used to:",
+  "opts": [
+   "Convert IPv4 to IPv6",
+   "Segment a network logically",
+   "Separate fiber and copper",
+   "Assign static IPs"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A VPN primarily provides:",
+  "opts": [
+   "A longer cable run",
+   "Name resolution",
+   "Automatic addressing",
+   "An encrypted tunnel"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Auto-MDIX allows equipment to:",
+  "opts": [
+   "Match cable wiring type",
+   "Encrypt traffic",
+   "Assign IP addresses",
+   "Boost Wi-Fi"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which connection type runs over copper telephone lines?",
+  "opts": [
+   "Satellite",
+   "Fiber",
+   "DSL",
+   "Cable"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which connection type terminates fiber at an ONT in the home?",
+  "opts": [
+   "DSL",
+   "Cable",
+   "FTTH",
+   "Cellular"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which connection type usually has the highest latency?",
+  "opts": [
+   "Satellite",
+   "Fiber",
+   "DSL",
+   "Cable"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which connection type shares cable TV infrastructure?",
+  "opts": [
+   "DSL",
+   "Cellular",
+   "Fiber",
+   "Cable"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A smartphone mobile hotspot uses which connection?",
+  "opts": [
+   "Fiber",
+   "Cellular",
+   "Satellite",
+   "DSL"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A single home or small office network is a:",
+  "opts": [
+   "WAN",
+   "LAN",
+   "MAN",
+   "SAN"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which type links LANs across a large area?",
+  "opts": [
+   "WAN",
+   "PAN",
+   "SAN",
+   "WLAN"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A Bluetooth headset paired to a phone forms a:",
+  "opts": [
+   "WAN",
+   "LAN",
+   "PAN",
+   "SAN"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A company's storage backbone to a storage array is a:",
+  "opts": [
+   "WAN",
+   "PAN",
+   "LAN",
+   "SAN"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Three connected offices in different cities form a:",
+  "opts": [
+   "WAN",
+   "WLAN",
+   "PAN",
+   "LAN"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A home Wi-Fi network specifically is a:",
+  "opts": [
+   "WAN",
+   "LAN",
+   "WLAN",
+   "PAN"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which tool attaches a connector to a cable end?",
+  "opts": [
+   "Cable tester",
+   "Crimper",
+   "Loopback plug",
+   "Tone generator"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which tool checks a finished run for continuity and wiremap?",
+  "opts": [
+   "Wi-Fi analyzer",
+   "Cable tester",
+   "Punch-down tool",
+   "Crimper"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which tool traces a cable hidden in a wall or bundle?",
+  "opts": [
+   "Loopback plug",
+   "Tone generator",
+   "Cable tester",
+   "Network tap"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which tool seats wires into a patch panel's contacts?",
+  "opts": [
+   "Crimper",
+   "Loopback plug",
+   "Punch-down tool",
+   "Tone generator"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which tool tests a port in isolation with no live link?",
+  "opts": [
+   "Network tap",
+   "Crimper",
+   "Loopback plug",
+   "Cable tester"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which tool passively copies link traffic for analysis?",
+  "opts": [
+   "Network tap",
+   "Tone generator",
+   "Punch-down tool",
+   "Cable tester"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which tool surveys wireless channels and interference?",
+  "opts": [
+   "Crimper",
+   "Cable tester",
+   "Wi-Fi analyzer",
+   "Punch-down tool"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A NIC shows a solid link light but no network access, with a 169.254.x.x address. Most likely cause:",
+  "opts": [
+   "Wrong wiring standard",
+   "Failed NIC",
+   "DHCP unreachable",
+   "Bad fiber connector"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A host reaches local devices but not the internet. Check first:",
+  "opts": [
+   "The local switch",
+   "The router or ISP link",
+   "The NIC driver",
+   "The patch panel"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A new cable passes continuity but is slow. Check next:",
+  "opts": [
+   "The wiremap and pin order",
+   "Whether DHCP is off",
+   "Whether it's coax",
+   "Whether it's IPv6 only"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Guest Wi-Fi must stay separate from staff on one switch. Best solution:",
+  "opts": [
+   "A second physical network",
+   "Use APIPA for guests",
+   "Replace router with a modem",
+   "Separate VLANs on a managed switch"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A remote worker needs an encrypted link into the internal network. Use a:",
+  "opts": [
+   "APIPA",
+   "DHCP",
+   "VPN",
+   "DNS"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A site name fails to load but its raw IP works. Likely failure:",
+  "opts": [
+   "DHCP",
+   "DNS",
+   "RAID",
+   "Patch panel"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A laptop gets no address at all, not even APIPA. Check first:",
+  "opts": [
+   "The RAID controller",
+   "The physical link or Wi-Fi",
+   "The fiber connector",
+   "The DNS server"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "An office camera needs data and power on one cable run. Use:",
+  "opts": [
+   "A crossover cable",
+   "VLAN tagging",
+   "APIPA",
+   "PoE"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A tech must confirm which wall jack maps to which panel port. Best tool:",
+  "opts": [
+   "Tone generator",
+   "Loopback plug",
+   "Cable tester",
+   "Crimper"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A rural site has no cable, fiber, or cellular coverage. Best option:",
+  "opts": [
+   "Cable",
+   "FTTH",
+   "Satellite",
+   "DSL"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Devices on a subnet can't get addresses automatically. Which service failed?",
+  "opts": [
+   "VPN",
+   "DNS",
+   "DHCP",
+   "SMTP"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A tech needs to terminate a new keystone jack at the wall. Best tool:",
+  "opts": [
+   "Crimper",
+   "Cable tester",
+   "Punch-down tool",
+   "Network tap"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A user can browse by IP but not by hostname. Failing service:",
+  "opts": [
+   "PoE",
+   "VLAN",
+   "DHCP",
+   "DNS"
+  ],
+  "correct": 3
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "q": "Which wiring standard begins with the White/Orange, Orange pair?",
+  "opts": [
+   "T568A",
+   "T568B",
+   "RJ45",
+   "RS-232"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which cable best fits a long, interference-prone run between buildings?",
+  "opts": [
+   "USB",
+   "Fiber optic",
+   "Coaxial",
+   "Unshielded twisted pair"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which connector terminates fiber optic cable?",
+  "opts": [
+   "RJ11",
+   "F-connector",
+   "LC",
+   "RJ45"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which device forwards traffic between two different networks?",
+  "opts": [
+   "Router",
+   "Access point",
+   "Switch",
+   "Patch panel"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which device forwards frames on one network by MAC address?",
+  "opts": [
+   "Modem",
+   "Switch",
+   "Firewall",
+   "Router"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which is a private IPv4 range?",
+  "opts": [
+   "192.168.0.0/16",
+   "172.32.0.0/16",
+   "1.1.1.0/24",
+   "8.8.8.0/24"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A network covering a single home or small office is a:",
+  "opts": [
+   "SAN",
+   "WAN",
+   "LAN",
+   "MAN"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which tool checks a finished run for continuity and wiremap?",
+  "opts": [
+   "Cable tester",
+   "Punch-down tool",
+   "Crimper",
+   "Tone generator"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which connection type runs fiber directly to the home?",
+  "opts": [
+   "DSL",
+   "FTTH",
+   "Cable",
+   "Dial-up"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A patch panel primarily provides a:",
+  "opts": [
+   "Traffic filter",
+   "Signal booster",
+   "DHCP source",
+   "Cable termination"
+  ],
+  "correct": 3
+ }
+]
