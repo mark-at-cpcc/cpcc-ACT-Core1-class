@@ -1,0 +1,102 @@
+[
+ {
+  "q": "What is the primary purpose of a VLAN?",
+  "opts": [
+   "Encrypt traffic between two sites",
+   "Segment a switch into separate broadcast domains",
+   "Assign IP addresses automatically",
+   "Convert a fiber signal to Ethernet"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A client-to-site VPN is most commonly used to:",
+  "opts": [
+   "Connect two branch offices permanently",
+   "Let a remote user securely reach an internal network",
+   "Assign private IP addresses",
+   "Filter spam email"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which service resolves a domain name to an IP address?",
+  "opts": [
+   "DHCP",
+   "DNS",
+   "SMTP",
+   "Syslog"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A DNS record used to identify a mail server for a domain is a:",
+  "opts": [
+   "A record",
+   "CNAME record",
+   "MX record",
+   "TXT record"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which service automatically assigns IP addresses to devices joining a network?",
+  "opts": [
+   "DNS",
+   "DHCP",
+   "Syslog",
+   "LDAP"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which wireless technology is most associated with short-range payment terminals?",
+  "opts": [
+   "Bluetooth",
+   "RFID",
+   "NFC",
+   "802.11"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which of these is a wireless encryption standard?",
+  "opts": [
+   "WPA3",
+   "T568B",
+   "CIDR",
+   "APIPA"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "On a SOHO router, changing the default administrator password is best described as:",
+  "opts": [
+   "Optional cosmetic setting",
+   "A basic security best practice",
+   "Required only for guest networks",
+   "Unrelated to wireless security"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A user reports their Wi-Fi connection frequently drops for a few seconds at a time. This is best described as:",
+  "opts": [
+   "High latency",
+   "Intermittent connectivity",
+   "Port flapping",
+   "DNS failure"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Choppy, uneven audio during a VoIP call is most often a symptom of:",
+  "opts": [
+   "High jitter",
+   "A bad DNS record",
+   "An expired DHCP lease",
+   "A missing MX record"
+  ],
+  "correct": 0
+ }
+]

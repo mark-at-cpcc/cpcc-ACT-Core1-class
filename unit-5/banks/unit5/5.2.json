@@ -1,0 +1,102 @@
+[
+ {
+  "q": "Which of the following is typically a field-replaceable unit on a laptop?",
+  "opts": [
+   "CPU",
+   "Battery",
+   "System board",
+   "Digitizer bonded to the display"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which technology allows a phone to share its cellular data connection with a laptop over Wi-Fi?",
+  "opts": [
+   "Tethering",
+   "NFC",
+   "A mobile hotspot",
+   "SIM cloning"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A small chip that identifies a mobile device on a cellular network is called a:",
+  "opts": [
+   "SD card",
+   "SIM card",
+   "TPM",
+   "eMMC module"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which short-range wireless technology is commonly used for contactless payments?",
+  "opts": [
+   "Bluetooth",
+   "NFC",
+   "802.11",
+   "GPS"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A hypervisor that runs directly on host hardware, with no underlying operating system, is called a:",
+  "opts": [
+   "Type 1 hypervisor",
+   "Type 2 hypervisor",
+   "Container engine",
+   "Sandbox"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which cloud service model provides customers with virtualized computing infrastructure such as servers and storage?",
+  "opts": [
+   "SaaS",
+   "PaaS",
+   "IaaS",
+   "DaaS"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A cloud deployment used exclusively by a single organization is best described as a:",
+  "opts": [
+   "Public cloud",
+   "Private cloud",
+   "Community cloud",
+   "Hybrid cloud"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A mobile device that will not hold a charge and shuts down unexpectedly most likely has an issue with the:",
+  "opts": [
+   "Digitizer",
+   "Battery",
+   "SIM card",
+   "Wi-Fi antenna"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A cracked touchscreen that no longer registers taps accurately is most likely a problem with the:",
+  "opts": [
+   "Battery",
+   "Digitizer",
+   "SIM card",
+   "Speaker"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which of these is a common cause of overheating on a mobile device?",
+  "opts": [
+   "Blocked ventilation or prolonged demanding use",
+   "Using a manufacturer-approved charger",
+   "Keeping the device updated",
+   "Low screen brightness"
+  ],
+  "correct": 0
+ }
+]

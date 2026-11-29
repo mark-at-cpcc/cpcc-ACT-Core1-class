@@ -1,0 +1,12 @@
+{
+ "placeholder": true,
+ "target_count": 20,
+ "format": "to be defined with the instructor",
+ "proposed_item_types": [
+  "ordering",
+  "matching",
+  "configuration-choice",
+  "scenario-choice"
+ ],
+ "items": []
+}

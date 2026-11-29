@@ -1,0 +1,502 @@
+[
+ {
+  "q": "Which of the following is typically a field-replaceable unit on a laptop?",
+  "opts": [
+   "Soldered CPU",
+   "Battery",
+   "System board",
+   "Bonded digitizer"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Converting a laptop's mechanical hard drive to an SSD primarily improves:",
+  "opts": [
+   "Display resolution",
+   "Read/write speed",
+   "Battery life",
+   "Wireless range"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which laptop hardware technology allows contactless data exchange at very short range?",
+  "opts": [
+   "GPS",
+   "NFC",
+   "HDMI",
+   "SATA"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A laptop's built-in microphone is generally considered best suited for:",
+  "opts": [
+   "Casual video calls",
+   "Professional podcast recording",
+   "Studio music production",
+   "Noise-canceling headsets"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which accessory would most directly turn a laptop into a full desktop setup with one connection?",
+  "opts": [
+   "A docking station",
+   "A trackpad",
+   "A stylus",
+   "A headset"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A non-field-replaceable component is best described as one that:",
+  "opts": [
+   "Is fully covered under every warranty term",
+   "Can be swapped without any tools at all",
+   "Is defined as always being the battery",
+   "Requires disassembly well beyond routine service"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which accessory is most associated with precision digital input on a tablet?",
+  "opts": [
+   "Docking station",
+   "External speaker",
+   "Stylus",
+   "Port replicator"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A port replicator primarily provides:",
+  "opts": [
+   "Provides additional connection ports",
+   "Provides cellular data connectivity",
+   "Provides wireless charging capability",
+   "Provides extra battery capacity"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Keyboard and keycap replacement on a laptop is generally classified as:",
+  "opts": [
+   "A manufacturer-only repair",
+   "A BIOS setting",
+   "A field-replaceable task",
+   "Non-serviceable"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which of these is an example of a mobile device input accessory rather than an output accessory?",
+  "opts": [
+   "External speaker",
+   "Drawing pad",
+   "Headset",
+   "Webcam"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Tethering a laptop to a phone's cellular connection is most commonly done over:",
+  "opts": [
+   "Over an HDMI connection",
+   "Over a PCIe connection",
+   "Over USB or Bluetooth",
+   "Over a SATA connection"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A mobile hotspot differs from tethering in that a hotspot:",
+  "opts": [
+   "Is unable to use any cellular data",
+   "Shares the connection over Wi-Fi to many devices",
+   "Only functions over a USB connection",
+   "Always requires swapping the SIM card"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which component identifies a mobile device on a cellular network?",
+  "opts": [
+   "SIM card",
+   "Digitizer",
+   "eMMC module",
+   "TPM"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "NFC is most commonly used for:",
+  "opts": [
+   "Contactless payment and quick device pairing",
+   "Long-range file transfer over distance",
+   "Satellite-based navigation and positioning",
+   "Wide-area cellular data connectivity"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "GPS on a mobile device primarily provides:",
+  "opts": [
+   "Bluetooth pairing",
+   "Cellular signal boosting",
+   "Data encryption",
+   "Location services"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "An organization managing hundreds of employee smartphones would most likely rely on:",
+  "opts": [
+   "A physical patch panel",
+   "A virtualization hypervisor",
+   "A SIM cloning utility",
+   "A mobile device management platform"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "In a BYOD model, the mobile device is:",
+  "opts": [
+   "Employee-owned with limited company control",
+   "Leased directly through the cellular carrier",
+   "Company-owned with full management rights",
+   "Managed only by the device manufacturer"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "In a COPE model, the mobile device is:",
+  "opts": [
+   "Unmanaged by design",
+   "Company-owned, personally enabled",
+   "Owned by the cellular carrier",
+   "Employee-owned, personally enabled"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which wireless standard generation introduced widely available mobile broadband speeds comparable to home internet?",
+  "opts": [
+   "3G",
+   "NFC",
+   "4G",
+   "Bluetooth"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A mobile app that fails to sync data across devices most likely has an issue with:",
+  "opts": [
+   "Its network or account sync settings",
+   "The SIM card's physical size",
+   "The device's display panel",
+   "The onscreen keyboard layout"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A hypervisor that runs directly on physical hardware with no underlying OS is called:",
+  "opts": [
+   "Type 2",
+   "Containerized",
+   "Sandboxed",
+   "Type 1"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A Type 2 hypervisor is best described as:",
+  "opts": [
+   "A cloud-only method of virtualization",
+   "An application running atop an existing OS",
+   "Hardware built solely for virtualization",
+   "Firmware built into the motherboard"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Virtual Desktop Infrastructure (VDI) allows a user's desktop environment to run:",
+  "opts": [
+   "Only when the device is offline",
+   "Only inside a web browser window",
+   "On a remote server instead of local hardware",
+   "Only from removable media"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Containerization differs from full virtualization primarily because it:",
+  "opts": [
+   "Requires a Type 1 hypervisor only",
+   "Always needs more resources than a VM",
+   "Cannot run on cloud infrastructure",
+   "Skips a full separate OS underneath"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Running an older, unsupported operating system safely for legacy software is a common use case for:",
+  "opts": [
+   "Using a patch panel",
+   "Using APIPA addressing",
+   "Using a firewall rule",
+   "Using virtualization"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Testing potentially risky software in an isolated space is commonly referred to as:",
+  "opts": [
+   "Multitenancy",
+   "Elasticity",
+   "Sandboxing",
+   "Tethering"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Cross-platform virtualization is most useful when a technician needs to:",
+  "opts": [
+   "Configure a device's SIM card",
+   "Replace a cracked digitizer panel",
+   "Run software built for another OS",
+   "Increase a laptop's battery life"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A key resource requirement to consider before deploying a hypervisor is:",
+  "opts": [
+   "The color of the computer case",
+   "Available CPU and memory capacity",
+   "The resolution of the webcam",
+   "The layout of the keyboard"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A cloud service that provides raw virtualized servers and storage, leaving the OS and above to the customer, is:",
+  "opts": [
+   "DaaS",
+   "IaaS",
+   "PaaS",
+   "SaaS"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A cloud service that provides a finished application the customer simply uses is:",
+  "opts": [
+   "PaaS",
+   "VDI",
+   "IaaS",
+   "SaaS"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A cloud service that provides the OS and runtime environment, letting the customer focus on their application, is:",
+  "opts": [
+   "IaaS",
+   "SaaS",
+   "MDM",
+   "PaaS"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A cloud deployment dedicated to a single organization is a:",
+  "opts": [
+   "Public cloud",
+   "Community cloud",
+   "Private cloud",
+   "Hybrid cloud"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A cloud deployment that combines private and public resources is a:",
+  "opts": [
+   "Community cloud",
+   "Public cloud",
+   "Hybrid cloud",
+   "Private cloud"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A cloud deployment shared among a small group of organizations with common requirements is a:",
+  "opts": [
+   "A private cloud deployment",
+   "A public cloud deployment",
+   "A hybrid cloud deployment",
+   "A community cloud deployment"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "The ability of a cloud service to scale resources up or down on demand is called:",
+  "opts": [
+   "Sandboxing",
+   "Elasticity",
+   "Tethering",
+   "Multitenancy"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Multiple customers sharing the same underlying cloud infrastructure, kept logically separate, describes:",
+  "opts": [
+   "Containerization",
+   "VDI",
+   "Elasticity",
+   "Multitenancy"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A cloud billing model based on actual resource consumption is described as:",
+  "opts": [
+   "Static allocation",
+   "Perpetual licensing",
+   "Flat-rate only",
+   "Metered usage"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "File synchronization across devices is generally considered a defining trait of:",
+  "opts": [
+   "Cloud services",
+   "Only private clouds",
+   "Only Type 1 hypervisors",
+   "Only IaaS"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A company that keeps sensitive workloads on private infrastructure while bursting into public cloud capacity as needed is using a:",
+  "opts": [
+   "Community cloud",
+   "Public-only cloud",
+   "Hybrid cloud",
+   "Type 1 hypervisor"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "High availability, in a cloud computing context, refers primarily to:",
+  "opts": [
+   "The fastest possible internet speed",
+   "The lowest possible monthly price",
+   "Consistent uptime and service access",
+   "A single point of failure by design"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A mobile device that will not hold a charge and shuts down unexpectedly most likely has an issue with the:",
+  "opts": [
+   "Battery",
+   "Digitizer",
+   "Wi-Fi antenna",
+   "SIM card"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A cracked touchscreen that no longer registers taps accurately points to a problem with the:",
+  "opts": [
+   "The battery",
+   "The speaker",
+   "The digitizer",
+   "The SIM card"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A phone that becomes uncomfortably hot during extended use is most likely experiencing:",
+  "opts": [
+   "Overheating",
+   "A GPS fault",
+   "A cursor drift issue",
+   "A digitizer fault"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A device exposed to moisture should generally be checked first for:",
+  "opts": [
+   "Liquid damage",
+   "SIM card corruption",
+   "Digitizer calibration only",
+   "Cellular signal strength"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A laptop touchpad where the pointer moves on its own without user input describes:",
+  "opts": [
+   "Liquid damage",
+   "Cursor drift",
+   "Overheating",
+   "A SIM fault"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Before assuming a mobile device software fault, a technician should generally first rule out:",
+  "opts": [
+   "A pending firmware update",
+   "A physical or hardware cause",
+   "A regional cloud outage",
+   "A local DNS issue"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A phone that charges very slowly despite using the original cable most likely has an issue with:",
+  "opts": [
+   "The device's digitizer",
+   "The charging port or cable",
+   "The device's SIM card",
+   "The device's GPS radio"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Blocked ventilation is most closely associated with which mobile device issue?",
+  "opts": [
+   "Overheating",
+   "Digitizer miscalibration",
+   "SIM card failure",
+   "Cursor drift"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A swelling battery on a mobile device should be treated as:",
+  "opts": [
+   "A safety concern needing prompt attention",
+   "A digitizer calibration problem",
+   "A purely cosmetic issue",
+   "Normal wear needing no action"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A device that intermittently loses touch responsiveness in one corner of the screen most likely has a problem with the:",
+  "opts": [
+   "GPS antenna",
+   "SIM card",
+   "Battery",
+   "Digitizer"
+  ],
+  "correct": 3
+ }
+]

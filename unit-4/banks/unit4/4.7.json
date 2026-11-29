@@ -1,0 +1,502 @@
+[
+ {
+  "q": "Segmenting a switch into isolated logical groups describes:",
+  "opts": [
+   "A VLAN",
+   "A DHCP scope",
+   "A DNS zone",
+   "A load balancer"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A remote employee needs an encrypted path into the office network. Best fit:",
+  "opts": [
+   "A site-to-site VPN",
+   "A client-to-site VPN",
+   "A new VLAN",
+   "A DHCP reservation"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Two branch offices need a permanent encrypted link. Best fit:",
+  "opts": [
+   "A client-to-site VPN",
+   "A VLAN trunk",
+   "A site-to-site VPN",
+   "A DNS record"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Devices on separate VLANs need a device to route between them. That device is a:",
+  "opts": [
+   "A patch panel connection",
+   "An access point bridge",
+   "A modem to the ISP",
+   "Router or Layer 3 switch"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A VPN's core function, compared to a plain internet link, is to add:",
+  "opts": [
+   "Traffic encryption",
+   "Automatic addressing",
+   "Name resolution",
+   "Load balancing"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Reducing broadcast traffic on a large switch is a direct benefit of:",
+  "opts": [
+   "DHCP reservations",
+   "VLAN segmentation",
+   "DNS caching",
+   "Port forwarding"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A VLAN exists primarily as a matter of:",
+  "opts": [
+   "Physical cabling",
+   "Router hardware",
+   "Switch configuration",
+   "Modem firmware"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A technician needing one-time secure access to a client server would use a:",
+  "opts": [
+   "Site-to-site VPN",
+   "New VLAN",
+   "DHCP reservation",
+   "Client-to-site VPN"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Resolving a domain name into an IP address is the job of:",
+  "opts": [
+   "DNS",
+   "DHCP",
+   "Syslog",
+   "LDAP"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Which DNS record type points to a domain's mail server?",
+  "opts": [
+   "A",
+   "MX",
+   "TXT",
+   "CNAME"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "An alias record that points to another domain name is a:",
+  "opts": [
+   "A record",
+   "MX record",
+   "CNAME record",
+   "AAAA record"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A record commonly used to verify domain ownership is a:",
+  "opts": [
+   "A record",
+   "MX record",
+   "AAAA record",
+   "TXT record"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Automatically assigning IP addresses to new devices is the role of:",
+  "opts": [
+   "DHCP",
+   "DNS",
+   "Syslog",
+   "LDAP"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Tying a specific device's MAC address to the same IP every time describes:",
+  "opts": [
+   "A DHCP scope",
+   "A DHCP reservation",
+   "A DNS zone",
+   "A VPN profile"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "The block of addresses a DHCP server can hand out is called its:",
+  "opts": [
+   "Domain",
+   "Zone",
+   "Scope",
+   "Record"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A central location for collecting logs from multiple devices is provided by:",
+  "opts": [
+   "DHCP",
+   "DNS",
+   "LDAP",
+   "Syslog"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Filtering or caching client requests to the internet is the role of a:",
+  "opts": [
+   "Proxy server",
+   "Load balancer",
+   "Spam gateway",
+   "File server"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Spreading incoming traffic across multiple servers is the role of a:",
+  "opts": [
+   "Proxy server",
+   "Load balancer",
+   "DNS server",
+   "Syslog server"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Filtering incoming email for spam before it reaches a mailbox is done by a:",
+  "opts": [
+   "Load balancer",
+   "Proxy server",
+   "Spam gateway",
+   "File server"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Centralized network authentication is commonly handled through:",
+  "opts": [
+   "DNS",
+   "DHCP",
+   "Syslog",
+   "LDAP"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A device with a narrow, dedicated purpose connected to a network is best classed as:",
+  "opts": [
+   "An IoT or embedded device",
+   "A general-purpose PC",
+   "A managed switch",
+   "A patch panel"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Hosting and serving a website to visitors is the job of a:",
+  "opts": [
+   "Print server",
+   "Web server",
+   "Proxy server",
+   "Load balancer"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A DHCP reservation's advantage over a fully static address is:",
+  "opts": [
+   "No management needed at all",
+   "Built-in traffic encryption",
+   "Centralized, predictable assignment",
+   "Automatic name resolution"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Which wireless band typically has longer range but more congestion?",
+  "opts": [
+   "5 GHz",
+   "6 GHz",
+   "60 GHz",
+   "2.4 GHz"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which short-range technology is commonly used for contactless payment?",
+  "opts": [
+   "NFC",
+   "Bluetooth",
+   "RFID",
+   "802.11"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Passive tags used to track inventory in a warehouse rely on:",
+  "opts": [
+   "Bluetooth",
+   "RFID",
+   "NFC",
+   "802.11"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A wireless headset pairing to a laptop most likely uses:",
+  "opts": [
+   "RFID technology",
+   "NFC technology",
+   "Bluetooth technology",
+   "802.11 technology"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Dividing a wireless band into smaller sections to reduce interference describes:",
+  "opts": [
+   "Scopes",
+   "Zones",
+   "Records",
+   "Channels"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Which of these is a current wireless encryption standard?",
+  "opts": [
+   "WPA3",
+   "CIDR",
+   "APIPA",
+   "T568B"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A convenient but PIN-vulnerable way to join a wireless network is:",
+  "opts": [
+   "WPA3",
+   "WPS",
+   "WEP",
+   "802.11"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Compared to 2.4 GHz, 5 GHz Wi-Fi generally offers:",
+  "opts": [
+   "Longer range, less bandwidth",
+   "Identical performance",
+   "Shorter range, more bandwidth",
+   "No wireless capability"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "An access point's core function on a network is to:",
+  "opts": [
+   "Assigning IP address leases",
+   "Resolving domain names",
+   "Balancing server load",
+   "Bridge wireless clients to the wired network"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "The first thing to change on a brand-new SOHO router is usually the:",
+  "opts": [
+   "Default administrator password",
+   "Wireless channel",
+   "DHCP scope size",
+   "Firmware version number"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A typical home router usually functions as a combined:",
+  "opts": [
+   "A modem and NIC only",
+   "Router, switch, access point, and firewall",
+   "A patch panel and ONT",
+   "A load balancer and proxy"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "For a SOHO wireless network, the preferred encryption standard is:",
+  "opts": [
+   "WEP",
+   "No encryption",
+   "WPA3",
+   "Original WPA"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Guest devices on a SOHO network should generally be:",
+  "opts": [
+   "Placed on the main network",
+   "Given administrative rights",
+   "Left without any password",
+   "Placed on a separate guest network"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "The main purpose of a SOHO router's built-in firewall is to:",
+  "opts": [
+   "Filter traffic by rule",
+   "Assign IP addresses",
+   "Resolve domain names",
+   "Boost wireless range"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Disabling WPS on a SOHO router mainly reduces risk from:",
+  "opts": [
+   "A weak firewall rule",
+   "Its known PIN vulnerability",
+   "An outdated DHCP scope",
+   "A missing DNS record"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "Which is a reasonable first step when setting up a new SOHO router?",
+  "opts": [
+   "Leave every default setting as-is",
+   "Turn off the firewall",
+   "Change the default admin credentials",
+   "Turn on WPS"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Isolating IoT devices from sensitive work devices on a SOHO network is generally:",
+  "opts": [
+   "Unnecessary",
+   "Only possible with a VPN",
+   "Prohibited by most routers",
+   "A recommended practice"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "Keeping SOHO router firmware current mainly protects against:",
+  "opts": [
+   "Known security vulnerabilities",
+   "Slower Wi-Fi speeds",
+   "Incorrect DNS records",
+   "VLAN misconfiguration"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "The overall goal of hardening a SOHO network is best described as:",
+  "opts": [
+   "Making the network unusable",
+   "Reducing common, exploitable default settings",
+   "Removing the need for any firewall",
+   "Disabling wireless entirely"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A connection that repeatedly drops for a few seconds at a time describes:",
+  "opts": [
+   "Consistently high latency",
+   "A one-time DNS failure",
+   "Intermittent connectivity",
+   "A one-time DHCP failure"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "Choppy VoIP audio with delay that varies moment to moment points to:",
+  "opts": [
+   "High latency",
+   "A DNS failure",
+   "A DHCP failure",
+   "High jitter"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A switch port that cycles up and down repeatedly describes:",
+  "opts": [
+   "Port flapping",
+   "High jitter",
+   "A DNS failure",
+   "APIPA assignment"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "A device can reach local resources but not the wider internet. Check first:",
+  "opts": [
+   "The local switch port",
+   "The router or ISP connection",
+   "The device's NIC driver",
+   "The patch panel"
+  ],
+  "correct": 1
+ },
+ {
+  "q": "A site loads by IP address but not by its name. This points to a failure in:",
+  "opts": [
+   "DHCP",
+   "Syslog",
+   "DNS",
+   "A load balancer"
+  ],
+  "correct": 2
+ },
+ {
+  "q": "A device gets no IP address at all, not even an APIPA address. Check first:",
+  "opts": [
+   "The DNS record",
+   "The mail server",
+   "The Syslog service",
+   "The physical connection"
+  ],
+  "correct": 3
+ },
+ {
+  "q": "A whole subnet suddenly stops receiving addresses automatically. The likely failed service is:",
+  "opts": [
+   "DHCP",
+   "DNS",
+   "A proxy server",
+   "A spam gateway"
+  ],
+  "correct": 0
+ },
+ {
+  "q": "Comparing latency and jitter mainly helps distinguish:",
+  "opts": [
+   "A DNS-only problem to isolate",
+   "Consistent delay from inconsistent delay",
+   "A wireless-only problem to isolate",
+   "A hardware-only failure to isolate"
+  ],
+  "correct": 1
+ }
+]

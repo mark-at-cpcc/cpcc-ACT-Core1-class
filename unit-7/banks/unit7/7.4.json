@@ -1,0 +1,7 @@
+{
+ "placeholder": true,
+ "target_count": 150,
+ "format": "docs/schemas/question-bank.schema.json",
+ "rules": "Balanced by 220-1201 domain weight; every item carries obj; correct answers spread evenly across positions; CompTIA wording only.",
+ "items": []
+}

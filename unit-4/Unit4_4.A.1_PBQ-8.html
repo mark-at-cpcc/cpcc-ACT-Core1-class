@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Unit 4 &mdash; 4.A.1 PBQ 8: Identify Wi-Fi Band Support | CompTIA A+ Core 1</title>
+    <link rel="stylesheet" href="_design/cpcc-course-design.css">
+    <link rel="stylesheet" href="_design/cpcc-engine.css">
+    <script src="_design/cpcc-course-design.js" defer></script>
+    <style>
+        /* Page-level figure styles, carried from the Core 1 page (Style Rule: documented exception) */
+        .pbq-container { border-radius: var(--radius-lg); overflow: hidden; border: 2px solid var(--primary-main); margin: var(--space-lg) 0; }
+        .pbq-header { display: flex; align-items: center; padding: 0.875rem 1.5rem; border-bottom: 2px solid var(--primary-main); background: var(--primary-pale); gap: 1rem; }
+        .header-btn { background: var(--primary-dark); color: var(--white); border: none; padding: 0.5rem 1.125rem; border-radius: var(--radius-md); cursor: pointer; transition: background 0.2s, transform 0.1s; white-space: nowrap; letter-spacing: 0.5px; flex-shrink: 0; font-family: var(--font-heading), sans-serif; font-weight: 700; font-size: 0.8125rem; }
+        .header-btn:hover { background: #333333; transform: translateY(-1px); }
+        .header-btn:active { transform: translateY(0); }
+        .pbq-title { font-family: var(--font-heading), sans-serif; font-size: 1.1875rem; font-weight: 700; color: var(--text-black); flex: 1; text-align: center; }
+        .pbq-body { padding: 1.5rem; background: var(--white); }
+        .instruction { font-size: 1.0625rem; color: var(--text-black); text-align: center; margin-bottom: 1.5rem; line-height: 1.5; }
+        .pbq-table-wrap { overflow-x: auto; }
+        .pbq-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+        .pbq-table thead { background: var(--primary-dark); color: var(--white); }
+        .pbq-table th { font-family: var(--font-heading), sans-serif; font-weight: 700; text-align: center; padding: var(--space-md); border: 1px solid var(--primary-dark); }
+        .pbq-table td { padding: var(--space-sm) var(--space-md); text-align: center; border: 1px solid var(--neutral-300); background: var(--white); transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s; }
+        .pbq-table td.type-cell { font-family: var(--font-heading), sans-serif; font-weight: 700; text-align: left; background: var(--neutral-100); }
+        .band-select { font-family: var(--font-body), sans-serif; font-size: 0.9375rem; font-weight: 600; color: var(--text-black); background: var(--white); border: 2px solid var(--neutral-300); border-radius: var(--radius-sm); padding: 0.35rem 0.5rem; cursor: pointer; min-width: 90px; }
+        .band-select:focus { outline: none; border-color: var(--primary-main); }
+        .pbq-table td.cell-correct { border: 3px solid var(--accent-green) !important; box-shadow: 0 0 0 4px rgba(78,122,81,0.2) !important; }
+        .pbq-table td.cell-incorrect { border: 3px solid var(--alert-danger) !important; box-shadow: 0 0 0 4px rgba(161,58,58,0.18) !important; }
+        .pbq-table td.cell-empty { border: 3px solid var(--alert-danger) !important; background: var(--alert-danger-bg) !important; }
+        .score-display { font-family: var(--font-heading), sans-serif; font-size: 1rem; font-weight: 700; min-height: 1.5rem; text-align: center; margin-top: 1.25rem; }
+        .score-display .score-perfect { color: var(--accent-green); }
+        .score-display .score-partial { color: var(--alert-warning); }
+        .score-display .score-low { color: var(--alert-danger); }
+        @media (max-width: 768px) { .pbq-table { font-size: 0.85rem; } }
+        @media (max-width: 768px) { .band-select { min-width: 76px; font-size: 0.8rem; } }
+    </style>
+</head>
+<body>
+    <div class="course-container">
+<header class="module-header">
+    <div class="module-label">Unit 4 &middot; Network Services and Configuration &middot; Section 4.A.1</div>
+    <h1 class="module-title">PBQ 8: Identify Wi-Fi Band Support</h1>
+    <p class="module-subtitle">CompTIA A+ Core 1 - Domains 2.0 and 5.0</p>
+</header>
+        <nav class="toc" id="tocNav">
+            <div class="toc-header">Unit 4 Index</div>
+            <div class="toc-item"><a href="Unit4_4.1_Overview.html">4.1 &mdash; Unit Overview and Schedule</a></div>
+            <div class="toc-item"><a href="Unit4_4.2_Pre-Assessment.html">4.2 &mdash; Unit Pre-Assessment</a></div>
+            <div class="toc-item"><a href="Unit4_4.3_Reading-Assignment.html">4.3 &mdash; Reading Assignment</a></div>
+            <div class="toc-item"><a href="Unit4_4.4_Video-Assignment.html">4.4 &mdash; Video Assignment</a></div>
+            <div class="toc-item"><a href="Unit4_4.5_Content-Review.html">4.5 &mdash; Content Review</a></div>
+            <div class="toc-item"><a href="Unit4_4.6_Labs.html">4.6 &mdash; Classroom/Home Labs</a></div>
+            <div class="toc-item"><a href="Unit4_4.7_Practice-Question.html">4.7 &mdash; Practice Question</a></div>
+            <div class="toc-item"><a href="Unit4_4.8_NETLAB-Labs.html">4.8 &mdash; Online Labs: NETLAB</a></div>
+            <div class="toc-item"><a href="Unit4_4.9_Reflection.html">4.9 &mdash; Reflection Activity</a></div>
+            <div class="toc-item"><a href="Unit4_4.10_Unit-Test.html">4.10 &mdash; Unit Test</a></div>
+            <div class="toc-item"><a href="Unit4_4.11_Ticket-Exercises.html">4.11 &mdash; Unit 4 Ticket Exercises</a></div>
+            <div class="toc-item current" id="tocCurrent">4.A.1 &mdash; PBQ 8: Identify Wi-Fi Band Support</div>
+            <div class="toc-item"><a href="../index.html" data-contents-link>Return to Course Index</a></div>
+        </nav>
+        <div class="content-area">
+<div class="pbq-container"><div class="pbq-header"><button class="header-btn" id="resetBtn">&laquo; RESET</button><h1 class="pbq-title">Identify Wi-Fi Band Support</h1><button class="header-btn" id="checkBtn">SCORE &raquo;</button></div><div class="pbq-body"><p class="text-muted" style="text-align:center;">A performance-based question on 802.11 wireless standards, the Wi-Fi generation each belongs to, and the frequency bands each one supports.</p><div class="callout callout-info"><div class="callout-title">How This Works</div><div class="callout-content"><p>Five Wi-Fi generations (Wi-Fi 1–7) are shown in the left column, drawn at random from the eight covered in this unit's Content Review. For each one, use the <strong>Standard</strong> dropdown to select the matching 802.11 standard, then use the remaining dropdowns to select <strong>Yes</strong> or <strong>No</strong> for whether that standard supports the 2.4 GHz, 5 GHz, and 6 GHz bands. Click <strong>Score</strong> to check your answers, and <strong>Reset</strong> to draw a fresh set of five Wi-Fi generations.</p></div></div><p class="instruction">For each Wi-Fi generation, select its 802.11 standard and Yes or No for each frequency band it supports.</p><div class="pbq-table-wrap"><table class="pbq-table">
+                            <thead><tr><th>Type</th><th>Standard</th><th>2.4 GHz</th><th>5 GHz</th><th>6 GHz</th></tr></thead>
+                            <tbody id="pbqBody"></tbody>
+                        </table></div><div class="score-display" id="scoreDisplay"></div></div></div>
+        </div>
+        <footer class="module-footer">
+            <p class="footer-text">CompTIA A+ Core 1 Training &nbsp;|&nbsp; &copy; 2027 Charlotte Academy of Technology Services &nbsp;|&nbsp; All Rights Reserved - Mark E Turner</p>
+        </footer>
+    </div>
+    <script>
+const PROTO_DATA = {
+    'Wi-Fi 1':  { standard: '802.11b',  g24: true,  g5: false, g6: false },
+    'Wi-Fi 2':  { standard: '802.11a',  g24: false, g5: true,  g6: false },
+    'Wi-Fi 3':  { standard: '802.11g',  g24: true,  g5: false, g6: false },
+    'Wi-Fi 4':  { standard: '802.11n',  g24: true,  g5: true,  g6: false },
+    'Wi-Fi 5':  { standard: '802.11ac', g24: false, g5: true,  g6: false },
+    'Wi-Fi 6':  { standard: '802.11ax', g24: true,  g5: true,  g6: false },
+    'Wi-Fi 6E': { standard: '802.11ax', g24: true,  g5: true,  g6: true  },
+    'Wi-Fi 7':  { standard: '802.11be', g24: true,  g5: true,  g6: true  }
+};
+const ALL_TYPES = Object.keys(PROTO_DATA);
+const STANDARD_OPTIONS = ['802.11b', '802.11a', '802.11g', '802.11n', '802.11ac', '802.11ax', '802.11be'];
+const BANDS = ['g24', 'g5', 'g6'];
+const NUM_SLOTS = 5;
+
+let state = { activeTypes: [], answers: {}, isScored: false };
+
+function shuffle(a) {
+    const b = [...a];
+    for (let i = b.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [b[i], b[j]] = [b[j], b[i]];
+    }
+    return b;
+}
+
+function newRound() {
+    state.activeTypes = shuffle(ALL_TYPES).slice(0, NUM_SLOTS);
+    state.answers = {};
+    state.activeTypes.forEach(t => { state.answers[t] = { standard: '', g24: '', g5: '', g6: '' }; });
+    state.isScored = false;
+}
+
+function render() {
+    const tbody = document.getElementById('pbqBody');
+    tbody.innerHTML = state.activeTypes.map(type => {
+        const stdVal = state.answers[type].standard;
+        const stdOptions = STANDARD_OPTIONS.map(std =>
+            `<option value="${std}" ${stdVal === std ? 'selected' : ''}>${std}</option>`
+        ).join('');
+        const standardCell = `<td data-type="${type}" data-band="standard">
+                <select class="band-select" data-type="${type}" data-band="standard">
+                    <option value="" ${stdVal === '' ? 'selected' : ''}>&mdash;</option>
+                    ${stdOptions}
+                </select>
+            </td>`;
+
+        const bandCells = BANDS.map(band => {
+            const val = state.answers[type][band];
+            return `<td data-type="${type}" data-band="${band}">
+                <select class="band-select" data-type="${type}" data-band="${band}">
+                    <option value="" ${val === '' ? 'selected' : ''}>&mdash;</option>
+                    <option value="yes" ${val === 'yes' ? 'selected' : ''}>Yes</option>
+                    <option value="no" ${val === 'no' ? 'selected' : ''}>No</option>
+                </select>
+            </td>`;
+        }).join('');
+
+        return `<tr><td class="type-cell">${type}</td>${standardCell}${bandCells}</tr>`;
+    }).join('');
+
+    tbody.querySelectorAll('.band-select').forEach(sel => {
+        sel.addEventListener('change', e => {
+            const type = e.target.dataset.type;
+            const band = e.target.dataset.band;
+            state.answers[type][band] = e.target.value;
+            state.isScored = false;
+            document.getElementById('scoreDisplay').innerHTML = '';
+            tbody.querySelectorAll('td').forEach(td => td.classList.remove('cell-correct', 'cell-incorrect', 'cell-empty'));
+        });
+    });
+}
+
+function checkScore() {
+    let correct = 0;
+    const answerKeys = ['standard', ...BANDS];
+    const total = state.activeTypes.length * answerKeys.length;
+    let anyFilled = false;
+
+    state.activeTypes.forEach(type => {
+        answerKeys.forEach(key => {
+            const td = document.querySelector(`td[data-type="${type}"][data-band="${key}"]`);
+            const val = state.answers[type][key];
+            const correctVal = key === 'standard' ? PROTO_DATA[type].standard : (PROTO_DATA[type][key] ? 'yes' : 'no');
+            td.classList.remove('cell-correct', 'cell-incorrect', 'cell-empty');
+            if (val === '') {
+                td.classList.add('cell-empty');
+            } else {
+                anyFilled = true;
+                if (val === correctVal) { td.classList.add('cell-correct'); correct++; }
+                else { td.classList.add('cell-incorrect'); }
+            }
+        });
+    });
+
+    state.isScored = true;
+    const d = document.getElementById('scoreDisplay');
+    if (correct === total) d.innerHTML = `<span class="score-perfect">Perfect! ${correct}/${total} &mdash; outstanding work.</span>`;
+    else if (correct >= Math.ceil(total * 0.75)) d.innerHTML = `<span class="score-partial">Score: ${correct}/${total} &mdash; almost there.</span>`;
+    else if (correct >= Math.ceil(total * 0.5)) d.innerHTML = `<span class="score-partial">Score: ${correct}/${total} &mdash; good effort, keep refining.</span>`;
+    else if (anyFilled) d.innerHTML = `<span class="score-low">Score: ${correct}/${total} &mdash; give it another try.</span>`;
+    else d.innerHTML = `<span class="score-low">Select an answer for each cell, then check your score.</span>`;
+}
+
+function reset() {
+    newRound();
+    document.getElementById('scoreDisplay').innerHTML = '';
+    render();
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    newRound();
+    render();
+    document.getElementById('resetBtn').addEventListener('click', reset);
+    document.getElementById('checkBtn').addEventListener('click', checkScore);
+});
+    </script>
+</body>
+</html>

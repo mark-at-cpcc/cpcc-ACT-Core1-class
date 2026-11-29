@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Unit 5 &mdash; 5.A.1 PBQ 9: Identify Cloud Service and Deployment Models | CompTIA A+ Core 1</title>
+    <link rel="stylesheet" href="_design/cpcc-course-design.css">
+    <link rel="stylesheet" href="_design/cpcc-engine.css">
+    <script src="_design/cpcc-course-design.js" defer></script>
+    <style>
+        /* Page-level figure styles, carried from the Core 1 page (Style Rule: documented exception) */
+        .pbq-container { border-radius: var(--radius-lg); overflow: hidden; border: 2px solid var(--primary-main); margin: var(--space-lg) 0; }
+        .pbq-header { display: flex; align-items: center; padding: 0.875rem 1.5rem; border-bottom: 2px solid var(--primary-main); background: var(--primary-pale); gap: 1rem; }
+        .header-btn { background: var(--primary-dark); color: var(--white); border: none; padding: 0.5rem 1.125rem; border-radius: var(--radius-md); cursor: pointer; transition: background 0.2s, transform 0.1s; white-space: nowrap; letter-spacing: 0.5px; flex-shrink: 0; font-family: var(--font-heading), sans-serif; font-weight: 700; font-size: 0.8125rem; }
+        .header-btn:hover { background: #333333; transform: translateY(-1px); }
+        .header-btn:active { transform: translateY(0); }
+        .pbq-title { font-family: var(--font-heading), sans-serif; font-size: 1.1875rem; font-weight: 700; color: var(--text-black); flex: 1; text-align: center; }
+        .pbq-body { padding: 1.5rem; background: var(--white); }
+        .pbq-table-wrap { overflow-x: auto; }
+        .pbq-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+        .pbq-table thead { background: var(--primary-dark); color: var(--white); }
+        .pbq-table th { font-family: var(--font-heading), sans-serif; font-weight: 700; text-align: center; padding: var(--space-md); border: 1px solid var(--primary-dark); }
+        .pbq-table td { padding: var(--space-sm) var(--space-md); text-align: center; border: 1px solid var(--neutral-300); background: var(--white); transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s; }
+        .pbq-table td.type-cell { font-family: var(--font-heading), sans-serif; font-weight: 700; text-align: left; background: var(--neutral-100); }
+        .scenario-box { background: var(--primary-pale); border: 2px solid var(--primary-main); border-radius: var(--radius-md); padding: var(--space-lg); margin-bottom: var(--space-lg); font-size: 1.0625rem; line-height: 1.6; color: var(--text-black); }
+        .band-select { font-family: var(--font-body), sans-serif; font-size: 0.9375rem; font-weight: 600; color: var(--text-black); background: var(--white); border: 2px solid var(--neutral-300); border-radius: var(--radius-sm); padding: 0.35rem 0.5rem; cursor: pointer; min-width: 90px; }
+        .band-select:focus { outline: none; border-color: var(--primary-main); }
+        .pbq-table td.cell-correct { border: 3px solid var(--accent-green) !important; box-shadow: 0 0 0 4px rgba(78,122,81,0.2) !important; }
+        .pbq-table td.cell-incorrect { border: 3px solid var(--alert-danger) !important; box-shadow: 0 0 0 4px rgba(161,58,58,0.18) !important; }
+        .pbq-table td.cell-empty { border: 3px solid var(--alert-danger) !important; background: var(--alert-danger-bg) !important; }
+        .score-display { font-family: var(--font-heading), sans-serif; font-size: 1rem; font-weight: 700; min-height: 1.5rem; text-align: center; margin-top: 1.25rem; }
+        .score-display .score-perfect { color: var(--accent-green); }
+        .score-display .score-partial { color: var(--alert-warning); }
+        .score-display .score-low { color: var(--alert-danger); }
+        @media (max-width: 768px) { .pbq-table { font-size: 0.85rem; } }
+        @media (max-width: 768px) { .band-select { min-width: 76px; font-size: 0.8rem; } }
+    </style>
+</head>
+<body>
+    <div class="course-container">
+<header class="module-header">
+    <div class="module-label">Unit 5 &middot; Mobile, Virtualization, and Cloud &middot; Section 5.A.1</div>
+    <h1 class="module-title">PBQ 9: Identify Cloud Service and Deployment Models</h1>
+    <p class="module-subtitle">CompTIA A+ Core 1 - Domains 1.0, 4.0, and 5.0</p>
+</header>
+        <nav class="toc" id="tocNav">
+            <div class="toc-header">Unit 5 Index</div>
+            <div class="toc-item"><a href="Unit5_5.1_Overview.html">5.1 &mdash; Unit Overview and Schedule</a></div>
+            <div class="toc-item"><a href="Unit5_5.2_Pre-Assessment.html">5.2 &mdash; Unit Pre-Assessment</a></div>
+            <div class="toc-item"><a href="Unit5_5.3_Reading-Assignment.html">5.3 &mdash; Reading Assignment</a></div>
+            <div class="toc-item"><a href="Unit5_5.4_Video-Assignment.html">5.4 &mdash; Video Assignment</a></div>
+            <div class="toc-item"><a href="Unit5_5.5_Content-Review.html">5.5 &mdash; Content Review</a></div>
+            <div class="toc-item"><a href="Unit5_5.6_Labs.html">5.6 &mdash; Classroom/Home Labs</a></div>
+            <div class="toc-item"><a href="Unit5_5.7_Practice-Question.html">5.7 &mdash; Practice Question</a></div>
+            <div class="toc-item"><a href="Unit5_5.8_NETLAB-Labs.html">5.8 &mdash; Online Labs: NETLAB</a></div>
+            <div class="toc-item"><a href="Unit5_5.9_Reflection.html">5.9 &mdash; Reflection Activity</a></div>
+            <div class="toc-item"><a href="Unit5_5.10_Unit-Test.html">5.10 &mdash; Unit Test</a></div>
+            <div class="toc-item"><a href="Unit5_5.11_Ticket-Exercises.html">5.11 &mdash; Unit 5 Ticket Exercises</a></div>
+            <div class="toc-item current" id="tocCurrent">5.A.1 &mdash; PBQ 9: Identify Cloud Service and Deployment Models</div>
+            <div class="toc-item"><a href="../index.html" data-contents-link>Return to Course Index</a></div>
+        </nav>
+        <div class="content-area">
+<div class="pbq-container"><div class="pbq-header"><button class="header-btn" id="resetBtn">&laquo; RESET</button><h1 class="pbq-title">Identify Cloud Service and Deployment Models</h1><button class="header-btn" id="checkBtn">SCORE &raquo;</button></div><div class="pbq-body"><p class="text-muted" style="text-align:center;">A performance-based question on cloud service models, cloud deployment models, and migration direction, drawn from a company's current setup and where it's headed.</p><div class="callout callout-info"><div class="callout-title">How This Works</div><div class="callout-content"><p>Identify the service model, the migration direction of the old and new deployment, and each deployment's model type. Use the dropdowns to answer each column based on the scenario shown. Click <strong>Score</strong> to check your answers, and <strong>Reset</strong> for a new random scenario.</p></div></div><div class="scenario-box" id="scenarioBox"></div><div class="pbq-table-wrap"><table class="pbq-table">
+                            <thead><tr><th>Service Model</th><th>Old Deployment</th><th>Model</th><th>New Deployment</th><th>Model</th></tr></thead>
+                            <tbody id="pbqBody"></tbody>
+                        </table></div><div class="score-display" id="scoreDisplay"></div></div></div>
+        </div>
+        <footer class="module-footer">
+            <p class="footer-text">CompTIA A+ Core 1 Training &nbsp;|&nbsp; &copy; 2027 Charlotte Academy of Technology Services &nbsp;|&nbsp; All Rights Reserved - Mark E Turner</p>
+        </footer>
+    </div>
+    <script>
+const SCENARIO_POOL = [
+    {
+        id: 'greenleaf',
+        text: 'GreenLeaf Accounting currently runs its subscription-based bookkeeping application on infrastructure dedicated solely to their firm. To cut costs and free up internal IT staff, they are moving the same finished application to a large, shared provider available to any paying customer.',
+        service: 'SaaS', oldModel: 'Private', newModel: 'Public'
+    },
+    {
+        id: 'summit',
+        text: "Summit Logistics rents raw virtualized servers and storage from a shared provider available to any paying customer for their entire fleet-tracking system. After a compliance audit, they must keep customer location data on infrastructure dedicated only to Summit, while continuing to burst overflow processing into the shared provider's capacity.",
+        service: 'IaaS', oldModel: 'Public', newModel: 'Hybrid'
+    },
+    {
+        id: 'hospitals',
+        text: 'Three regional hospitals share a managed runtime environment where their developers build patient-scheduling applications without managing the underlying operating system. One hospital has outgrown the shared arrangement and is moving its runtime environment onto infrastructure dedicated solely to itself.',
+        service: 'PaaS', oldModel: 'Community', newModel: 'Private'
+    },
+    {
+        id: 'baytown',
+        text: 'Baytown Credit Union uses a finished payroll application, kept partly on dedicated infrastructure and partly bursting into shared public capacity. To meet new regional banking compliance standards, they are joining several other regional credit unions in adopting a shared arrangement restricted to institutions with the same regulatory requirements.',
+        service: 'SaaS', oldModel: 'Hybrid', newModel: 'Community'
+    },
+    {
+        id: 'consortium',
+        text: 'A consortium of four small manufacturing companies shares raw virtualized servers restricted to consortium members only. As the consortium dissolves, one member company is moving its servers to a widely available shared provider open to any paying customer.',
+        service: 'IaaS', oldModel: 'Community', newModel: 'Public'
+    },
+    {
+        id: 'nova',
+        text: 'Nova Robotics builds its firmware-testing applications on a managed runtime environment dedicated solely to the company. To handle unpredictable seasonal spikes in testing demand, they are keeping their core runtime private while adding the ability to burst into shared public capacity during peak periods.',
+        service: 'PaaS', oldModel: 'Private', newModel: 'Hybrid'
+    }
+];
+
+const SERVICE_OPTIONS = ['SaaS', 'PaaS', 'IaaS'];
+const DIRECTION_OPTIONS = ['From', 'To'];
+const MODEL_OPTIONS = ['Private', 'Hybrid', 'Public', 'Community'];
+const ANSWER_KEYS = ['service', 'oldDir', 'oldModel', 'newDir', 'newModel'];
+
+let state = { order: [], answers: {}, isScored: false, lastId: null };
+
+function shuffle(a) {
+    const b = [...a];
+    for (let i = b.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [b[i], b[j]] = [b[j], b[i]];
+    }
+    return b;
+}
+
+function scenarioById(id) {
+    return SCENARIO_POOL.find(s => s.id === id);
+}
+
+function newRound() {
+    // Pick one scenario at random, avoiding an immediate repeat of the last one shown
+    const pool = SCENARIO_POOL.map(s => s.id);
+    let pick;
+    do {
+        pick = pool[Math.floor(Math.random() * pool.length)];
+    } while (pick === state.lastId && pool.length > 1);
+    state.lastId = pick;
+    state.order = [pick];
+    state.answers = {};
+    state.order.forEach(id => {
+        state.answers[id] = { service: '', oldDir: '', oldModel: '', newDir: '', newModel: '' };
+    });
+    state.isScored = false;
+}
+
+function buildSelect(id, key, options, val) {
+    const opts = options.map(opt =>
+        `<option value="${opt}" ${val === opt ? 'selected' : ''}>${opt}</option>`
+    ).join('');
+    return `<td data-id="${id}" data-key="${key}">
+            <select class="band-select" data-id="${id}" data-key="${key}">
+                <option value="" ${val === '' ? 'selected' : ''}>&mdash;</option>
+                ${opts}
+            </select>
+        </td>`;
+}
+
+function render() {
+    const id = state.order[0];
+    const s = scenarioById(id);
+    document.getElementById('scenarioBox').textContent = s.text;
+
+    const tbody = document.getElementById('pbqBody');
+    tbody.innerHTML = state.order.map(rowId => {
+        const a = state.answers[rowId];
+        const serviceCell = buildSelect(rowId, 'service', SERVICE_OPTIONS, a.service);
+        const oldDirCell = buildSelect(rowId, 'oldDir', DIRECTION_OPTIONS, a.oldDir);
+        const oldModelCell = buildSelect(rowId, 'oldModel', MODEL_OPTIONS, a.oldModel);
+        const newDirCell = buildSelect(rowId, 'newDir', DIRECTION_OPTIONS, a.newDir);
+        const newModelCell = buildSelect(rowId, 'newModel', MODEL_OPTIONS, a.newModel);
+        return `<tr>${serviceCell}${oldDirCell}${oldModelCell}${newDirCell}${newModelCell}</tr>`;
+    }).join('');
+
+    tbody.querySelectorAll('.band-select').forEach(sel => {
+        sel.addEventListener('change', e => {
+            const id = e.target.dataset.id;
+            const key = e.target.dataset.key;
+            state.answers[id][key] = e.target.value;
+            state.isScored = false;
+            document.getElementById('scoreDisplay').innerHTML = '';
+            tbody.querySelectorAll('td').forEach(td => td.classList.remove('cell-correct', 'cell-incorrect', 'cell-empty'));
+        });
+    });
+}
+
+function checkScore() {
+    let correct = 0;
+    const total = state.order.length * ANSWER_KEYS.length;
+    let anyFilled = false;
+
+    state.order.forEach(id => {
+        const s = scenarioById(id);
+        const correctVals = {
+            service: s.service,
+            oldDir: 'From',
+            oldModel: s.oldModel,
+            newDir: 'To',
+            newModel: s.newModel
+        };
+        ANSWER_KEYS.forEach(key => {
+            const td = document.querySelector(`td[data-id="${id}"][data-key="${key}"]`);
+            const val = state.answers[id][key];
+            td.classList.remove('cell-correct', 'cell-incorrect', 'cell-empty');
+            if (val === '') {
+                td.classList.add('cell-empty');
+            } else {
+                anyFilled = true;
+                if (val === correctVals[key]) { td.classList.add('cell-correct'); correct++; }
+                else { td.classList.add('cell-incorrect'); }
+            }
+        });
+    });
+
+    state.isScored = true;
+    const d = document.getElementById('scoreDisplay');
+    if (correct === total) d.innerHTML = `<span class="score-perfect">Perfect! ${correct}/${total} &mdash; outstanding work.</span>`;
+    else if (correct >= Math.ceil(total * 0.75)) d.innerHTML = `<span class="score-partial">Score: ${correct}/${total} &mdash; almost there.</span>`;
+    else if (correct >= Math.ceil(total * 0.5)) d.innerHTML = `<span class="score-partial">Score: ${correct}/${total} &mdash; good effort, keep refining.</span>`;
+    else if (anyFilled) d.innerHTML = `<span class="score-low">Score: ${correct}/${total} &mdash; give it another try.</span>`;
+    else d.innerHTML = `<span class="score-low">Select an answer for each cell, then check your score.</span>`;
+}
+
+function reset() {
+    newRound();
+    document.getElementById('scoreDisplay').innerHTML = '';
+    render();
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    newRound();
+    render();
+    document.getElementById('resetBtn').addEventListener('click', reset);
+    document.getElementById('checkBtn').addEventListener('click', checkScore);
+});
+    </script>
+</body>
+</html>
