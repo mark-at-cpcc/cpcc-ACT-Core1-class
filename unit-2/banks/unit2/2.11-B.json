@@ -1,0 +1,326 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "2B",
+  "unit": 2,
+  "level": "High",
+  "title": "The New Monitor That Looks Worse Than the Old One",
+  "ticket_number": "42260",
+  "draws_on": "Section 2.5 and Section 1.C.1",
+  "customer_name": "Alan",
+  "scenario": [
+    ["Opened", "Tuesday, 2:20 PM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "Low"],
+    ["Category as logged", "Monitor: defective, replacement requested"],
+    ["Customer", "Alan Whitfield, accountant"],
+    ["Business", "Accounting firm, four employees"],
+    ["Device", "Desktop PC, about five years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Monitor", "New 24-inch monitor, 1920 x 1080, set up by office staff last week"],
+    ["Reported by", "Email"],
+    ["Work on record", "Monitor purchase approved last month"]
+  ],
+  "complaint_via": "Alan Whitfield, by email",
+  "complaint": "The new monitor is worse than my old one. Small numbers in my spreadsheets are blurry and they sort of shimmer. My eyes are done by lunch. I think it is defective and I want it swapped.",
+  "facts": [
+    "The person who set the monitor up reused the old cable: the one with blue ends and two thumbscrews.",
+    "The monitor's own menu, the one its buttons bring up, is perfectly sharp.",
+    "Windows already shows 1920 x 1080, marked Recommended.",
+    "A new cable is still sealed in its bag inside the monitor's box."
+  ],
+  "leak_terms": ["VGA", "analog", "analogue", "DisplayPort", "HDMI", "digital"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "Tell me how the monitor was set up. Who connected it, and which cable did they use?",
+        "a": "Our office manager did it last Tuesday. She unplugged my old monitor, set the new one on the stand, and plugged it in with the cable that was already there. The one with the blue ends and the two little screws you turn by hand.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "Press the menu button on the monitor itself. Is the text in that menu blurry too?",
+             "a": "Give me a second. Huh. No. The menu is razor sharp. Every letter is crisp. It is only my programs behind it that look soft.",
+             "facts": [1]},
+            {"q": "Did the office manager change any settings after she plugged it in?",
+             "a": "I doubt it. She plugged it in, saw a picture, and went back to her desk."},
+            {"q": "Is that cable pushed in all the way at both ends?",
+             "a": "It looks like it. The little screws are turned down tight at both ends."},
+            {"q": "Is it the small numbers that give you the most trouble?",
+             "a": "Yes. The small numbers in my spreadsheets. That is what I wrote.",
+             "known": true}
+          ],
+          [
+            {"q": "Did anything else come in the box with the monitor?",
+             "a": "The box is still under my desk. Let me look. A stand, a power cord, a booklet, and a cable still sealed in its bag. Nobody opened that.",
+             "facts": [3]},
+            {"q": "Was your old monitor blurry with that same cable?",
+             "a": "No. It was an older, smaller monitor, and it looked fine to me for years."},
+            {"q": "Does the blur get worse as the day goes on?",
+             "a": "The screen does not change. My eyes do. By lunch I am squinting."},
+            {"q": "Are you asking for the monitor to be swapped?",
+             "a": "That is what I asked for, yes. A different one.",
+             "known": true}
+          ],
+          [
+            {"q": "In Windows display settings, which resolution is selected?",
+             "a": "It says 1920 by 1080, and it has the word Recommended next to it.",
+             "facts": [2]},
+            {"q": "How big is the new monitor?",
+             "a": "Twenty-four inches. Bigger than the old one.",
+             "known": true},
+            {"q": "Do you sit closer to this monitor than you did to the old one?",
+             "a": "About the same. Arm's length."},
+            {"q": "Do you wear glasses for computer work?",
+             "a": "Reading glasses, the same pair as always. They are not the problem."}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Is everything on the screen blurry, or only certain programs?",
+        "a": "Everything in Windows, as far as I can tell. The spreadsheets are the worst, with the numbers so small, but my email looks soft too.",
+        "rounds": [
+          [
+            {"q": "What about the monitor's own menu, the one its buttons bring up? Is that blurry?",
+             "a": "Let me press it. No, that is perfectly sharp. Strange. It is like the menu is on a different screen.",
+             "facts": [1]},
+            {"q": "Is the blur the same in the middle of the screen as at the edges?",
+             "a": "The same everywhere. Middle, corners, all of it."},
+            {"q": "Do pictures and video look blurry too?",
+             "a": "Photos look all right, I suppose. It is text that bothers me. Thin lines and small print."},
+            {"q": "Is the shimmer there all the time, or does it come and go?",
+             "a": "All the time. If I look closely, the small letters sort of crawl."}
+          ],
+          [
+            {"q": "Does the text look better if you make it larger?",
+             "a": "Bigger is easier to read, but it still has that soft edge. And I cannot fit a full spreadsheet at that size."},
+            {"q": "Has it been this way since the first day?",
+             "a": "Since the minute it was set up. I thought I would get used to it. I have not."},
+            {"q": "Is the old monitor still in the office?",
+             "a": "It is in the supply closet. I have been tempted to go and get it."},
+            {"q": "Are the small numbers in your spreadsheets the hardest thing to read?",
+             "a": "Those are the worst, as I said in my email.",
+             "known": true}
+          ],
+          [
+            {"q": "Does the screen look any different first thing in the morning?",
+             "a": "No. It looks the same at eight as it does at five."},
+            {"q": "Have you tried the monitor's brightness and contrast buttons?",
+             "a": "I turned the brightness down. It is easier on my eyes and exactly as blurry."},
+            {"q": "Is there glare on the screen from a window or a lamp?",
+             "a": "No. The window is behind the monitor and the blinds are down."},
+            {"q": "Was the monitor set up last week?",
+             "a": "Last Tuesday, yes.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "What resolution is Windows set to?",
+        "a": "I have no idea where to find that. If you tell me where to click, I will read it to you.",
+        "rounds": [
+          [
+            {"q": "Right-click the desktop, choose Display settings, and read me the Display resolution line.",
+             "a": "All right. It says 1920 by 1080, and next to it in brackets it says Recommended.",
+             "facts": [2]},
+            {"q": "Has anyone changed the resolution since the monitor was set up?",
+             "a": "Not me. I would not know how."},
+            {"q": "Was your old monitor set to a different resolution?",
+             "a": "I never looked. It was just a monitor. It worked."},
+            {"q": "Is the monitor 24 inches?",
+             "a": "Twenty-four, according to the box.",
+             "known": true}
+          ],
+          [
+            {"q": "In Display settings, what does the Scale line say?",
+             "a": "It says 100 percent, and that one says Recommended too."},
+            {"q": "Does Display settings show one monitor or two?",
+             "a": "One. A single box with a number 1 in it."},
+            {"q": "Is there a line for refresh rate, and what does it say?",
+             "a": "I had to click Advanced display. It says 60 hertz."},
+            {"q": "Is Night light switched on?",
+             "a": "It says Off."}
+          ],
+          [
+            {"q": "Now press the menu button on the monitor. Is that menu sharp or blurry?",
+             "a": "Sharp. Much sharper than anything in Windows.",
+             "facts": [1]},
+            {"q": "Would a lower resolution make the numbers easier to read?",
+             "a": "They would be bigger, I suppose. But I bought a bigger monitor to see more, not less."},
+            {"q": "Do you want me to send someone to look at it in person?",
+             "a": "If that gets me a monitor I can read, yes."},
+            {"q": "Which version of Windows is on the computer?",
+             "a": "Windows 11. That is what it says when it starts.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "Is that an IPS panel or a TN panel?",
+        "a": "I am an accountant. It is a monitor.",
+        "rounds": [
+          [
+            {"q": "What is the pixel pitch of the display?",
+             "a": "I could not begin to tell you."},
+            {"q": "Did you install the monitor's ICC color profile?",
+             "a": "I do not know what that is."},
+            {"q": "Is the graphics card an integrated chipset or a dedicated one?",
+             "a": "I have no idea what is inside the computer."},
+            {"q": "Have you been adjusting settings you do not understand?",
+             "a": "I have not touched a thing. I asked for a monitor I can read."}
+          ],
+          [
+            {"q": "What is the response time in milliseconds?",
+             "a": "Is that something I am supposed to know?"},
+            {"q": "Are you sure your eyes are not the problem?",
+             "a": "I had them checked in the spring. My eyes are fine."},
+            {"q": "Can you run the display driver's diagnostic utility?",
+             "a": "I would not know where to find it."},
+            {"q": "Is ClearType tuned for your subpixel layout?",
+             "a": "You are speaking another language."}
+          ],
+          [
+            {"q": "Did you read the manual before you called?",
+             "a": "No. I expect a new monitor to work when it is plugged in."},
+            {"q": "What firmware revision is the monitor running?",
+             "a": "I do not know, and I do not see why I should."},
+            {"q": "Can you tell me the horizontal scan rate?",
+             "a": "No. Can I please talk to someone about a replacement?"},
+            {"q": "Why did you wait a week to report this?",
+             "a": "I thought I would get used to it. I did not."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The old analog VGA cable is degrading the picture on the new monitor",
+      "true": true,
+      "tests": [
+        {"text": "Connect the monitor with the DisplayPort cable from its box and select that input",
+         "outcome": "confirmed",
+         "result": "You took the sealed cable from the monitor's box, connected it to the DisplayPort sockets on the PC and the monitor, and chose that input in the monitor's menu. Small text was sharp at once, with clean edges and no shimmer. Windows still read 1920 x 1080."},
+        {"text": "Press the monitor's Auto Adjust button",
+         "outcome": "inconclusive",
+         "result": "You pressed Auto Adjust. The picture shifted a little to the left and settled. Small text looked slightly less soft than before, and the shimmer along thin lines was still there."},
+        {"text": "Loosen the old cable's thumbscrews and reseat it at both ends",
+         "outcome": "inconclusive",
+         "result": "You loosened the thumbscrews, pulled the cable at both ends, and pushed it back in firmly. The pins were straight. The picture came back looking the same as before: soft text and a faint shimmer."}
+      ]
+    },
+    {
+      "text": "Windows is set to the wrong resolution",
+      "tests": [
+        {"text": "Read the Display resolution line in Windows Display settings",
+         "outcome": "ruled_out",
+         "result": "Display resolution read 1920 x 1080 (Recommended). The label on the monitor's box gives the same figure for the screen: 1920 x 1080."},
+        {"text": "Change to a lower resolution, then back to the recommended one",
+         "outcome": "ruled_out",
+         "result": "You chose 1600 x 900, and the text became larger and softer. You returned to 1920 x 1080 (Recommended), and the picture went back to how it was: small text soft, with a faint shimmer."},
+        {"text": "Compare the Windows setting with the resolution in the monitor's own menu",
+         "outcome": "ruled_out",
+         "result": "The monitor's Information page read: 1920 x 1080 at 60 Hz. Windows Display settings showed the same two figures."}
+      ]
+    },
+    {
+      "text": "The display driver is outdated or wrong",
+      "tests": [
+        {"text": "Check the display adapter in Device Manager",
+         "outcome": "ruled_out",
+         "result": "Device Manager listed the graphics adapter by its full model name, with no warning icon. Its status box read: This device is working properly."},
+        {"text": "Run Windows Update and look for a display driver",
+         "outcome": "ruled_out",
+         "result": "Windows Update searched for about a minute and reported: You are up to date. No display driver was listed under Optional updates."},
+        {"text": "See whether Windows names the monitor or calls it a generic display",
+         "outcome": "ruled_out",
+         "result": "Advanced display settings named the monitor by its maker and model, and listed the graphics adapter beneath it by its full name."}
+      ]
+    },
+    {
+      "text": "The monitor's panel is defective",
+      "tests": [
+        {"text": "Open the monitor's own on-screen menu and look at its text",
+         "outcome": "ruled_out",
+         "result": "You pressed the monitor's menu button. The menu's letters were crisp, with clean edges, while the Windows desktop behind the menu stayed soft."},
+        {"text": "Show full-screen red, green, blue, white, and black and look for bad pixels",
+         "outcome": "ruled_out",
+         "result": "You stepped through five full-screen colors. Each one was even from corner to corner. You found no dark dots, no bright dots, and no lines."},
+        {"text": "Unplug the PC's cable from the monitor and look at the monitor's own message",
+         "outcome": "ruled_out",
+         "result": "With the PC's cable pulled out, the monitor showed its own message: a box with the words No Signal that drifted around the screen. The box and its letters were sharp."}
+      ]
+    },
+    {
+      "text": "The refresh rate is set too low",
+      "tests": [
+        {"text": "Read the refresh rate in Advanced display settings",
+         "outcome": "ruled_out",
+         "result": "Advanced display settings showed a refresh rate of 60 Hz. The booklet in the monitor's box lists 60 Hz as its standard rate."},
+        {"text": "Open the refresh rate list and see which rates are offered",
+         "outcome": "ruled_out",
+         "result": "The list offered two rates, 50 Hz and 60 Hz. The one selected was 60 Hz, the higher of the two."},
+        {"text": "Drag a window across the screen and watch for stutter or tearing",
+         "outcome": "ruled_out",
+         "result": "You dragged a window from side to side for half a minute. It moved smoothly, with no stutter and no tearing. The text inside it was as soft moving as it was standing still."}
+      ]
+    },
+    {
+      "text": "Text scaling is set wrong in Windows",
+      "tests": [
+        {"text": "Read the Scale line in Windows Display settings",
+         "outcome": "ruled_out",
+         "result": "Scale read 100% (Recommended). The Text size slider under Accessibility sat at its default position."},
+        {"text": "Raise Scale to 125 percent and look at the text",
+         "outcome": "ruled_out",
+         "result": "At 125 percent everything on the screen grew larger. The letters still had soft edges, and thin lines still shimmered. You returned the setting to 100%."},
+        {"text": "Run the ClearType text tuner",
+         "outcome": "ruled_out",
+         "result": "You stepped through the five screens of the ClearType tuner and picked the best sample on each. Afterward small text looked the same as it had before."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Change the video connection to a digital cable", "correct": true, "tool": 3, "part": 0},
+    {"text": "Replace the monitor", "tool": 3, "part": 1},
+    {"text": "Update the display driver", "tool": 1, "part": 3},
+    {"text": "Change the screen resolution", "tool": 3, "part": 3},
+    {"text": "Replace the graphics card", "tool": 0, "part": 2}
+  ],
+  "tools": [
+    "Phillips screwdriver and ESD wrist strap",
+    "Driver installer from the graphics maker",
+    "Monitor calibration tool",
+    "None needed"
+  ],
+  "parts": [
+    "DisplayPort cable",
+    "Replacement monitor",
+    "Graphics card",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Add one line to the office's setup notes on how to connect a new monitor.",
+     "best": true},
+    {"text": "Raise the Windows text scaling to 150 percent so small numbers are easier to read.", "fits": [0, 3]},
+    {"text": "Lower the screen resolution so that everything on the screen appears larger.", "fits": [0, 3]},
+    {"text": "Send the monitor back anyway and ask for a model with a larger screen.", "fits": [0, 1]},
+    {"text": "Check for a new display driver every month to keep the picture sharp.", "fits": [0, 2]},
+    {"text": "Keep the old cable in the desk drawer as a spare for this monitor.", "fits": [0, 4]},
+    {"text": "Ask the supplier for a refund and buy a different brand of monitor.", "fits": [1]},
+    {"text": "Set Windows to install driver updates automatically.", "fits": [2]},
+    {"text": "Write down the resolution setting in case it changes again.", "fits": [3]},
+    {"text": "Buy a second graphics card to keep as a spare.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "You asked how the monitor was set up, not whether it was faulty, and that question brought out the one thing nobody had thought to mention. The customer had already decided the monitor was defective. Section 1.C.1 teaches you to gather what happened and to look past the customer's own conclusion. The menus also offered questions the ticket had already answered: the size of the monitor, that small numbers are the hardest to read, and that he wants it swapped. Asking any of them uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. With the cable from the box in place of the old one, the text turned sharp at once and nothing else was changed: same monitor, same PC, same resolution. Section 2.5 says a fuzzy or shimmering image over VGA is often the analog signal doing what analog signals do. Auto Adjust or a reseated plug can make an analog picture a little better or leave it as it was. Neither one shows what the picture looks like without the analog signal.",
+    "solution": "DisplayPort carries the picture as a digital signal from the PC to the screen, so each pixel arrives exactly as Windows drew it. The monitor, the driver, the resolution, and the graphics card were all doing their jobs. Replacing or changing any of them would have left the same soft picture on the screen.",
+    "tools": "Both ends of a DisplayPort cable push in and latch by hand. No screwdriver is needed, and the PC's case stays closed.",
+    "parts": "The cable was sealed in the monitor's own box the whole time, so the part cost nothing. A new monitor or a new graphics card would have cost money and shown the same soft picture through the old cable.",
+    "recommendation": "The monitor was connected with whatever cable was already at the desk. One line in the office's setup notes, saying to use the cable that comes in the box, stops the same mistake at the next desk. That is the preventive measure in Step 5. The other choices make the text bigger without making it sharp, replace things that were working, or keep the old cable where it can be used again."
+  }
+}

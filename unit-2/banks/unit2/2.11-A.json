@@ -1,0 +1,326 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "2A",
+  "unit": 2,
+  "level": "Intermediate",
+  "title": "Ten Print Jobs and No Paper Moving",
+  "ticket_number": "42219",
+  "draws_on": "Section 2.5",
+  "customer_name": "Rosa",
+  "scenario": [
+    ["Opened", "Monday, 10:05 AM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "Medium"],
+    ["Category as logged", "Printer: not printing"],
+    ["Customer", "Rosa Delgado, bookkeeper"],
+    ["Business", "Property management office, five employees"],
+    ["Device", "Desktop PC with a laser printer attached by USB"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Printer setup", "Locally installed. Used by this PC only."],
+    ["Reported by", "Phone"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Rosa Delgado, by phone",
+  "complaint": "My printer just stopped. I have hit Print maybe ten times on this invoice and nothing comes out. The printer is on and the light is green. I need these out today.",
+  "facts": [
+    "The last thing that printed was Friday's rent report. The next job was a 60-page PDF, sent while the paper tray was empty.",
+    "The list of waiting documents holds a pile of jobs. The first one says Error and will not cancel.",
+    "Nothing prints from any program, not only from the invoice program.",
+    "The printer prints its own test page from its front panel."
+  ],
+  "leak_terms": ["spooler", "spool", "spooling"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "What was the last thing that printed correctly, and what did you send right after it?",
+        "a": "The rent report printed fine on Friday afternoon. After that I sent the owners' packet, which is a long PDF, about sixty pages. Nothing came out, and that is when I saw the tray was empty. I filled it this morning and still nothing.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "On the computer, can you open the list of documents waiting to print and tell me what it shows?",
+             "a": "Hold on. All right, there is a whole pile in here. The owners' packet is at the top and it says Error. Under it is the invoice, about ten times. I clicked Cancel on the top one and it just sits there.",
+             "facts": [1]},
+            {"q": "How many pages is the invoice you are trying to print?",
+             "a": "Two pages. It is nothing."},
+            {"q": "Did the printer make any noise when you sent the long PDF?",
+             "a": "Not that I remember. It was quiet. That is why I went and looked at the tray."},
+            {"q": "Is the printer turned on right now?",
+             "a": "It is on. Green light, the same as I told you.",
+             "known": true}
+          ],
+          [
+            {"q": "Does anything print from another program, such as an email?",
+             "a": "I just tried an email. Nothing. So it is not only the invoices.",
+             "facts": [2]},
+            {"q": "Has the owners' packet printed without trouble before?",
+             "a": "Every month. It is always about that long, and it has always printed."},
+            {"q": "About how many times have you pressed Print on the invoice?",
+             "a": "Ten or so. I lost count.",
+             "known": true},
+            {"q": "Did you turn the printer off and on after you filled the tray?",
+             "a": "Twice. It warms up, the green light comes on, and then nothing."}
+          ],
+          [
+            {"q": "Can the printer print its own test page from the buttons on its front panel?",
+             "a": "Let me look. There is a menu here. Reports, then Test Page. It is printing. That came out fine.",
+             "facts": [3]},
+            {"q": "Do the invoices need to go out today?",
+             "a": "By four o'clock. They go in the afternoon mail.",
+             "known": true},
+            {"q": "Is there another printer in the office you could use for now?",
+             "a": "There is one in the front office, but it is not set up on my computer."},
+            {"q": "What kind of paper did you load this morning?",
+             "a": "Plain letter paper. The same paper we always use."}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Is the printer switched on, and is its light on?",
+        "a": "Yes. It is on and the light is green. I said that when I called.",
+        "known": true,
+        "rounds": [
+          [
+            {"q": "Is there any message on the printer's own display?",
+             "a": "It just says Ready."},
+            {"q": "Is there paper in the tray?",
+             "a": "There is now. I filled it this morning. It was empty when I came in."},
+            {"q": "Is the cable between the printer and the computer plugged in at both ends?",
+             "a": "I checked. Both ends are in tight."},
+            {"q": "Has the light been green the whole time?",
+             "a": "Every time I look at it. Green and steady."}
+          ],
+          [
+            {"q": "Can you print a test page from the buttons on the printer itself?",
+             "a": "I found it in the menu. Yes, a page is coming out. It looks fine.",
+             "facts": [3]},
+            {"q": "Does the printer make any sound when you press Print on the computer?",
+             "a": "No. It does not even wake up."},
+            {"q": "Is the toner running low?",
+             "a": "I do not think so. We changed it last month."},
+            {"q": "Did you try turning the printer off and back on?",
+             "a": "Twice this morning. It did not change anything."}
+          ],
+          [
+            {"q": "How old is the printer?",
+             "a": "Three years, maybe four."},
+            {"q": "Is it a laser printer?",
+             "a": "Yes, a laser. The black-and-white kind.",
+             "known": true},
+            {"q": "Has it ever done this before?",
+             "a": "Not in all the time I have had it."},
+            {"q": "Would it be all right if I connected to your computer remotely?",
+             "a": "If that is what it takes. Tell me what to click."}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Does it fail from every program, or only from the invoice program?",
+        "a": "Let me try something else. I just sent an email to the printer and nothing came out either. So it is everything, not just the invoices.",
+        "facts": [2],
+        "rounds": [
+          [
+            {"q": "Which program do you use for the invoices?",
+             "a": "Our property management program. The whole office uses it."},
+            {"q": "Did the invoice program get an update recently?",
+             "a": "Not that I know of. It looks the same as always."},
+            {"q": "When you press Print, does the program show any error?",
+             "a": "No. It acts like it printed. The little box goes away and that is it."},
+            {"q": "Is the right printer chosen when you press Print?",
+             "a": "It shows the name of the printer on my desk. That is the one I always use."}
+          ],
+          [
+            {"q": "If you use the printer's own menu, will it print a page by itself?",
+             "a": "Let me see. Yes. It printed a page with a lot of small print on it.",
+             "facts": [3]},
+            {"q": "Can you save the invoice as a file and send it to me?",
+             "a": "I can email it to you. But I still need paper copies for the mail."},
+            {"q": "Has anything printed this morning at all?",
+             "a": "Nothing. Not one page since I came in."},
+            {"q": "Do you need the invoices on paper today?",
+             "a": "Today. They have to make the afternoon mail.",
+             "known": true}
+          ],
+          [
+            {"q": "Have you restarted the computer since this began?",
+             "a": "No. I have too much open."},
+            {"q": "Is anyone else in the office having trouble printing?",
+             "a": "They use the printer in the front office. Theirs is fine, as far as I know."},
+            {"q": "How much do you print on a normal day?",
+             "a": "Fifty pages, maybe. More at the end of the month."},
+            {"q": "Could you use the front office printer for today?",
+             "a": "I would not know how to add it to my computer."}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "Did you reinstall the driver?",
+        "a": "The what? I do not install things. That is why I called.",
+        "rounds": [
+          [
+            {"q": "Which printer driver version are you running?",
+             "a": "I have no idea what that is."},
+            {"q": "Is the printer on a TCP/IP port or a USB port?",
+             "a": "It has a cord that goes to my computer. That is all I can tell you.",
+             "known": true},
+            {"q": "Did you change any settings you were not supposed to?",
+             "a": "No. I do not touch settings."},
+            {"q": "Can you open Device Manager and expand the print queues branch?",
+             "a": "I do not know what that is, and I have invoices to get out."}
+          ],
+          [
+            {"q": "What is the printer's firmware version?",
+             "a": "I could not tell you. Is that on a sticker somewhere?"},
+            {"q": "Are you sure you are clicking Print and not Save?",
+             "a": "I have been doing this job for eleven years. I am clicking Print."},
+            {"q": "Have you tried a different USB port on the back of the computer?",
+             "a": "I would not know which one is which back there."},
+            {"q": "Is the printer set as the default device in the registry?",
+             "a": "You have lost me."}
+          ],
+          [
+            {"q": "Did someone unplug the printer over the weekend?",
+             "a": "Nobody was here over the weekend. The office was locked."},
+            {"q": "Can you read me the printer's IP address?",
+             "a": "I do not know what that is either."},
+            {"q": "Why did you press Print ten times?",
+             "a": "Nothing was coming out. What would you have done?"},
+            {"q": "Is that printer model supported on Windows 11?",
+             "a": "It has been printing on this computer for years."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The print spooler has stalled on a job it cannot finish",
+      "true": true,
+      "tests": [
+        {"text": "Open the printer's queue, try to cancel the first job, and send a Windows test page",
+         "outcome": "confirmed",
+         "result": "The queue listed twelve documents. The first, a 60-page PDF, showed the status Error. You chose Cancel, and its status changed to Deleting and stayed there. You sent a Windows test page. It joined the list as number thirteen, and the printer did not wake."},
+        {"text": "Print the printer's own test page from its front panel",
+         "outcome": "inconclusive",
+         "result": "You pressed Menu, then Reports, then Test Page on the printer. One page came out in about ten seconds. The print was dark and even, and the page listed Tray 1 as loaded."},
+        {"text": "Read the toner level on the printer's display",
+         "outcome": "inconclusive",
+         "result": "The printer's display showed the toner gauge at about three quarters. Under the gauge the display read: Ready."}
+      ]
+    },
+    {
+      "text": "The printer is out of toner or paper",
+      "tests": [
+        {"text": "Open the paper tray and read the toner gauge",
+         "outcome": "ruled_out",
+         "result": "The tray held most of a ream of letter paper, loaded square against the guides. The toner gauge on the display stood at about three quarters."},
+        {"text": "Print a test page from the printer's front panel",
+         "outcome": "ruled_out",
+         "result": "The printer's own test page came out in about ten seconds. The print was dark and even from edge to edge, with no streaks and no faded areas."},
+        {"text": "Look for a paper, toner, or jam message on the printer's display",
+         "outcome": "ruled_out",
+         "result": "The display read Ready. You opened and closed the front cover. The printer warmed up for a few seconds, and the display returned to Ready with no other message."}
+      ]
+    },
+    {
+      "text": "The USB cable is loose or damaged",
+      "tests": [
+        {"text": "Reseat the cable at both ends and watch how Windows responds",
+         "outcome": "ruled_out",
+         "result": "You unplugged the cable at the printer and at the PC and pushed each end back in. Windows played its connection sound each time, and the printer stayed listed in Printers & scanners under its model name."},
+        {"text": "Move the cable to a different USB port on the PC",
+         "outcome": "ruled_out",
+         "result": "You moved the cable to a port on the back of the PC. Windows played its connection sound and listed the printer again within a few seconds. A new invoice sent from the program did not print."},
+        {"text": "Inspect the cable for kinks, cuts, or bent pins",
+         "outcome": "ruled_out",
+         "result": "You ran the cable through your fingers from end to end. The jacket had no kinks and no cuts, and the metal ends were straight and clean."}
+      ]
+    },
+    {
+      "text": "The wrong printer is selected in the invoice program",
+      "tests": [
+        {"text": "Read the printer name in the program's print dialog",
+         "outcome": "ruled_out",
+         "result": "The print dialog offered three choices: the laser printer on her desk, Microsoft Print to PDF, and Fax. The laser printer was the one selected."},
+        {"text": "Check which printer Windows has set as the default",
+         "outcome": "ruled_out",
+         "result": "In Printers & scanners the laser printer carried the label Default. The only other entries were Microsoft Print to PDF and Fax."},
+        {"text": "Print one invoice and see which printer's list it lands in",
+         "outcome": "ruled_out",
+         "result": "You printed one invoice and opened the laser printer's list of documents. The new invoice appeared at the bottom of that list within a second."}
+      ]
+    },
+    {
+      "text": "The printer driver is corrupted",
+      "tests": [
+        {"text": "Check the printer's status in Device Manager",
+         "outcome": "ruled_out",
+         "result": "Device Manager listed the printer by its model name under Print queues, with no warning icon. Its status box read: This device is working properly."},
+        {"text": "Watch how a new job arrives in the printer's list of documents",
+         "outcome": "ruled_out",
+         "result": "You sent a two-page invoice. It appeared in the list within a second, showing 2 pages and its full size, the same as the invoices already waiting there."},
+        {"text": "Print one line from Notepad and look for garbled output",
+         "outcome": "ruled_out",
+         "result": "You typed one line in Notepad and pressed Print. No page came out, garbled or otherwise. The job joined the others in the printer's list of documents."}
+      ]
+    },
+    {
+      "text": "The printer is set to work offline",
+      "tests": [
+        {"text": "Open the printer's queue window and check Use Printer Offline and Pause Printing",
+         "outcome": "ruled_out",
+         "result": "In the printer's queue window, Use Printer Offline was not switched on, and Pause Printing was not switched on either. The window listed the waiting documents under the printer's name."},
+        {"text": "Read the printer's status in Printers & scanners",
+         "outcome": "ruled_out",
+         "result": "The printer's page in Settings showed its name with the word Default under it. The word Offline did not appear anywhere on the page."},
+        {"text": "Check the printer's own display for an offline or paused message",
+         "outcome": "ruled_out",
+         "result": "The printer's display read Ready, with a steady green light beside it. Pressing the Menu button brought up the menu at once."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Restart the print spooler and clear the stuck jobs", "correct": true, "tool": 0, "part": 3},
+    {"text": "Replace the toner cartridge", "tool": 3, "part": 0},
+    {"text": "Reinstall the printer driver", "tool": 1, "part": 3},
+    {"text": "Replace the USB cable", "tool": 3, "part": 1},
+    {"text": "Replace the printer", "tool": 1, "part": 2}
+  ],
+  "tools": [
+    "Windows Services console",
+    "Driver package from the printer maker",
+    "Printer maintenance kit",
+    "None needed"
+  ],
+  "parts": [
+    "Toner cartridge",
+    "USB printer cable",
+    "Laser printer",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Show the customer how to cancel a waiting print job before printing again.",
+     "best": true},
+    {"text": "Tell the customer to press Print again every few minutes until a page comes out.", "fits": [0, 3]},
+    {"text": "Restart the PC every morning so that printing always starts fresh.", "fits": [0, 2]},
+    {"text": "Keep a spare toner cartridge in the desk so the printer is never caught short.", "fits": [0, 1]},
+    {"text": "Replace this printer with a network model that the whole office can share.", "fits": [0, 4]},
+    {"text": "Turn the print spooler service off whenever the printer is not in use.", "fits": [0]},
+    {"text": "Order toner as soon as the gauge drops below half.", "fits": [1]},
+    {"text": "Check the printer maker's site for a new driver every month.", "fits": [2]},
+    {"text": "Tape the cable to the back of the printer so it cannot work loose.", "fits": [3]},
+    {"text": "Buy the extended warranty on the new printer.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "You asked what printed last and what came next, and that question brought out the moment things went wrong. Then you had the customer look in three places: the list of waiting documents, another program, and the printer's own front panel. That is the layered approach from Section 2.5: find out which part of the print path is failing before anyone touches the hardware. The menus also offered questions the ticket had already answered. Rosa had told you the printer was on, the light was green, and she had pressed Print about ten times. Asking again uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. A first job that shows Error, will not cancel, and holds every later job behind it is the stalled spooler that Section 2.5 describes: nothing will print and nothing will cancel. The Windows test page joining the pile showed that the jobs never leave the PC. A clean page from the printer's own panel, or a healthy toner gauge, shows only that the printer works. Neither one looks at the spooler.",
+    "solution": "Restarting the Print Spooler service and clearing its stuck files is the classic fix in Section 2.5. The printer, the driver, the cable, and the toner were all working, so replacing any of them would have left twelve jobs sitting exactly where they were.",
+    "tools": "The spooler is a Windows service, and the Services console is where a service is stopped and started. No hand tools are needed, since nothing on the printer is opened or replaced.",
+    "parts": "Nothing was broken, so nothing is replaced. The whole repair happens in Windows. Toner, a cable, or a new printer would have been money spent on parts that were working.",
+    "recommendation": "Ten copies of one invoice were waiting, because pressing Print again was the only thing the customer knew to try. Showing her where waiting jobs are listed, and how to cancel one, gives her a first step that does no harm and tells her when to call. The other choices cover up the symptom, spend money on parts that were working, or switch off the service that printing depends on."
+  }
+}

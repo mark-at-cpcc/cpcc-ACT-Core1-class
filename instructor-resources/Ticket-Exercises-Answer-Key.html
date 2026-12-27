@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Exercises: Instructor Answer Key | CompTIA A+ Core 1</title>
+    <link rel="stylesheet" href="../_design/cpcc-course-design.css">
+    <link rel="stylesheet" href="../_design/cpcc-engine.css">
+</head>
+<body>
+    <div class="course-container">
+<header class="module-header">
+    <div class="module-label">Instructor Resource &middot; Not Linked From Any Student Page</div>
+    <h1 class="module-title">Ticket Exercises: Instructor Answer Key</h1>
+    <p class="module-subtitle">CompTIA A+ Core 1 - 14 practice tickets</p>
+</header>
+        <div class="content-area">
+<div class="callout callout-warning"><div class="callout-title">Instructor Copy</div><div class="callout-content"><p>This page names the cause and the fix for every ticket. It is published with the site and no student page links to it. Share its address with instructors only.</p></div></div>
+<p>Each table lists the choices that earn all six Correct marks. The interview is marked Correct at three of the four key facts, so one of the three follow-ups can be a different question. This page is written from the ticket files by <code>tools/ticket_key.py</code>, so it matches them word for word. Run that tool again after any ticket file changes.</p>
+<h2>All Tickets at a Glance</h2>
+<div class="table-container"><table><thead><tr><th>Ticket</th><th>Level</th><th>What is really wrong</th><th>The repair</th></tr></thead><tbody>
+<tr><td><a href="#ticket-1A"><strong>1A</strong> The Clock That Will Not Stay Set</a></td><td>Intermediate</td><td>The CMOS battery on the motherboard has failed</td><td>Replace the CMOS battery</td></tr>
+<tr><td><a href="#ticket-1B"><strong>1B</strong> It Shuts Off in the Middle of My Work!</a></td><td>High</td><td>The power supply cannot deliver enough power for the new graphics card</td><td>Replace the power supply with a higher-wattage unit</td></tr>
+<tr><td><a href="#ticket-2A"><strong>2A</strong> Ten Print Jobs and No Paper Moving</a></td><td>Intermediate</td><td>The print spooler has stalled on a job it cannot finish</td><td>Restart the print spooler and clear the stuck jobs</td></tr>
+<tr><td><a href="#ticket-2B"><strong>2B</strong> The New Monitor That Looks Worse Than the Old One</a></td><td>High</td><td>The old analog VGA cable is degrading the picture on the new monitor</td><td>Change the video connection to a digital cable</td></tr>
+<tr><td><a href="#ticket-3A"><strong>3A</strong> One Desk Offline After the Weekend</a></td><td>Intermediate</td><td>The patch cable between the PC and the wall jack is damaged</td><td>Replace the patch cable</td></tr>
+<tr><td><a href="#ticket-3B"><strong>3B</strong> Online at Home, Offline at the Office</a></td><td>High</td><td>A static IP address from another network is set on the wired adapter</td><td>Set the wired adapter back to automatic addressing</td></tr>
+<tr><td><a href="#ticket-4A"><strong>4A</strong> Wi-Fi That Quits at Lunchtime</a></td><td>Intermediate</td><td>The break room microwave is interfering with the 2.4 GHz network</td><td>Move the laptop to the 5 GHz network</td></tr>
+<tr><td><a href="#ticket-4B"><strong>4B</strong> One PC Cannot Find Any Website</a></td><td>High</td><td>The PC&#x27;s DNS server setting points to servers that no longer answer</td><td>Set the PC&#x27;s DNS server setting back to automatic</td></tr>
+<tr><td><a href="#ticket-5A"><strong>5A</strong> Plugged In All Day and Still Running Down</a></td><td>Intermediate</td><td>The charger does not supply enough wattage for this laptop</td><td>Provide a charger with the wattage the laptop requires</td></tr>
+<tr><td><a href="#ticket-5B"><strong>5B</strong> The Virtual Machine That Stopped Starting</a></td><td>High</td><td>Virtualization extensions are turned off in firmware</td><td>Turn virtualization extensions back on in firmware setup</td></tr>
+<tr><td><a href="#ticket-6A"><strong>6A</strong> Print That Rubs Off</a></td><td>Intermediate</td><td>The paper type setting does not match the card stock</td><td>Change the paper type setting to match the card stock</td></tr>
+<tr><td><a href="#ticket-6B"><strong>6B</strong> No Bootable Device</a></td><td>High</td><td>The drive&#x27;s data cable came loose when the PC was moved</td><td>Reconnect the drive&#x27;s data cable</td></tr>
+<tr><td><a href="#ticket-7A"><strong>7A</strong> It Charges, but the Monitors Stay Dark</a></td><td>Intermediate</td><td>The cable between the dock and the laptop does not carry video</td><td>Replace the cable between the dock and the laptop</td></tr>
+<tr><td><a href="#ticket-7B"><strong>7B</strong> The Trackpad That Is Hard to Click</a></td><td>High</td><td>The battery is swollen and is pressing on the trackpad from underneath</td><td>Replace the battery</td></tr>
+</tbody></table></div>
+<h2>Unit 1</h2>
+<h3 id="ticket-1A">Ticket 1A: The Clock That Will Not Stay Set (Intermediate)</h3>
+<p class="text-muted">Ticket 41107. Draws on Section 1.5 and Section 1.C.1. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;Walk me through what you see from the moment you press the power button in the morning.&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;When the clock is wrong, what date and time does it show?&quot; · &quot;If you restart the computer in the middle of the day, is the clock still right afterward?&quot; · &quot;Has this computer ever been opened up for a repair or an upgrade?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) The clock falls back to the same date every time: the first day of 2019, just after midnight. · (2) It happens only after the power strip has been switched off overnight. A restart during the day never causes it. · (3) A black screen at startup says settings were reset and waits for her to press F1. · (4) The PC is the oldest in the office, and nobody has ever opened it for service.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Is the computer connected to the network by cable or by Wi-Fi?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The CMOS battery on the motherboard has failed</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Unplug the PC for five minutes, power it on, and read the clock in firmware setup</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Set the clock right in Windows, restart the PC, and check the clock again · Install the waiting Windows updates and watch the clock for the afternoon</td></tr>
+<tr><td><strong>Solution</strong></td><td>Replace the CMOS battery</td></tr>
+<tr><td><strong>Tools</strong></td><td>Phillips screwdriver and ESD wrist strap</td></tr>
+<tr><td><strong>Parts</strong></td><td>CR2032 coin-cell battery</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Tell the office to expect the same repair on its other PCs as they reach this age.</td></tr>
+</tbody></table></div>
+<h3 id="ticket-1B">Ticket 1B: It Shuts Off in the Middle of My Work! (High)</h3>
+<p class="text-muted">Ticket 41163. Draws on Section 1.5 and Section 1.C.1. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;Has anything been added, replaced, or changed on this computer in the last month or so?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;When it cuts off, what do you see? An error, a slow shutdown, or does it just go dark?&quot; · &quot;You said mostly on exports. When else has it cut off?&quot; · &quot;Just before it cuts off, does the case feel hot or do the fans get loud?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) The PC goes dark in an instant: no warning, no error screen, and no orderly shutdown. · (2) Besides video exports, it has cut off only during a 3D game. It never cuts off during editing or email. · (3) A friend installed a faster graphics card two weeks ago, and the shutdowns began a few days later. Nothing else in the PC was changed. · (4) The case is barely warm when it cuts off, and the fans sound the way they always have.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Is it mostly while you are exporting video that it cuts off?&quot; · &quot;Is it fine when you are only doing email?&quot; · &quot;Did blowing the dust out make any difference?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The power supply cannot deliver enough power for the new graphics card</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Read the wattage on the power supply label, look up the card&#x27;s requirement, and retest with the old card</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Watch the temperatures in a monitoring tool while an export runs · Open the case and check that every power connector is fully seated</td></tr>
+<tr><td><strong>Solution</strong></td><td>Replace the power supply with a higher-wattage unit</td></tr>
+<tr><td><strong>Tools</strong></td><td>Phillips screwdriver and ESD wrist strap</td></tr>
+<tr><td><strong>Parts</strong></td><td>ATX power supply, 750 watts</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Ask the customer to call the help desk before adding any new part to this PC.</td></tr>
+</tbody></table></div>
+<h2>Unit 2</h2>
+<h3 id="ticket-2A">Ticket 2A: Ten Print Jobs and No Paper Moving (Intermediate)</h3>
+<p class="text-muted">Ticket 42219. Draws on Section 2.5. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;What was the last thing that printed correctly, and what did you send right after it?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;On the computer, can you open the list of documents waiting to print and tell me what it shows?&quot; · &quot;Does anything print from another program, such as an email?&quot; · &quot;Can the printer print its own test page from the buttons on its front panel?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) The last thing that printed was Friday&#x27;s rent report. The next job was a 60-page PDF, sent while the paper tray was empty. · (2) The list of waiting documents holds a pile of jobs. The first one says Error and will not cancel. · (3) Nothing prints from any program, not only from the invoice program. · (4) The printer prints its own test page from its front panel.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Is the printer turned on right now?&quot; · &quot;About how many times have you pressed Print on the invoice?&quot; · &quot;Do the invoices need to go out today?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The print spooler has stalled on a job it cannot finish</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Open the printer&#x27;s queue, try to cancel the first job, and send a Windows test page</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Print the printer&#x27;s own test page from its front panel · Read the toner level on the printer&#x27;s display</td></tr>
+<tr><td><strong>Solution</strong></td><td>Restart the print spooler and clear the stuck jobs</td></tr>
+<tr><td><strong>Tools</strong></td><td>Windows Services console</td></tr>
+<tr><td><strong>Parts</strong></td><td>None needed</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Show the customer how to cancel a waiting print job before printing again.</td></tr>
+</tbody></table></div>
+<h3 id="ticket-2B">Ticket 2B: The New Monitor That Looks Worse Than the Old One (High)</h3>
+<p class="text-muted">Ticket 42260. Draws on Section 2.5 and Section 1.C.1. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;Tell me how the monitor was set up. Who connected it, and which cable did they use?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;Press the menu button on the monitor itself. Is the text in that menu blurry too?&quot; · &quot;Did anything else come in the box with the monitor?&quot; · &quot;In Windows display settings, which resolution is selected?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) The person who set the monitor up reused the old cable: the one with blue ends and two thumbscrews. · (2) The monitor&#x27;s own menu, the one its buttons bring up, is perfectly sharp. · (3) Windows already shows 1920 x 1080, marked Recommended. · (4) A new cable is still sealed in its bag inside the monitor&#x27;s box.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Is it the small numbers that give you the most trouble?&quot; · &quot;Are you asking for the monitor to be swapped?&quot; · &quot;How big is the new monitor?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The old analog VGA cable is degrading the picture on the new monitor</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Connect the monitor with the DisplayPort cable from its box and select that input</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Press the monitor&#x27;s Auto Adjust button · Loosen the old cable&#x27;s thumbscrews and reseat it at both ends</td></tr>
+<tr><td><strong>Solution</strong></td><td>Change the video connection to a digital cable</td></tr>
+<tr><td><strong>Tools</strong></td><td>None needed</td></tr>
+<tr><td><strong>Parts</strong></td><td>DisplayPort cable</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Add one line to the office&#x27;s setup notes on how to connect a new monitor.</td></tr>
+</tbody></table></div>
+<h2>Unit 3</h2>
+<h3 id="ticket-3A">Ticket 3A: One Desk Offline After the Weekend (Intermediate)</h3>
+<p class="text-muted">Ticket 43302. Draws on Section 3.5 and Section 3.6. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;Is anyone else in the office having this problem right now?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;Has anything around your desk been moved, added, or changed since Friday?&quot; · &quot;On the back of the computer, are the small lights beside the network plug lit or blinking?&quot; · &quot;Follow the network cable from the computer toward the wall. What do you see along the way?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) Every other computer in the office is online. Only the front desk PC is not. · (2) The cleaning crew moved the front desk on Saturday to wax the floor, then pushed it back. · (3) The two small lights beside the network plug on the back of the PC are dark. · (4) The network cable runs under one leg of the desk and is pressed flat there.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Did it work the last time you used it on Friday?&quot; · &quot;Are patients waiting on you right now?&quot; · &quot;Is this computer on Wi-Fi, or is it plugged in with a cable?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The patch cable between the PC and the wall jack is damaged</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Test the patch cable with a cable tester, then connect a known-good patch cable in its place</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Run ipconfig and read the status of the Ethernet adapter · Restart the PC and watch the network icon by the clock</td></tr>
+<tr><td><strong>Solution</strong></td><td>Replace the patch cable</td></tr>
+<tr><td><strong>Tools</strong></td><td>None needed</td></tr>
+<tr><td><strong>Parts</strong></td><td>Cat 6 patch cable</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Check the other desks the cleaning crew moved for the same kind of problem.</td></tr>
+</tbody></table></div>
+<h3 id="ticket-3B">Ticket 3B: Online at Home, Offline at the Office (High)</h3>
+<p class="text-muted">Ticket 43347. Draws on Section 3.5 and Section 1.C.1. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;Since it last worked at the office, has anyone changed a setting on it or connected it somewhere new?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;Did the laptop first fail at the office before that visit or after it?&quot; · &quot;How is the laptop connected at your desk, and how is it connected everywhere else?&quot; · &quot;Are the people who sit near you online right now?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) At a client&#x27;s warehouse last week, their IT person connected the laptop by cable and typed some numbers into its network settings. · (2) The trouble began on his first morning back at the office after that visit. · (3) At the office the laptop connects by a network cable through its docking station. Everywhere else it uses Wi-Fi. · (4) The coworkers at the desks beside his are online, through the same kind of docking station.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Does the laptop work at home?&quot; · &quot;What message does the laptop show when it will not get online?&quot; · &quot;Do you think the problem is the office network?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>A static IP address from another network is set on the wired adapter</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Run ipconfig /all on the docked laptop and read the Ethernet adapter</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Ping the office router at 192.168.1.1 from the docked laptop · Take the laptop out of the docking station and join the office Wi-Fi</td></tr>
+<tr><td><strong>Solution</strong></td><td>Set the wired adapter back to automatic addressing</td></tr>
+<tr><td><strong>Tools</strong></td><td>Windows network adapter settings</td></tr>
+<tr><td><strong>Parts</strong></td><td>None needed</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Ask the customer to have that setting put back before he leaves a client site.</td></tr>
+</tbody></table></div>
+<h2>Unit 4</h2>
+<h3 id="ticket-4A">Ticket 4A: Wi-Fi That Quits at Lunchtime (Intermediate)</h3>
+<p class="text-muted">Ticket 44410. Draws on Section 4.5. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;When does it drop? Is there a pattern to it?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;Where in the office is your desk?&quot; · &quot;Which Wi-Fi network name is your laptop joined to?&quot; · &quot;When a drop starts, how many bars does the Wi-Fi icon show?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) The drops come in a bunch between about 11:30 and 1:00. Each one lasts a minute or two and clears by itself. · (2) Her desk is against the break room wall. · (3) Her laptop is joined to the network named Office-2.4. A coworker across the room, whose laptop never drops, is on Office-5G. · (4) The Wi-Fi icon shows full bars even at the moment a drop begins.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Is the connection all right in the mornings?&quot; · &quot;Do your video calls freeze when it happens?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The break room microwave is interfering with the 2.4 GHz network</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>With the laptop on Office-2.4, ping the router continuously while the microwave runs for one minute</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Read the Wi-Fi signal bars at her desk at mid-morning · Turn the laptop&#x27;s Wi-Fi off and back on during a drop</td></tr>
+<tr><td><strong>Solution</strong></td><td>Move the laptop to the 5 GHz network</td></tr>
+<tr><td><strong>Tools</strong></td><td>Windows Wi-Fi settings</td></tr>
+<tr><td><strong>Parts</strong></td><td>None needed</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Have the laptop forget the old network so it cannot switch back.</td></tr>
+</tbody></table></div>
+<h3 id="ticket-4B">Ticket 4B: One PC Cannot Find Any Website (High)</h3>
+<p class="text-muted">Ticket 44458. Draws on Section 4.5 and Section 1.C.1. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;Has anything changed in the office in the last few days, even if it seems unrelated to your computer?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;When a website fails, what are the exact words on the screen?&quot; · &quot;Can you still reach anything inside the office, such as the shared printer?&quot; · &quot;Is your computer set up any differently from the others in the office?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) The office changed internet providers over the weekend, and a new router was installed. · (2) Every site fails the same way. The browser says the site&#x27;s server address could not be found. · (3) He can still print to the network printer in the hallway. · (4) His PC is the oldest in the office. A former IT person set it up years ago.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Are your coworkers able to get online?&quot; · &quot;Does your email work?&quot; · &quot;Is your computer connected by a cable or by Wi-Fi?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The PC&#x27;s DNS server setting points to servers that no longer answer</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Ping a website by its numeric address, then by name, then read DNS Servers in ipconfig /all</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Restart the PC and try a website again · Open the same website in a second browser</td></tr>
+<tr><td><strong>Solution</strong></td><td>Set the PC&#x27;s DNS server setting back to automatic</td></tr>
+<tr><td><strong>Tools</strong></td><td>Windows network adapter settings</td></tr>
+<tr><td><strong>Parts</strong></td><td>None needed</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Check the office&#x27;s other PCs for the same hand-typed setting.</td></tr>
+</tbody></table></div>
+<h2>Unit 5</h2>
+<h3 id="ticket-5A">Ticket 5A: Plugged In All Day and Still Running Down (Intermediate)</h3>
+<p class="text-muted">Ticket 45502. Draws on Section 5.5 and Section 1.5. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;Tell me about the charger you are using. Is it the one that came with the laptop?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;Does Windows show any message when you plug that charger in?&quot; · &quot;When you are away from power, how long does the battery last compared with a few months ago?&quot; · &quot;If you leave it plugged in overnight with the lid closed, where is the battery in the morning?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) The charger that came with the laptop was lost on a trip two weeks ago. She has been using the small charger from her phone. · (2) Windows shows a slow charger notice when she plugs the laptop in. · (3) Away from power, the battery still lasts about as long as it always did. · (4) Left plugged in overnight with the lid closed, the laptop reaches 100 percent.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Is the laptop plugged in while you work at your desk?&quot; · &quot;How old is the laptop?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The charger does not supply enough wattage for this laptop</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Read the output printed on the charger and compare it with the input printed on the laptop</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Plug the charger into a different wall outlet · Leave the laptop charging overnight with the lid closed</td></tr>
+<tr><td><strong>Solution</strong></td><td>Provide a charger with the wattage the laptop requires</td></tr>
+<tr><td><strong>Tools</strong></td><td>None needed</td></tr>
+<tr><td><strong>Parts</strong></td><td>65 W USB-C power adapter</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Put the laptop&#x27;s asset tag on the replacement so the two stay together.</td></tr>
+</tbody></table></div>
+<h3 id="ticket-5B">Ticket 5B: The Virtual Machine That Stopped Starting (High)</h3>
+<p class="text-muted">Ticket 45549. Draws on Section 5.5 and Section 1.5. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;Was anything installed or updated on this PC after the virtual machine last worked?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;When did you next open the virtual machine after that update?&quot; · &quot;When the virtual machine fails to start, what does the error say, word for word?&quot; · &quot;Do you have a second virtual machine, and does it start?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) Last Thursday the PC maker&#x27;s update tool installed a BIOS update, and the PC restarted itself. · (2) The virtual machine failed the very next time he opened it after that update. · (3) The error says that virtualization support (VT-x) is not available. · (4) Everything else on the PC works, and a second, rarely used virtual machine fails the same way.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Did the virtual machine work last week?&quot; · &quot;Have you tried reinstalling the virtual machine program?&quot; · &quot;Which operating system runs inside the virtual machine?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>Virtualization extensions are turned off in firmware</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Read the Virtualization line in Task Manager, then check the setting in firmware setup</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Uninstall and reinstall the hypervisor, then start the virtual machine · Create a new, empty virtual machine and start it</td></tr>
+<tr><td><strong>Solution</strong></td><td>Turn virtualization extensions back on in firmware setup</td></tr>
+<tr><td><strong>Tools</strong></td><td>Firmware (UEFI) setup</td></tr>
+<tr><td><strong>Parts</strong></td><td>None needed</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Write this PC&#x27;s required settings in the asset notes for the next visit.</td></tr>
+</tbody></table></div>
+<h2>Unit 6</h2>
+<h3 id="ticket-6A">Ticket 6A: Print That Rubs Off (Intermediate)</h3>
+<p class="text-muted">Ticket 46603. Draws on Section 6.5 and Section 2.5. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;Does this happen on everything you print, or only on the certificates?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;What are the certificates printed on?&quot; · &quot;When you print a certificate, what does the paper type line in the print window say?&quot; · &quot;Before anyone touches a certificate, how does the print on it look?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) Ordinary letters on regular paper come out fine, including one printed this morning. · (2) The trouble began with the heavy card stock that was bought for the certificates. · (3) Nobody changed anything in the print window. Its paper type line still says Plain. · (4) The print comes out sharp and in the right places. It smears only when it is rubbed.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;How old is the printer?&quot; · &quot;Is the printer connected to your computer by a cable?&quot; · &quot;Does the print come off when you rub it?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The paper type setting does not match the card stock</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Print one certificate with the paper type set to Heavy</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Print the printer&#x27;s own test page on plain paper · Take out the black toner cartridge, rock it, and put it back</td></tr>
+<tr><td><strong>Solution</strong></td><td>Change the paper type setting to match the card stock</td></tr>
+<tr><td><strong>Tools</strong></td><td>Printing preferences in Windows</td></tr>
+<tr><td><strong>Parts</strong></td><td>None needed</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Save a print preset for these certificates so the staff can pick it by name.</td></tr>
+</tbody></table></div>
+<h3 id="ticket-6B">Ticket 6B: No Bootable Device (High)</h3>
+<p class="text-muted">Ticket 46655. Draws on Section 6.5 and Section 1.5. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;Tell me what happened with the computer between the last time it started normally and now.&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;Was the computer touched at all on Friday afternoon?&quot; · &quot;When was the computer last switched off, and when was it next switched on?&quot; · &quot;From the moment you press the power button, what appears on the screen, in order?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) After Thursday night&#x27;s update, the PC started normally on Friday and ran all morning. · (2) On Friday afternoon the tower was carried to a new spot with its cords still attached, and it was knocked hard against the counter. · (3) The PC was switched off on Friday after lunch. The first power-on after that, on Saturday morning, was the first failure. · (4) The message appears right after the maker&#x27;s logo, before any Windows logo.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Did Windows put on updates Thursday night?&quot; · &quot;Are your parts orders stored on that computer?&quot; · &quot;What does the message on the black screen say?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The drive&#x27;s data cable came loose when the PC was moved</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Read the list of detected drives in firmware setup, then inspect the cable at the drive</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Remove the USB stick and restart the PC · Start the PC from a Windows installation USB drive and run Startup Repair</td></tr>
+<tr><td><strong>Solution</strong></td><td>Reconnect the drive&#x27;s data cable</td></tr>
+<tr><td><strong>Tools</strong></td><td>Phillips screwdriver and ESD wrist strap</td></tr>
+<tr><td><strong>Parts</strong></td><td>None needed</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Advise shutting the PC down and unplugging it before anyone moves it again.</td></tr>
+</tbody></table></div>
+<h2>Unit 7</h2>
+<h3 id="ticket-7A">Ticket 7A: It Charges, but the Monitors Stay Dark (Intermediate)</h3>
+<p class="text-muted">Ticket 47701. Draws on Section 2.5, Section 5.5, and Section 6.5. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;It worked last week. What is different about the setup since then, even something small?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;Tell me about the cable from your drawer. Where did it come from?&quot; · &quot;With the drawer cable connected, what works through the dock and what does not?&quot; · &quot;If you plug one monitor straight into the laptop, without the dock, does it show a picture?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) The cable between the dock and the laptop was swapped on Monday. The dock&#x27;s own cable went home in her bag. · (2) The replacement is a thin cable that came with a phone. · (3) The laptop charges through the dock, and the keyboard and mouse on the dock work. Only the monitors fail. · (4) A monitor plugged straight into the laptop&#x27;s HDMI port works.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Did both monitors work last week?&quot; · &quot;What do the monitors show when you dock the laptop?&quot; · &quot;Does the laptop sit on a docking station at your desk?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The cable between the dock and the laptop does not carry video</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Connect the dock to the laptop with a USB-C cable that is rated for video</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Restart the laptop while it is docked · Look the cable between the dock and the laptop over for damage</td></tr>
+<tr><td><strong>Solution</strong></td><td>Replace the cable between the dock and the laptop</td></tr>
+<tr><td><strong>Tools</strong></td><td>None needed</td></tr>
+<tr><td><strong>Parts</strong></td><td>USB-C cable rated for video</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Tag the replacement and ask that it always stay attached to the dock.</td></tr>
+</tbody></table></div>
+<h3 id="ticket-7B">Ticket 7B: The Trackpad That Is Hard to Click (High)</h3>
+<p class="text-muted">Ticket 47756. Draws on Section 6.5 and Section 5.5. The interview is marked Correct at 3 of the 4 key facts.</p>
+<div class="table-container"><table><thead><tr><th style="width:28%">Section</th><th>The choice that earns Correct</th></tr></thead><tbody>
+<tr><td><strong>Opening question</strong></td><td>&quot;Before we look at settings, tell me about the laptop itself. Does the case look or feel any different?&quot;</td></tr>
+<tr><td><strong>Follow-ups that earn a key fact</strong></td><td>&quot;Look closely at the trackpad and the area around it. What do you see?&quot; · &quot;How long has it been like this, and is it changing?&quot; · &quot;If you plug in a regular mouse, does the pointer behave?&quot;</td></tr>
+<tr><td><strong>The four key facts</strong></td><td>(1) The laptop no longer sits flat. It rocks on the desk when he types. · (2) The trackpad sits higher on one side, and a gap has opened along the front edge of the palm rest. · (3) It has grown worse over several weeks. The laptop stays plugged in day and night and runs warm. · (4) A plug-in mouse works perfectly.</td></tr>
+<tr><td><strong>Follow-ups the ticket had already answered</strong></td><td>&quot;Is the trackpad hard to click?&quot; · &quot;Does the pointer move by itself?&quot; · &quot;Do you think a setting was changed?&quot;</td></tr>
+<tr><td><strong>Theory</strong></td><td>The battery is swollen and is pressing on the trackpad from underneath</td></tr>
+<tr><td><strong>Decisive test</strong></td><td>Power the laptop off, unplug it, set it on a flat table, and look at the case without pressing on it</td></tr>
+<tr><td><strong>Your decision</strong></td><td>Yes. This result confirms the theory.</td></tr>
+<tr><td><strong>Weak tests on that theory (the right answer is No)</strong></td><td>Update the trackpad driver from the laptop maker&#x27;s site · Clean the surface of the trackpad with a dry cloth</td></tr>
+<tr><td><strong>Solution</strong></td><td>Replace the battery</td></tr>
+<tr><td><strong>Tools</strong></td><td>Precision screwdriver set and plastic pry tool</td></tr>
+<tr><td><strong>Parts</strong></td><td>Replacement battery</td></tr>
+<tr><td><strong>Recommendation</strong></td><td>Take the old part to a local recycling drop-off site that accepts it.</td></tr>
+</tbody></table></div>
+        </div>
+        <footer class="module-footer">
+            <p class="footer-text">CompTIA A+ Core 1 Training &nbsp;|&nbsp; &copy; 2027 Charlotte Academy of Technology Services &nbsp;|&nbsp; All Rights Reserved - Mark E Turner</p>
+        </footer>
+    </div>
+</body>
+</html>

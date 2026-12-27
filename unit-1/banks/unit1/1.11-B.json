@@ -1,0 +1,327 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "1B",
+  "unit": 1,
+  "level": "High",
+  "title": "It Shuts Off in the Middle of My Work!",
+  "ticket_number": "41163",
+  "draws_on": "Section 1.5 and Section 1.C.1",
+  "customer_name": "Marcus",
+  "scenario": [
+    ["Opened", "Wednesday, 9:40 AM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "High"],
+    ["Category as logged", "Hardware: overheating"],
+    ["Customer", "Marcus Bell, owner"],
+    ["Business", "Video production shop, two employees"],
+    ["Device", "Custom-built desktop tower, about three years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Connection", "Wired Ethernet"],
+    ["Reported by", "Text message"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Marcus Bell, by text message",
+  "complaint": "PC keeps cutting off like somebody pulled the plug. Mostly when I am exporting video. Fine for email. I blew the dust out yesterday and it did not help. I have a deadline Friday.",
+  "facts": [
+    "The PC goes dark in an instant: no warning, no error screen, and no orderly shutdown.",
+    "Besides video exports, it has cut off only during a 3D game. It never cuts off during editing or email.",
+    "A friend installed a faster graphics card two weeks ago, and the shutdowns began a few days later. Nothing else in the PC was changed.",
+    "The case is barely warm when it cuts off, and the fans sound the way they always have."
+  ],
+  "leak_terms": ["power supply", "PSU", "wattage", "watt", "watts", "450", "650"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "Has anything been added, replaced, or changed on this computer in the last month or so?",
+        "a": "Yeah, actually. My buddy put a new graphics card in it about two weeks ago, a faster one, so the exports would go quicker. That is the only thing he touched. Come to think of it, the cutting off started a few days after that.",
+        "facts": [2],
+        "rounds": [
+          [
+            {"q": "When it cuts off, what do you see? An error, a slow shutdown, or does it just go dark?",
+             "a": "It just goes dark. No error, no blue screen, nothing shutting down. One second I am working, and the next the whole thing is off, fans and all.",
+             "facts": [0]},
+            {"q": "Did your friend install anything besides the card itself?",
+             "a": "Just the card. He put the driver for it on too, off the maker's website, the same day."},
+            {"q": "What happened to the card that came out?",
+             "a": "It is in a box on my shelf. He told me to hang on to it in case I ever wanted to sell it."},
+            {"q": "Is it mostly while you are exporting video that it cuts off?",
+             "a": "Mostly on exports, like I said in my text.",
+             "known": true}
+          ],
+          [
+            {"q": "You said mostly on exports. When else has it cut off?",
+             "a": "Twice when my nephew had a 3D game going on it. That is it. Never when I am just cutting clips or answering email.",
+             "facts": [1]},
+            {"q": "How far into an export does it usually get before it cuts off?",
+             "a": "It varies. Ten minutes, fifteen. It never makes it through a long one."},
+            {"q": "Is it fine when you are only doing email?",
+             "a": "Email is fine. That was in my text.",
+             "known": true},
+            {"q": "After it cuts off, does it start again when you press the power button?",
+             "a": "Right away. It boots like nothing happened, and I lose whatever was not saved."}
+          ],
+          [
+            {"q": "Just before it cuts off, does the case feel hot or do the fans get loud?",
+             "a": "No. I had my hand on the side of it last time and it was barely warm. The fans sound the way they always do.",
+             "facts": [3]},
+            {"q": "Did blowing the dust out make any difference?",
+             "a": "Not a bit. It cut off again that same afternoon.",
+             "known": true},
+            {"q": "Can you send me the video file you are trying to export?",
+             "a": "It is forty gigabytes. I do not think that is going through a text."},
+            {"q": "Would Thursday morning work for a visit?",
+             "a": "The sooner the better. I will be here from eight."}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "What exactly are you doing on the computer when it shuts off?",
+        "a": "Exporting video, mostly. That is when it does it.",
+        "known": true,
+        "rounds": [
+          [
+            {"q": "Does it warn you first or show an error, or does it just go off?",
+             "a": "It just goes off. No warning and no error. The screen, the fans, the lights, everything quits in the same second.",
+             "facts": [0]},
+            {"q": "Which program do you export from?",
+             "a": "My editing program. The same one I have used for years."},
+            {"q": "How long is the video you are trying to export?",
+             "a": "About forty minutes of finished video. It is a wedding."},
+            {"q": "Do you save your work before you start an export?",
+             "a": "I do now. I learned that the hard way last week."}
+          ],
+          [
+            {"q": "Has it ever shut off when you were not exporting?",
+             "a": "Two times, when my nephew was playing a 3D game on it. Never while I am editing or doing email.",
+             "facts": [1]},
+            {"q": "Does the export get slower and slower before it shuts off?",
+             "a": "No. It moves along fine and then it is just off."},
+            {"q": "Is the export set to its highest quality?",
+             "a": "Same settings I always use. Nothing fancy."},
+            {"q": "Could you export in smaller pieces for now?",
+             "a": "I tried that. A short piece gets through sometimes. A long one never does."}
+          ],
+          [
+            {"q": "Is Friday the deadline for this export?",
+             "a": "Friday, yes. End of the day.",
+             "known": true},
+            {"q": "Is there another computer in the shop that could do the export?",
+             "a": "My partner's laptop, but it would take all night on that."},
+            {"q": "When did this first start happening?",
+             "a": "A week and a half ago, maybe. Give or take."},
+            {"q": "Have you lost any finished work on account of this?",
+             "a": "Two exports and one afternoon of edits."}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Does the computer feel hot, or do the fans get loud before it shuts off?",
+        "a": "No, not really. It is barely warm when I put my hand on it, and the fans sound like they always do. That is why the dust thing surprised me.",
+        "facts": [3],
+        "rounds": [
+          [
+            {"q": "Where does the computer sit? Is there room around it for air?",
+             "a": "On the floor next to my desk. Nothing is blocking it. There is a good foot of space on every side."},
+            {"q": "Is the room itself warm?",
+             "a": "No, I keep it cool in here. The equipment likes it that way."},
+            {"q": "When you cleaned it, did you see a lot of dust inside?",
+             "a": "Some. Not as much as I expected. It was not caked on or anything."},
+            {"q": "Do all the fans spin when it is running?",
+             "a": "As far as I can tell. The ones in the front light up, and I can see them turning."}
+          ],
+          [
+            {"q": "Does it shut itself down in steps, or does everything stop at once?",
+             "a": "Everything at once. No shutting-down screen and no error. It is on, and then it is off.",
+             "facts": [0]},
+            {"q": "Does it slow down or stutter before it shuts off?",
+             "a": "No. It runs at full speed right up until it quits."},
+            {"q": "Did you blow the dust out with the computer switched off?",
+             "a": "Yes. Unplugged and everything. I used a can of air."},
+            {"q": "Have you tried cleaning the dust out of it?",
+             "a": "Yesterday. It is in my text. It made no difference.",
+             "known": true}
+          ],
+          [
+            {"q": "Is the computer under warranty?",
+             "a": "It is a custom build. Each part had its own, and I would have to dig for the papers."},
+            {"q": "Can you leave the side panel off until I get there?",
+             "a": "I can. Is that going to fix it?"},
+            {"q": "How old is the computer?",
+             "a": "About three years. I had it built for the business.",
+             "known": true},
+            {"q": "Does it do this first thing in the morning or later in the day?",
+             "a": "Any time. Morning or afternoon. It depends on what I am doing, not when."}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "Did you check Event Viewer for Kernel-Power errors?",
+        "a": "I do not know what that is. I just need it to work.",
+        "rounds": [
+          [
+            {"q": "What is the model number of your motherboard?",
+             "a": "No idea. It is whatever the guy who built it used."},
+            {"q": "Can you open the BIOS and read me the voltages?",
+             "a": "I would not know how. And I am in the middle of a job here."},
+            {"q": "Have you been overclocking the processor?",
+             "a": "I do not even know what that means."},
+            {"q": "Which build of Windows 11 is installed?",
+             "a": "Windows 11. That is all I know."}
+          ],
+          [
+            {"q": "Did you install any software you should not have?",
+             "a": "No. And I do not like what you are suggesting."},
+            {"q": "Can you run a stress test and send me the log file?",
+             "a": "A what? I make videos. I do not run tests."},
+            {"q": "Is your power plan set to High performance or Balanced?",
+             "a": "I have no idea. Whatever it came with."},
+            {"q": "Have you updated the chipset drivers lately?",
+             "a": "I have not updated anything. I would not know where to look."}
+          ],
+          [
+            {"q": "Are you sure it is not just going to sleep?",
+             "a": "It is not asleep. It is off. I have to press the button to bring it back."},
+            {"q": "Can you tell me the make of the memory modules?",
+             "a": "No. Can somebody just come and look at it?"},
+            {"q": "Did you try reinstalling Windows?",
+             "a": "No, and I am not doing that two days before a deadline."},
+            {"q": "What is the serial number on the back of the case?",
+             "a": "It is a custom build. There is no serial number."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The power supply cannot deliver enough power for the new graphics card",
+      "true": true,
+      "tests": [
+        {"text": "Read the wattage on the power supply label, look up the card's requirement, and retest with the old card",
+         "outcome": "confirmed",
+         "result": "The label on the power supply reads 450 watts. The card maker's page calls for a supply of 650 watts or more. You refitted the old graphics card, which the customer had kept, and ran the same export. It finished in 40 minutes and the PC stayed on."},
+        {"text": "Watch the temperatures in a monitoring tool while an export runs",
+         "outcome": "inconclusive",
+         "result": "You started an export and watched a monitoring tool. The processor rose to 71 degrees Celsius and the graphics card to 74, and both held there in the tool's green, normal range. Eleven minutes in, the PC went dark in an instant. Neither reading had moved in the minute before."},
+        {"text": "Open the case and check that every power connector is fully seated",
+         "outcome": "inconclusive",
+         "result": "With the PC unplugged, you pressed on the 24-pin motherboard connector, the 8-pin processor connector, and both 8-pin graphics connectors. Each was already latched and none moved. On the next export the PC went dark after nine minutes."}
+      ]
+    },
+    {
+      "text": "The processor is overheating",
+      "tests": [
+        {"text": "Watch the processor temperature while an export runs",
+         "outcome": "ruled_out",
+         "result": "You watched the processor temperature through a full export attempt. It reached 71 degrees Celsius in two minutes and stayed there, inside the tool's green, normal range. The PC went dark at the eleven-minute mark with the reading unchanged."},
+        {"text": "Inspect the CPU cooler, its fan, and the case fans",
+         "outcome": "ruled_out",
+         "result": "With the side panel off, you watched a startup. The cooler's fan and all three case fans spun up. The cooler sat flat on the processor with its four fasteners tight. The fins and the filters were clean from the recent dusting."},
+        {"text": "Time an export and watch for a slowdown before the shutdown",
+         "outcome": "ruled_out",
+         "result": "You timed an export. The progress bar moved at a steady four percent a minute right up to the moment the screen went black. The fans did not get louder at any point."}
+      ]
+    },
+    {
+      "text": "The new graphics card is defective",
+      "tests": [
+        {"text": "Run the card for an hour under load in the help desk's bench PC",
+         "outcome": "ruled_out",
+         "result": "You fitted the card in the bench PC at the help desk and ran a graphics stress test for one hour. The test finished with no errors and no shutdown, and the picture stayed clean throughout."},
+        {"text": "Look for flicker, stray colors, or garbled shapes during normal use",
+         "outcome": "ruled_out",
+         "result": "You used the PC for twenty minutes of editing and web browsing. The picture was clean the whole time: no flicker, no stray colors, and no garbled shapes."},
+        {"text": "Check the card's status in Device Manager",
+         "outcome": "ruled_out",
+         "result": "Device Manager listed the card under Display adapters by its full model name, with no warning icon. Its status box read: This device is working properly."}
+      ]
+    },
+    {
+      "text": "A memory module is loose or failing",
+      "tests": [
+        {"text": "Run the Windows memory diagnostic",
+         "outcome": "ruled_out",
+         "result": "The Windows memory diagnostic ran two full passes in about 25 minutes. Its report read: No memory errors were detected."},
+        {"text": "Reseat both memory modules and run the export again",
+         "outcome": "ruled_out",
+         "result": "With the PC unplugged and an ESD wrist strap on, you took out both modules and pressed them back in until the clips latched. On the next export the PC went dark after ten minutes."},
+        {"text": "Watch how the PC fails: with an error screen, or with none",
+         "outcome": "ruled_out",
+         "result": "You watched three shutdowns. Each time the screen went black and every light and fan stopped in the same instant. No blue screen appeared, and Windows showed no error message before or after."}
+      ]
+    },
+    {
+      "text": "The wall outlet or the power strip is faulty",
+      "tests": [
+        {"text": "Plug the PC straight into a different wall outlet and repeat the export",
+         "outcome": "ruled_out",
+         "result": "You plugged the PC straight into an outlet on another wall, with no strip in between, and ran the export. The PC went dark after twelve minutes."},
+        {"text": "Plug a lamp into the same power strip and watch it during an export",
+         "outcome": "ruled_out",
+         "result": "You plugged a desk lamp into the same strip and started an export. When the PC went dark, the lamp stayed lit and did not flicker. The monitor on that strip stayed on too and showed No Signal."},
+        {"text": "Check the power strip's light and breaker button right after a shutdown",
+         "outcome": "ruled_out",
+         "result": "Right after a shutdown, the strip's indicator light was still on and its breaker button had not popped. A phone plugged into the same strip kept charging the whole time."}
+      ]
+    },
+    {
+      "text": "The graphics driver is corrupted",
+      "tests": [
+        {"text": "Reinstall the graphics driver cleanly and repeat the export",
+         "outcome": "ruled_out",
+         "result": "You removed the driver, restarted, and installed the current driver from the card maker's site. The export started normally. The PC went dark after eleven minutes."},
+        {"text": "Watch for a frozen picture or an error box before the shutdown",
+         "outcome": "ruled_out",
+         "result": "You watched two exports to the end. The picture never froze and no error box appeared. Each time the PC lost all power at once with the export still running."},
+        {"text": "Check the driver's date and source in Device Manager",
+         "outcome": "ruled_out",
+         "result": "Device Manager showed the driver dated last month and supplied by the card's maker. The Driver tab offered Update Driver, and Roll Back Driver was greyed out."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Replace the power supply with a higher-wattage unit", "correct": true, "tool": 0, "part": 0},
+    {"text": "Replace the CPU cooler and thermal paste", "tool": 1, "part": 1},
+    {"text": "Replace the graphics card", "tool": 0, "part": 2},
+    {"text": "Reseat the memory modules", "tool": 0, "part": 3},
+    {"text": "Reinstall the graphics driver", "tool": 2, "part": 3}
+  ],
+  "tools": [
+    "Phillips screwdriver and ESD wrist strap",
+    "Screwdriver, ESD wrist strap, and thermal paste",
+    "Driver installer from the card maker",
+    "None needed"
+  ],
+  "parts": [
+    "ATX power supply, 750 watts",
+    "CPU cooler",
+    "Graphics card",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Ask the customer to call the help desk before adding any new part to this PC.",
+     "best": true},
+    {"text": "Leave the side panel off from now on so the parts inside stay cooler.", "fits": [0, 1]},
+    {"text": "Plug the PC into a battery backup unit so an export is never cut short.", "fits": [0, 3]},
+    {"text": "Tell the customer to keep each export under ten minutes to be on the safe side.", "fits": [0, 4]},
+    {"text": "Add two more case fans, since a PC that does this much work needs the airflow.", "fits": [0, 1]},
+    {"text": "Set Windows to its power-saving plan so the parts never work at full strength.", "fits": [0, 2, 4]},
+    {"text": "Blow the dust out of the case once a month to keep the temperatures down.", "fits": [1]},
+    {"text": "Send the old card back to its maker and ask for a refund.", "fits": [2]},
+    {"text": "Run the memory test once a month to catch a bad module early.", "fits": [3]},
+    {"text": "Check for a new graphics driver every week and install it right away.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "You opened by asking what had changed, and that question did the work. Section 1.C.1 calls it the most useful question a technician can ask, and here it brought out the one event that came just before the trouble. Your follow-ups then established how the PC fails and when. The menus also offered questions the ticket had already answered. Marcus had told you the PC is fine for email, that it happens mostly on exports, and that he had cleaned out the dust. Asking about any of those uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. Two findings did it. The label says the supply delivers 450 watts and the card's maker asks for 650, and when the old card went back in, the same export ran to the end with nothing else changed. That is the fault switched off on demand. Section 1.5 warns that an undersized supply produces faults that look like everything except a power problem. Normal temperatures and tight connectors are not enough. They set heat and loose cables aside, but they do not show that the supply is too small.",
+    "solution": "A 750-watt supply covers the 650 watts the card's maker calls for and leaves headroom, which Section 1.5 calls cheap insurance. The card, the cooler, the memory, and the driver all tested healthy, so replacing any of them would have cost money and left the PC shutting down in the middle of Friday's export.",
+    "tools": "The supply is held by four screws at the back of the case, and its cables plug into the motherboard, the graphics card, and the drives. The wrist strap protects those parts while you move the connectors. Unplug the PC before you start, and never open the old supply. It leaves the shop as a whole unit.",
+    "parts": "The card calls for 650 watts, so 750 watts leaves a safe margin. Before you fit the new supply, check that it has the two 8-pin graphics connectors this card uses.",
+    "recommendation": "This fault began with an upgrade that nobody checked against the rest of the PC. A phone call before the next new part goes in lets the help desk make that check first. That is the preventive measure in Step 5. The other choices leave the case open, hold back the work the PC was bought to do, or add equipment for a problem this PC never had."
+  }
+}

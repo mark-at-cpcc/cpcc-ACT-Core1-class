@@ -1,0 +1,134 @@
+[
+ {
+  "q": "What certification exam does this course prepare you for, and over how many weeks?",
+  "opts": [
+   "CompTIA A+ Core 1, exam 220-1201, over seven weeks",
+   "CompTIA A+ Core 2, exam 220-1202, over seven weeks",
+   "CompTIA A+ Core 1, exam 220-1201, over sixteen weeks",
+   "Both A+ exams, 220-1201 and 220-1202, over seven weeks"
+  ],
+  "correct": 0,
+  "explain": "CompTIA A+ <strong>Core 1, exam 220-1201</strong> &mdash; the first of the two exams required for A+ certification. The course runs seven weeks."
+ },
+ {
+  "q": "Does completing this course certify you?",
+  "opts": [
+   "Yes. A passing course grade awards the A+ Core 1 certification.",
+   "Yes, once you also pass both Unit 7 readiness exams.",
+   "No. It prepares you to sit the exam, which CompTIA scores on its own.",
+   "No, but finishing every assignment guarantees a passing exam score."
+  ],
+  "correct": 2,
+  "explain": "<strong>No.</strong> The course prepares you to sit the exam. CompTIA administers and scores it independently, and no course can guarantee a passing result."
+ },
+ {
+  "q": "Course materials say one thing and CompTIA's official exam objectives say another. Which do you follow?",
+  "opts": [
+   "The Sybex textbook, because it is the assigned text",
+   "The official CompTIA 220-1201 exam objectives",
+   "Professor Messer's videos, because they are free and current",
+   "Whichever source was published most recently"
+  ],
+  "correct": 1,
+  "explain": "The <strong>official CompTIA 220-1201 objectives document</strong>. All course materials are interpretations of it; the objectives are the authority."
+ },
+ {
+  "q": "What score do you need to pass the 220-1201 exam, and what share of raw points does that represent?",
+  "opts": [
+   "675 out of 900, exactly 75% of raw points",
+   "700 out of 900, about 78% of raw points",
+   "750 out of 900, about 83% of raw points",
+   "675 out of 900, about 72% of raw points"
+  ],
+  "correct": 3,
+  "explain": "<strong>675 out of 900.</strong> Because the scale starts at 100 rather than zero, that is approximately <strong>72%</strong> of raw points &mdash; not 75%."
+ },
+ {
+  "q": "Roughly how many hours per week should you plan for, including class time?",
+  "opts": [
+   "About 9 hours, the class time itself",
+   "About 12 to 15 hours: 9 in class plus 3 to 6 outside it",
+   "About 26 to 28 hours: 9 in class plus 17 to 19 outside it",
+   "About 40 hours, the same as a full-time job"
+  ],
+  "correct": 2,
+  "explain": "About <strong>26 to 28 hours</strong> &mdash; 9 hours of class plus 17 to 19 hours of reading, videos, labs, and practice. From Unit 4 on, add at least two hours a week of Sybex practice questions."
+ },
+ {
+  "q": "Can you use a Chromebook for this class?",
+  "opts": [
+   "No. You need a full Windows, macOS, or Linux laptop or desktop.",
+   "Yes. NETLAB runs in a web browser, so any device with a browser works.",
+   "No, but a tablet with a keyboard is an acceptable substitute.",
+   "Yes, if you install the CPCC lab software on it first."
+  ],
+  "correct": 0,
+  "explain": "<strong>No.</strong> Chromebooks run a limited operating system incompatible with the labs. You need a full Windows, macOS, or Linux laptop or desktop."
+ },
+ {
+  "q": "Who do you contact for your textbook, and who for a Brightspace login problem?",
+  "opts": [
+   "Textbook: the campus bookstore. Login: your instructor.",
+   "Textbook: the ACT coordinators. Login: the CPCC IT Help Desk.",
+   "Your instructor for both, since the instructor runs the course.",
+   "Textbook: the CPCC IT Help Desk. Login: the ACT coordinators."
+  ],
+  "correct": 1,
+  "explain": "Textbooks come from the <strong>ACT course coordinators, Destiny or Jennifer</strong>. Login and platform issues go to the <strong>CPCC IT Help Desk</strong> &mdash; not to your instructor."
+ },
+ {
+  "q": "Where is the classroom, and where is the A+ Lab?",
+  "opts": [
+   "Classroom: LT 5135. A+ Lab: LT 5130.",
+   "Classroom and A+ Lab share LT 5130.",
+   "Classroom: LT 5130. A+ Lab: LT 1135, on the first floor.",
+   "Classroom: LT 5130. A+ Lab: LT 5135."
+  ],
+  "correct": 3,
+  "explain": "Classroom: <strong>Levine Technology Building, Room LT 5130</strong>. A+ Lab: <strong>LT 5135</strong>. Both are on the 5th floor. A+ Lab hours are limited and will be posted in class during Week 2."
+ },
+ {
+  "q": "You uploaded a file to an assignment folder. How do you know it actually submitted?",
+  "opts": [
+   "The file name appears in the upload box on the page.",
+   "Your instructor sends you an email once it arrives.",
+   "You get a confirmation message or email receipt.",
+   "The upload progress bar reaches 100 percent."
+  ],
+  "correct": 2,
+  "explain": "You receive a <strong>confirmation message or email receipt</strong>. No confirmation means the file was not turned in."
+ },
+ {
+  "q": "A classmate downloaded the Professor Messer videos and offers to share the files with you. The videos are free to watch online. Is accepting them acceptable?",
+  "opts": [
+   "No. Free streaming is not a license to download or share the videos.",
+   "Yes. The videos are free online, so copies of them are free to share.",
+   "Yes, as long as the files are shared only within this class.",
+   "Yes, if you delete the copies as soon as the course ends."
+  ],
+  "correct": 0,
+  "explain": "<strong>No.</strong> The videos are the exclusive property of Messer Studios, LLC, all rights reserved. Free streaming access is not a license to download, copy, or redistribute. Both sharing and accepting the files violate course policy and may constitute copyright infringement. Stream from professormesser.com, or purchase the licensed download from his site."
+ },
+ {
+  "q": "Your NETLAB reservation expires while you are two-thirds through a lab. What happens?",
+  "opts": [
+   "The lab pauses until you book your next reservation.",
+   "Your progress is saved, and you finish the last third later.",
+   "You receive partial credit for the steps you completed.",
+   "The lab resets, and you start over from the beginning."
+  ],
+  "correct": 3,
+  "explain": "The environment <strong>resets and you start over from the beginning</strong>. There is no pause, no saved progress, and no partial completion. Always reserve a window longer than the estimated lab time."
+ },
+ {
+  "q": "Someone offers to sell you actual questions from the live 220-1201 exam. What happens if you use them?",
+  "opts": [
+   "Nothing happens, as long as you still pass the exam on your own.",
+   "CompTIA can revoke the certification and suspend you from testing.",
+   "CompTIA lowers your score by one point for each matched question.",
+   "You must retake the exam once, at no extra charge."
+  ],
+  "correct": 1,
+  "explain": "CompTIA prohibits unauthorized study materials. Candidates found using them face <strong>certification revocation and suspension from future testing</strong>. It is not worth it, and it does not work."
+ }
+]

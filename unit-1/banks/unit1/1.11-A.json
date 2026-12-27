@@ -1,0 +1,325 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "1A",
+  "unit": 1,
+  "level": "Intermediate",
+  "title": "The Clock That Will Not Stay Set",
+  "ticket_number": "41107",
+  "draws_on": "Section 1.5 and Section 1.C.1",
+  "customer_name": "Denise",
+  "scenario": [
+    ["Opened", "Monday, 8:12 AM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "Medium"],
+    ["Category as logged", "Workstation: date and time"],
+    ["Customer", "Denise Okafor, office manager"],
+    ["Business", "Independent insurance agency, six employees"],
+    ["Device", "Desktop tower, about six years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Connection", "Wired Ethernet"],
+    ["Reported by", "Phone"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Denise Okafor, by phone",
+  "complaint": "Every morning my computer thinks it is some year in the past. The browser throws a security warning on every website and my calendar reminders are all wrong. I fix the clock and it is fine all day, and the next morning it is wrong again.",
+  "facts": [
+    "The clock falls back to the same date every time: the first day of 2019, just after midnight.",
+    "It happens only after the power strip has been switched off overnight. A restart during the day never causes it.",
+    "A black screen at startup says settings were reset and waits for her to press F1.",
+    "The PC is the oldest in the office, and nobody has ever opened it for service."
+  ],
+  "leak_terms": ["CMOS", "battery", "batteries", "CR2032", "coin cell", "coin-cell"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "Walk me through what you see from the moment you press the power button in the morning.",
+        "a": "Sure. I switch on the power strip and press the button. First I get a black screen with white writing. It says something about settings being reset and to press F1 to continue. I press F1, Windows comes up like always, and then the clock in the corner is way off.",
+        "facts": [2],
+        "rounds": [
+          [
+            {"q": "When the clock is wrong, what date and time does it show?",
+             "a": "That is the strange part. It is always the same. New Year's Day, 2019, a few minutes after midnight. Every single morning.",
+             "facts": [0]},
+            {"q": "If you leave that black screen alone, does it ever continue by itself?",
+             "a": "No. It just sits there until I press F1. I left it for a good five minutes once."},
+            {"q": "After you press F1, does Windows take longer than usual to start?",
+             "a": "Not that I notice. About a minute, same as always."},
+            {"q": "Does anyone else in the office get that black screen?",
+             "a": "No, only me. I asked around and they looked at me like I was making it up."}
+          ],
+          [
+            {"q": "If you restart the computer in the middle of the day, is the clock still right afterward?",
+             "a": "Yes. It restarted for an update after lunch yesterday and the time was still right. It only goes wrong overnight, after we switch off the power strips at closing.",
+             "facts": [1]},
+            {"q": "How do you put the clock right each morning?",
+             "a": "I right-click the time, open the date and time settings, and press the sync button. Then it is fine for the rest of the day."},
+            {"q": "Besides the browser warnings, what else goes wrong while the clock is off?",
+             "a": "My calendar reminders pop up at the wrong times, and two of our insurance sites will not let me sign in until I fix it."},
+            {"q": "Has the wording on that black screen changed since you first saw it?",
+             "a": "Not that I can tell. It looks the same every morning."}
+          ],
+          [
+            {"q": "Has this computer ever been opened up for a repair or an upgrade?",
+             "a": "Never, as far as I know. It is the oldest computer in the office and nobody has ever had the cover off.",
+             "facts": [3]},
+            {"q": "Do you want me to stay on the line while you restart it now?",
+             "a": "If you like, but it is behaving at the moment. I already fixed the clock this morning."},
+            {"q": "Have you tried a different keyboard, in case the F1 key is the problem?",
+             "a": "No. The keyboard works fine. F1 does exactly what the screen asks for."},
+            {"q": "Is the computer connected to the network by cable or by Wi-Fi?",
+             "a": "By cable. The blue cord goes into the wall behind my desk.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "When you fix the clock, does it stay right for the rest of the day?",
+        "a": "Yes. Once I fix it, it is right all day. Then the next morning it is wrong again.",
+        "known": true,
+        "rounds": [
+          [
+            {"q": "What happens to the computer overnight? Is it left on, shut down, or switched off at the wall?",
+             "a": "We shut everything down and then switch off the power strips. The owner is strict about that.",
+             "facts": [1]},
+            {"q": "Roughly how far off is the clock when it is wrong?",
+             "a": "Way off. Years, not minutes.",
+             "known": true},
+            {"q": "Do you correct the clock yourself, or does someone do it for you?",
+             "a": "I do it myself. There is a sync button in the time settings."},
+            {"q": "Is the time also wrong on your desk phone or your cell phone?",
+             "a": "No, those are fine. It is only the computer."}
+          ],
+          [
+            {"q": "When it is wrong, is it the same wrong date each morning or a different one?",
+             "a": "The same one every time. New Year's Day, 2019, a few minutes after midnight.",
+             "facts": [0]},
+            {"q": "Has the clock ever gone wrong in the middle of the day?",
+             "a": "Never. Only first thing in the morning.",
+             "known": true},
+            {"q": "Did this start after a Windows update?",
+             "a": "I could not tell you. It updates itself whenever it wants."},
+            {"q": "Does anyone besides you use this computer?",
+             "a": "Just me. It has my login on it."}
+          ],
+          [
+            {"q": "How long has this been going on?",
+             "a": "Around three weeks."},
+            {"q": "Does anything else on the computer act up during the day?",
+             "a": "No. During the day it is fine."},
+            {"q": "Would a morning or an afternoon visit be better for you?",
+             "a": "Morning, before we open at nine."},
+            {"q": "Are your files saved on this computer or somewhere else?",
+             "a": "Mostly in our online system. A few things are on my desktop."}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Are the other computers in the office showing the wrong time?",
+        "a": "No, just mine. Everyone else is fine.",
+        "rounds": [
+          [
+            {"q": "Is your computer different from the others in any way?",
+             "a": "It is the oldest one here, by a few years. Nobody has ever had it apart for service, as far as I know.",
+             "facts": [3]},
+            {"q": "Do all the office computers get their time from the same place?",
+             "a": "I have no idea. I did not know they got it from anywhere."},
+            {"q": "Has anyone in the office ever had this problem before?",
+             "a": "Not that anyone remembers."},
+            {"q": "Are the other computers the same model as yours?",
+             "a": "No. The others were all bought together, later on. Mine is a different make."}
+          ],
+          [
+            {"q": "At closing time, is your computer shut down the same way as the others?",
+             "a": "Yes. We shut them all down and switch off the power strips. Mine gets treated the same as the rest.",
+             "facts": [1]},
+            {"q": "Is your clock wrong all day, or only until you fix it?",
+             "a": "Only until I fix it. After that it is fine until the next morning.",
+             "known": true},
+            {"q": "Do you and your coworkers use the same programs?",
+             "a": "Mostly. Email, the browser, and our agency system."},
+            {"q": "Is your computer on the same network as the rest?",
+             "a": "I assume so. We all print to the same printer."}
+          ],
+          [
+            {"q": "How long has this been happening?",
+             "a": "Three weeks or so."},
+            {"q": "Is there another desk you could work from for a day?",
+             "a": "Yes, the spare desk in the back."},
+            {"q": "Does the wrong time stop you from doing your work?",
+             "a": "It keeps me out of two insurance sites until I fix it. So yes, every morning."},
+            {"q": "Who usually handles computer problems in your office?",
+             "a": "Nobody, really. Whoever is closest. That is why we signed up with your help desk."}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "Which time server is Windows set to synchronize with?",
+        "a": "I have no idea what that means. I just know the clock is wrong.",
+        "rounds": [
+          [
+            {"q": "Can you open a command prompt and run w32tm /query /status for me?",
+             "a": "I would not know where to start. Can you just fix it?"},
+            {"q": "Is the Windows Time service set to start automatically?",
+             "a": "I do not know what that is either."},
+            {"q": "Did you change the time zone by mistake?",
+             "a": "No. I have not touched anything. Why would I?"},
+            {"q": "Is this computer joined to a domain or a workgroup?",
+             "a": "I am the office manager. I could not tell you."}
+          ],
+          [
+            {"q": "What firmware version is that machine running?",
+             "a": "I do not know. Is that something I am supposed to know?"},
+            {"q": "Have you been installing programs you should not have?",
+             "a": "No, I have not. And I do not appreciate the question."},
+            {"q": "Can you read me the time settings out of the registry?",
+             "a": "I am not going to be able to do that."},
+            {"q": "Is port 123 open on your firewall?",
+             "a": "You are asking the wrong person."}
+          ],
+          [
+            {"q": "Are you sure the clock is wrong and not just showing a different format?",
+             "a": "It says 2019. I am sure."},
+            {"q": "Can you check Event Viewer for time service errors?",
+             "a": "I do not know what Event Viewer is, and I have customers waiting."},
+            {"q": "Did you try turning it off and on again?",
+             "a": "It gets turned off every night. That has not helped."},
+            {"q": "What is your IP address?",
+             "a": "I have no idea. Is someone going to come and look at this?"}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The CMOS battery on the motherboard has failed",
+      "true": true,
+      "tests": [
+        {"text": "Unplug the PC for five minutes, power it on, and read the clock in firmware setup",
+         "outcome": "confirmed",
+         "result": "You shut the PC down, pulled the power cord, and waited five minutes. At power-on a black screen read: Date and time not set. Default settings loaded. Press F1 to continue. In firmware setup the clock showed the first day of 2019, 12:02 AM, and the boot order was back to its factory default."},
+        {"text": "Set the clock right in Windows, restart the PC, and check the clock again",
+         "outcome": "inconclusive",
+         "result": "You set the clock right in Windows and restarted from the Start menu. The PC stayed plugged in and the power strip stayed on. After the restart the clock was still right, and no message appeared at startup."},
+        {"text": "Install the waiting Windows updates and watch the clock for the afternoon",
+         "outcome": "inconclusive",
+         "result": "Two updates installed and the PC restarted once. You checked the clock at one o'clock, at three, and at five. It was right each time. The PC stayed powered on the whole afternoon."}
+      ]
+    },
+    {
+      "text": "The Windows time zone or automatic time setting is wrong",
+      "tests": [
+        {"text": "Open Date and time in Windows Settings and read the time zone and automatic settings",
+         "outcome": "ruled_out",
+         "result": "You opened Date and time in Settings. Time zone: Eastern Time, the zone the office is in. Set time automatically: On. Set time zone automatically: On."},
+        {"text": "Change the time zone to another zone and back again",
+         "outcome": "ruled_out",
+         "result": "You changed the zone to Pacific Time and the clock moved back three hours. You changed it to Eastern Time again and the clock returned to the right time. It stayed right for the rest of the visit."},
+        {"text": "Compare the Windows clock with the firmware clock right after a morning startup",
+         "outcome": "ruled_out",
+         "result": "The next morning you opened firmware setup before Windows started. The clock there read the first day of 2019. When Windows came up a minute later, its clock showed that same date."}
+      ]
+    },
+    {
+      "text": "Windows cannot reach its internet time server",
+      "tests": [
+        {"text": "Press Sync now in the Date and time settings",
+         "outcome": "ruled_out",
+         "result": "You pressed Sync now. About two seconds later a check mark appeared, and the line under it read: Last successful time synchronization, today, with the current time. The clock, already right, did not move."},
+        {"text": "Open a website to confirm the internet connection works",
+         "outcome": "ruled_out",
+         "result": "With the clock set right, you opened three websites. Each loaded in a second or two with no warning. The network icon showed a wired connection with internet access."},
+        {"text": "Check when Windows last synchronized its clock",
+         "outcome": "ruled_out",
+         "result": "The Date and time page read: Last successful time synchronization, today at 8:05 AM. The customer says 8:05 is when she pressed Sync now this morning."}
+      ]
+    },
+    {
+      "text": "Malware is changing the system clock",
+      "tests": [
+        {"text": "Run a full antivirus scan",
+         "outcome": "ruled_out",
+         "result": "The full scan ran for 40 minutes and checked a little over 300,000 files. It reported no threats found. The protection history listed no blocked items in the past 30 days."},
+        {"text": "Read the firmware clock before Windows starts on a morning when the date is wrong",
+         "outcome": "ruled_out",
+         "result": "The next morning you pressed the setup key before Windows started. The firmware clock already read the first day of 2019, a few minutes after midnight."},
+        {"text": "Review the installed programs and startup items for anything unfamiliar",
+         "outcome": "ruled_out",
+         "result": "The list held 23 installed programs. The customer recognized every one, and the newest had been installed more than two months ago. The startup list held four items, each from a program on that list."}
+      ]
+    },
+    {
+      "text": "The motherboard is failing",
+      "tests": [
+        {"text": "Watch the power-on self-test and read the hardware monitor in firmware setup",
+         "outcome": "ruled_out",
+         "result": "You restarted the PC three times. POST finished each time with no beep code and no error message, and Windows started. In the hardware monitor the supply voltages read 3.31, 5.04, and 12.10, each within a tenth of a volt of its 3.3, 5, or 12-volt label. The processor temperature held at 38 degrees Celsius."},
+        {"text": "Run the PC maker's built-in hardware diagnostics",
+         "outcome": "ruled_out",
+         "result": "The built-in diagnostics ran for 12 minutes. Processor: passed. Memory: passed. System board: passed. Storage: passed. The summary screen listed no error codes."},
+        {"text": "Inspect the motherboard for swollen capacitors or scorch marks",
+         "outcome": "ruled_out",
+         "result": "With the PC unplugged and an ESD wrist strap on, you removed the side panel. Every capacitor top was flat. You saw no scorch marks and no residue, and you smelled nothing burnt."}
+      ]
+    },
+    {
+      "text": "Windows system files are corrupted",
+      "tests": [
+        {"text": "Run the Windows system file check",
+         "outcome": "ruled_out",
+         "result": "The check ran to 100 percent in about 15 minutes. Its last line read: Windows Resource Protection did not find any integrity violations. In plain words, it found no damaged system files."},
+        {"text": "Check the clock in firmware setup before Windows starts",
+         "outcome": "ruled_out",
+         "result": "The next morning you opened firmware setup before Windows loaded. The clock there read the first day of 2019. Windows then started normally and showed the same date."},
+        {"text": "Start Windows with only its essential services and watch the clock",
+         "outcome": "ruled_out",
+         "result": "With only essential services loaded, Windows started in about 40 seconds. You set the clock right and watched it for an hour. It kept the right time, as it does on a normal start."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Replace the CMOS battery", "correct": true, "tool": 0, "part": 0},
+    {"text": "Replace the motherboard", "tool": 0, "part": 2},
+    {"text": "Reinstall Windows", "tool": 1, "part": 3},
+    {"text": "Change the Windows time settings", "tool": 3, "part": 3},
+    {"text": "Replace the power supply", "tool": 0, "part": 1}
+  ],
+  "tools": [
+    "Phillips screwdriver and ESD wrist strap",
+    "Windows installation USB drive",
+    "Power supply tester",
+    "None needed"
+  ],
+  "parts": [
+    "CR2032 coin-cell battery",
+    "ATX power supply",
+    "Motherboard",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Tell the office to expect the same repair on its other PCs as they reach this age.",
+     "best": true},
+    {"text": "Leave the power strip switched on overnight so the PC always has standby power.", "fits": [0, 4]},
+    {"text": "Close the ticket as soon as Windows shows the right time. Nothing else needs checking.", "fits": [0, 3]},
+    {"text": "Replace the whole PC, because a machine this old is near the end of its life.", "fits": [0, 1]},
+    {"text": "Update the firmware to the newest version so the clock problem cannot come back.", "fits": [0, 1]},
+    {"text": "Show the customer how to correct the clock each morning until a permanent fix is scheduled.", "fits": [3]},
+    {"text": "Point Windows at a different internet time server.", "fits": [3, 2]},
+    {"text": "Turn off automatic time in Windows so nothing can change the clock.", "fits": [3]},
+    {"text": "Schedule a reinstall of Windows once a year to keep its files healthy.", "fits": [2]},
+    {"text": "Put the PC on an uninterruptible power supply so it never loses power.", "fits": [4, 1]}
+  ],
+  "feedback": {
+    "interview": "You asked for what the customer sees, in order, and you followed up on when it happens. That is Step 1 as Section 1.C.1 teaches it: gather the symptoms themselves, not the customer's idea of the cause, and find out what is different on the days it fails. The menus also offered questions the ticket had already answered, such as whether the clock stays right once she fixes it. Her complaint says so. A question like that uses one of your four and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. You took the wall power away on purpose and the fault appeared on demand: the reset message, the default date, and the factory boot order. Keeping the clock and the settings alive while the PC is unplugged is the one job of the coin-cell battery (Section 1.5, The CMOS Battery). Windows was not running, so Windows cannot be blamed. A result that only fails to contradict a theory does not confirm it. A clock that stays right through a restart is that kind of result, because a restart never takes the power away.",
+    "solution": "A new coin cell gives the board back its ability to keep time and hold its settings with the power off. Nothing else in the PC is at fault, so a new motherboard, a new power supply, or a fresh copy of Windows would cost time and money and leave the cause in place.",
+    "tools": "The battery sits in a holder on the motherboard. The side panel has to come off, which takes the screwdriver, and you will be working next to exposed circuitry, which calls for the ESD wrist strap from Lab 1.6.1. Shut the PC down and unplug it first.",
+    "parts": "The CR2032 is the 3-volt coin cell most desktop motherboards use. Read the number stamped on the old cell before you fit the new one.",
+    "recommendation": "The coin cell wears out with age, and every PC in the office has one. This PC is the oldest, so its cell gave out first. Telling the office what to expect lets them plan a small repair on the newer PCs and not be surprised by it. That is the preventive measure in Step 5, and writing it in the ticket is Step 6. The other choices work around the fault, change things that were never at fault, or close the job before it is finished."
+  }
+}
