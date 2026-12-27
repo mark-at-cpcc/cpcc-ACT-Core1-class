@@ -1,0 +1,325 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "3A",
+  "unit": 3,
+  "level": "Intermediate",
+  "title": "One Desk Offline After the Weekend",
+  "ticket_number": "43302",
+  "draws_on": "Section 3.5 and Section 3.6",
+  "customer_name": "Priya",
+  "scenario": [
+    ["Opened", "Monday, 7:48 AM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "High"],
+    ["Category as logged", "Network: no internet"],
+    ["Customer", "Priya Nair, front desk coordinator"],
+    ["Business", "Dental office, nine employees"],
+    ["Device", "Desktop PC at the front desk, about four years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Connection", "Wired Ethernet. A patch cable runs from the PC to a wall jack."],
+    ["Reported by", "Phone"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Priya Nair, by phone",
+  "complaint": "My computer says no internet this morning and I cannot check patients in. It worked fine on Friday. I have patients standing at the window right now.",
+  "facts": [
+    "Every other computer in the office is online. Only the front desk PC is not.",
+    "The cleaning crew moved the front desk on Saturday to wax the floor, then pushed it back.",
+    "The two small lights beside the network plug on the back of the PC are dark.",
+    "The network cable runs under one leg of the desk and is pressed flat there."
+  ],
+  "leak_terms": ["damaged", "damage", "broken", "crushed", "pinched", "conductor", "conductors"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "Is anyone else in the office having this problem right now?",
+        "a": "No. I just asked around. The two computers in the back office and the ones in the treatment rooms are all working. It is only mine, here at the front desk.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "Has anything around your desk been moved, added, or changed since Friday?",
+             "a": "Now that you ask, yes. The cleaning crew waxed the floor on Saturday. They pull the front desk out to do it and push it back when they finish. It was sitting a little crooked when I came in.",
+             "facts": [1]},
+            {"q": "What time did you first notice it this morning?",
+             "a": "About seven thirty, when I sat down and tried to open the schedule."},
+            {"q": "Apart from this, is the computer running the way it normally does?",
+             "a": "It starts up fine and I can open my own files. It is only the things that need the network that will not open."},
+            {"q": "Did it work the last time you used it on Friday?",
+             "a": "Yes. Like I said, it was fine all day Friday.",
+             "known": true}
+          ],
+          [
+            {"q": "On the back of the computer, are the small lights beside the network plug lit or blinking?",
+             "a": "Give me a second, I have to lean over. No. There are two little lights next to where that cable goes in, and both of them are dark.",
+             "facts": [2]},
+            {"q": "Which program do you use to check patients in?",
+             "a": "The scheduling program. It runs in the browser, and right now it only shows an error page."},
+            {"q": "Have you restarted the computer since you noticed it?",
+             "a": "Twice. It came back the same both times."},
+            {"q": "Are patients waiting on you right now?",
+             "a": "Yes. Three of them are standing here, and I am writing names on paper.",
+             "known": true}
+          ],
+          [
+            {"q": "Follow the network cable from the computer toward the wall. What do you see along the way?",
+             "a": "It comes out the back, runs down to the floor, and goes under the desk. One of the desk legs is sitting right on top of it. It is pressed flat there.",
+             "facts": [3]},
+            {"q": "Is the plug pushed all the way in at the back of the computer?",
+             "a": "It looks like it. I pushed on it just now and it did not move."},
+            {"q": "Do you have a tablet or a laptop at the front desk you could use for now?",
+             "a": "There is a tablet we hand to patients for their forms. I can see the schedule on it, but I cannot print from it."},
+            {"q": "Is this computer on Wi-Fi, or is it plugged in with a cable?",
+             "a": "Plugged in. It has always had a cable going to the wall.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "What does the network icon near the clock show?",
+        "a": "A little globe with a circle and a line through it. When I point at it, it says: Not connected.",
+        "rounds": [
+          [
+            {"q": "When you click that icon, what does the panel show?",
+             "a": "A box opens with some buttons in it. I do not see anything that says connected."},
+            {"q": "Does the screen show an error number or a code?",
+             "a": "No number. Only the words: No internet."},
+            {"q": "Can you open the patient schedule at all?",
+             "a": "No. The page will not load. It tells me to check my connection."},
+            {"q": "Was the computer online when you left on Friday?",
+             "a": "Yes. Friday was a normal day. I told the person who took my call.",
+             "known": true}
+          ],
+          [
+            {"q": "Are there small lights where the network cable plugs into the back of the computer?",
+             "a": "There are two tiny ones next to the plug. Neither one is on.",
+             "facts": [2]},
+            {"q": "Is the network cable still plugged into the back of the computer?",
+             "a": "Yes. I can see it from here. It is in the same spot it has always been."},
+            {"q": "Are the mouse and the keyboard working normally?",
+             "a": "Those are fine. I can type and click on anything."},
+            {"q": "Do programs that do not need the internet still open?",
+             "a": "They do. I opened a letter I was writing last week, and it came right up."}
+          ],
+          [
+            {"q": "Did Windows install any updates over the weekend?",
+             "a": "I do not think so. It did not ask me to restart or anything like that."},
+            {"q": "Has this computer ever lost its connection before?",
+             "a": "Not that I remember. It has been steady since the day they set it up."},
+            {"q": "Is there a Wi-Fi setting on this computer that you could turn on?",
+             "a": "I do not see one anywhere. I do not think this computer has Wi-Fi."},
+            {"q": "Is this a desktop computer or a laptop?",
+             "a": "A desktop. The box sits on the floor under the front desk.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Have you restarted the computer?",
+        "a": "Twice. The second time I shut it all the way down and counted to thirty. It came back up with the same message.",
+        "rounds": [
+          [
+            {"q": "Are the other computers in the office able to get online?",
+             "a": "Yes. I checked with the back office a minute ago. Everyone else is working.",
+             "facts": [0]},
+            {"q": "Did the computer start up the way it normally does?",
+             "a": "Same as always. Same pictures, same sign-in screen."},
+            {"q": "Does your usual password still get you in?",
+             "a": "Yes. The password works and I get to my desktop."},
+            {"q": "Does the screen say there is no internet?",
+             "a": "Yes. Those are the exact words.",
+             "known": true}
+          ],
+          [
+            {"q": "Did anyone restart the router this morning?",
+             "a": "I would not know where it is. It is in a closet somewhere in the back."},
+            {"q": "Does the phone on your desk work?",
+             "a": "The phone is fine. I am talking to you on it."},
+            {"q": "Can you print anything from your computer?",
+             "a": "Not right now. The back office printed a sign-in sheet for me so I could keep going."},
+            {"q": "Have you tried a different website?",
+             "a": "I tried the news page I read at lunch. That one will not load either."}
+          ],
+          [
+            {"q": "Has anyone else used your computer since Friday?",
+             "a": "No. Nobody sits at this computer but me."},
+            {"q": "Could you work from another desk for the morning?",
+             "a": "Not really. The check-in window is here, and so are the patients."},
+            {"q": "How long has this computer been at the front desk?",
+             "a": "Four years or so. It was new when I started."},
+            {"q": "Did this start this morning?",
+             "a": "This morning. It was fine when I left on Friday.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "What IP address do you have?",
+        "a": "I do not know what that is.",
+        "rounds": [
+          [
+            {"q": "Is DHCP enabled on your adapter?",
+             "a": "I could not tell you. I check patients in. I do not do computers."},
+            {"q": "Can you open a command prompt and run ipconfig for me?",
+             "a": "A what? I would not know where to start."},
+            {"q": "Did you unplug something you should not have?",
+             "a": "No. I have not touched anything back there."},
+            {"q": "Which switch port does your wall jack go to?",
+             "a": "I have no idea. Is that something I am supposed to know?"}
+          ],
+          [
+            {"q": "What is your default gateway?",
+             "a": "I do not know what that means."},
+            {"q": "Are you sure the computer is turned on?",
+             "a": "I am looking right at it. Yes, it is on."},
+            {"q": "Is your network adapter showing a link at one gigabit?",
+             "a": "I do not understand the question."},
+            {"q": "Can you read me the MAC address of the computer?",
+             "a": "I do not know where I would find that."}
+          ],
+          [
+            {"q": "Who told you the internet was the problem?",
+             "a": "The computer did. It says no internet right on the screen."},
+            {"q": "Is the wall jack wired to the T568B standard?",
+             "a": "I could not say. It is a plug in the wall."},
+            {"q": "Did you change the network settings by mistake?",
+             "a": "No. I would not know how to."},
+            {"q": "Can you ping the router and tell me what comes back?",
+             "a": "I do not know how to do that, and I have patients waiting."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The patch cable between the PC and the wall jack is damaged",
+      "true": true,
+      "tests": [
+        {"text": "Test the patch cable with a cable tester, then connect a known-good patch cable in its place",
+         "outcome": "confirmed",
+         "result": "You unplugged the patch cable at both ends and connected it to the cable tester. The tester stepped through pins 1 to 8. The lights for pins 3 and 6 stayed dark at the far end. In plain words, two of the eight wires inside the cable did not carry the signal from one end to the other. You then ran a known-good patch cable from the PC to the wall jack. Both lights beside the PC's network port came on, and the scheduling site opened."},
+        {"text": "Run ipconfig and read the status of the Ethernet adapter",
+         "outcome": "inconclusive",
+         "result": "Under Ethernet adapter, ipconfig showed one line: Media State: Media disconnected. No IP address, subnet mask, or default gateway was listed. In plain words, Windows reported that its network port had no working connection at the other end."},
+        {"text": "Restart the PC and watch the network icon by the clock",
+         "outcome": "inconclusive",
+         "result": "The PC shut down and came back to the sign-in screen in under a minute. After sign-in, the icon by the clock still showed a globe with a not-connected mark, and both lights beside the network port stayed dark."}
+      ]
+    },
+    {
+      "text": "The router has stopped handing out IP addresses",
+      "tests": [
+        {"text": "Run ipconfig /all on a coworker's PC and read its address and lease",
+         "outcome": "ruled_out",
+         "result": "On the back office PC, the Ethernet adapter showed the IPv4 address 192.168.1.112 and the default gateway 192.168.1.1. The DHCP Enabled line read Yes, and the Lease Obtained line showed 7:02 this morning."},
+        {"text": "Run ipconfig on the front desk PC and look for a 169.254 address",
+         "outcome": "ruled_out",
+         "result": "The Ethernet adapter on the front desk PC listed no IP address of any kind. No address beginning with 169.254 appeared anywhere in the output. The only line under the adapter read: Media State: Media disconnected."},
+        {"text": "Connect the help desk laptop to a spare wall jack and see whether it is given an address",
+         "outcome": "ruled_out",
+         "result": "You connected the help desk laptop to the spare jack in the back office. Its link lights came on, and within a few seconds ipconfig showed the address 192.168.1.131 with the default gateway 192.168.1.1."}
+      ]
+    },
+    {
+      "text": "The network adapter in the PC is disabled or has failed",
+      "tests": [
+        {"text": "Check the network adapter in Device Manager",
+         "outcome": "ruled_out",
+         "result": "Device Manager listed the Ethernet adapter by its model name under Network adapters, with no warning icon and no down arrow on it. Its status box read: This device is working properly."},
+        {"text": "Test the PC's network port with a loopback plug",
+         "outcome": "ruled_out",
+         "result": "You pushed the loopback plug into the PC's network port. Both lights beside the port came on within a second and stayed on. In plain words, the port sent a signal out and received the same signal back."},
+        {"text": "Read the Ethernet entry in the Windows list of network connections",
+         "outcome": "ruled_out",
+         "result": "The Ethernet entry was in full color, not grayed out, and the word Disabled did not appear on it. The line under its name read: Network cable unplugged."}
+      ]
+    },
+    {
+      "text": "The wall jack or the switch port behind it is dead",
+      "tests": [
+        {"text": "Connect the help desk laptop to the same wall jack with a known-good cable",
+         "outcome": "ruled_out",
+         "result": "The laptop's link lights came on within two seconds. Windows on the laptop showed the address 192.168.1.127, and the scheduling site opened on the first try."},
+        {"text": "Find this jack's port on the switch and watch its light",
+         "outcome": "ruled_out",
+         "result": "The jack was labeled 1-07, and you followed that label to port 7 on the switch in the back closet. With the help desk laptop on the jack by a known-good cable, the light over port 7 came on and blinked green."},
+        {"text": "Inspect the wall jack and its faceplate",
+         "outcome": "ruled_out",
+         "result": "The faceplate sat flat against the wall with both screws tight. The jack was square in its opening, and the eight gold contacts inside it were straight and evenly spaced."}
+      ]
+    },
+    {
+      "text": "The internet service to the office is down",
+      "tests": [
+        {"text": "Open a website from another computer in the office",
+         "outcome": "ruled_out",
+         "result": "On the back office PC, the scheduling site and a news site both opened in about a second. A video on the news site played without stopping."},
+        {"text": "Read the status lights on the modem and the router",
+         "outcome": "ruled_out",
+         "result": "The modem's Power, Online, and Link lights were steady. The router's Internet light was steady white, and several of its numbered port lights were blinking."},
+        {"text": "Ask the rest of the staff whether anything online is failing for them",
+         "outcome": "ruled_out",
+         "result": "The office manager and two hygienists each reported that the schedule, email, and the card reader were working at their usual speed. Nobody but the front desk had seen a no internet message."}
+      ]
+    },
+    {
+      "text": "A wrong static IP address is set on the PC",
+      "tests": [
+        {"text": "Run ipconfig /all and read the DHCP Enabled line",
+         "outcome": "ruled_out",
+         "result": "Under Ethernet adapter, the DHCP Enabled line read: Yes. The Autoconfiguration Enabled line also read: Yes. No IPv4 address was listed, and the Media State line read: Media disconnected."},
+        {"text": "Open the Ethernet adapter's IPv4 properties in Windows",
+         "outcome": "ruled_out",
+         "result": "The IPv4 properties window had two options selected: Obtain an IP address automatically, and Obtain DNS server address automatically. The boxes for a typed-in address were empty and grayed out."},
+        {"text": "Compare this PC's IPv4 settings with a coworker's PC",
+         "outcome": "ruled_out",
+         "result": "On the front desk PC and on the back office PC, the IPv4 properties windows matched. Both had Obtain an IP address automatically selected, and neither had a typed-in address."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Replace the patch cable", "correct": true, "tool": 3, "part": 0},
+    {"text": "Replace the network adapter", "tool": 1, "part": 1},
+    {"text": "Restart the router", "tool": 3, "part": 3},
+    {"text": "Re-terminate the wall jack", "tool": 0, "part": 2},
+    {"text": "Set a static IP address on the PC", "tool": 3, "part": 3}
+  ],
+  "tools": [
+    "Punch-down tool",
+    "Phillips screwdriver and ESD wrist strap",
+    "Tone generator and probe",
+    "None needed"
+  ],
+  "parts": [
+    "Cat 6 patch cable",
+    "Network adapter card",
+    "Wall jack",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Check the other desks the cleaning crew moved for the same kind of problem.",
+     "best": true},
+    {"text": "Move this PC to Wi-Fi permanently so the front desk no longer depends on a cable.", "fits": [0, 1]},
+    {"text": "Replace every patch cable in the office this week, whether or not it shows a problem.", "fits": [0]},
+    {"text": "Tape the plug into the PC's network port so that it can never come loose.", "fits": [0, 3]},
+    {"text": "Restart the router every Monday morning before the first patient arrives.", "fits": [0, 2]},
+    {"text": "Give this PC a static IP address so it never has to ask the router for one.", "fits": [0, 4]},
+    {"text": "Keep a spare network adapter card in the front desk drawer.", "fits": [1]},
+    {"text": "Ask the internet provider to replace the office router with a newer model.", "fits": [2]},
+    {"text": "Have every wall jack in the office re-terminated before the end of the month.", "fits": [3]},
+    {"text": "Write the PC's IP address on a label and stick it to the monitor.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "You began by finding out how far the problem reached, and one answer told you the office network was up and a single desk was down. Then you asked what had changed, and you had the customer look at two things she could see for herself: the lights beside the network plug and the path of the cable. Scope first, then changes, then what can be seen is the order Section 1.C.1 teaches for identifying a problem. The menus also offered questions the ticket had already answered. The ticket said the PC is wired, that it worked on Friday, and that patients were waiting. Asking again uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. A cable tester checks each of the eight conductors from one end to the other, and two of them did not pass. Section 3.5 teaches that twisted pair carries its signal on pairs of wires, so a pair that is open leaves the PC with no link at all. The known-good cable settled the question: same PC, same wall jack, and the link lights came on. Media disconnected in ipconfig and a restart that changes nothing both fit a bad cable, but they fit a dead wall jack or a failed adapter just as well. Neither one tells those three apart.",
+    "solution": "Replacing the patch cable is the whole repair. The adapter passed its tests, the wall jack and the switch port carried a laptop without trouble, the router was handing out addresses to everyone else, and the PC was already set to get its address automatically. Any of the other four repairs would have left a cable with two open conductors between the PC and the wall.",
+    "tools": "A patch cable has a plug on each end, so it is replaced by hand: unplug the old one, then click the new one in at the PC and at the wall jack. A punch-down tool terminates wire at a jack or a patch panel, and a tone generator traces a cable run through a wall. Neither job was part of this repair.",
+    "parts": "One Cat 6 patch cable of the right length is the only part. The adapter, the wall jack, and the switch port were all working, so the cable that failed the tester is the one thing to replace. Route the new cable where a desk leg cannot come down on it.",
+    "recommendation": "The cleaning crew moves furniture every time the floor is waxed, and the front desk was probably not the only desk they moved. A cable that has been pressed under a leg can keep working for a while and then fail on a busy morning. Checking the other desks finds the next failure before it stops someone's work. The other choices work around a cable that has already been replaced, replace good cables without knowing which ones are at risk, or add a routine that fixes nothing."
+  }
+}

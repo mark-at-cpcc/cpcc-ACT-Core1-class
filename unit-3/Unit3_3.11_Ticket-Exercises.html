@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="_design/cpcc-course-design.css">
     <link rel="stylesheet" href="_design/cpcc-engine.css">
     <script src="_design/cpcc-course-design.js" defer></script>
+    <script src="_design/cpcc-ticket-sim.js" defer></script>
 </head>
 <body>
     <div class="course-container">
@@ -37,8 +38,12 @@
             <div class="toc-item"><a href="../index.html" data-contents-link>Return to Course Index</a></div>
         </nav>
         <div class="content-area">
-<!-- PLACEHOLDER BUILD NOTE: Three tickets, one per class meeting (Tuesday, Wednesday, Thursday), per the Tickets Rule: header table, the call, Stop Here, Exhibits A-C, three six-option questions, a solution toggle with Look Back prompts. Markup: .ticket-card, engine cpcc-tickets.js (loaded automatically). Schema: docs/schemas/ticket-bank.schema.json. To be written by Fable. Unit 3 objectives only. -->
-<div class="callout callout-info"><div class="callout-title">Coming Soon</div><div class="callout-content"><p>This section is being prepared and will open later in the course.</p></div></div>
+<p class="text-muted">Two practice tickets, one intermediate and one high difficulty. Work them after you have finished this unit's content and the class lectures.</p>
+<div class="tech-box"><div class="callout-title">Technical Overview</div><div class="callout-content"><p>A ticket exercise is a simulated service call. You read the ticket, question the customer, form and test a theory of probable cause, choose the repair, and close with a recommendation. Every ticket follows the CompTIA six-step troubleshooting methodology from Section 1.C.1, in order.</p></div></div>
+<div class="plain-box"><div class="callout-title">In Plain Terms</div><div class="callout-content"><p>This is the job, practiced in a place where a wrong decision costs nothing. A real customer does not hand you the answer. You get what you ask for, so ask good questions. Nothing here is graded. Work a ticket, read your marks, press Reset, and work it again until all six marks come back Correct.</p></div></div>
+<div class="callout callout-info"><div class="callout-title">How to Work a Ticket</div><div class="callout-content"><ul><li>Every choice is made from a menu and confirmed with a button. Once you confirm a choice, it is final.</li><li>You ask the customer four questions in all, and questions differ in what they earn. A good question brings out a useful fact. A question the ticket has already answered tells you nothing new, so read the ticket again before you ask.</li><li>You have three attempts to find the cause. A test result reports what the test found and nothing more.</li><li>After each test you are asked whether the result confirms your theory. That decision is yours, and it is what gets marked.</li><li>Nothing is marked Correct or Incorrect until you press Grade at the bottom of the ticket.</li><li>Grade shows six marks. A Correct mark comes with an explanation. An Incorrect mark does not, and the answer to the ticket is never shown. Reset starts the ticket over.</li><li>Work Ticket 3A first. Ticket 3B is the harder of the two.</li></ul></div></div>
+<section class="cpcc-ticket-sim ticket-card" data-bank="banks/unit3/3.11-A.json"><noscript><p>This ticket needs JavaScript to run.</p></noscript></section>
+<section class="cpcc-ticket-sim ticket-card" data-bank="banks/unit3/3.11-B.json"><noscript><p>This ticket needs JavaScript to run.</p></noscript></section>
         </div>
         <footer class="module-footer">
             <p class="footer-text">CompTIA A+ Core 1 Training &nbsp;|&nbsp; &copy; 2027 Charlotte Academy of Technology Services &nbsp;|&nbsp; All Rights Reserved - Mark E Turner</p>

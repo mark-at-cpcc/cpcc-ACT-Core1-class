@@ -1,0 +1,326 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "4B",
+  "unit": 4,
+  "level": "High",
+  "title": "One PC Cannot Find Any Website",
+  "ticket_number": "44458",
+  "draws_on": "Section 4.5 and Section 1.C.1",
+  "customer_name": "Daniel",
+  "scenario": [
+    ["Opened", "Monday, 9:10 AM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "High"],
+    ["Category as logged", "Internet outage: one user"],
+    ["Customer", "Daniel Kim, estimator"],
+    ["Business", "Construction company, seven employees"],
+    ["Device", "Desktop PC, about seven years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Connection", "Wired Ethernet"],
+    ["Reported by", "Phone"],
+    ["Work on record", "None with this help desk"]
+  ],
+  "complaint_via": "Daniel Kim, by phone",
+  "complaint": "The internet is down on my computer. No website will open and my email will not send. Everybody else is online, so I figure my cable or my network port went bad. I have a bid due at three o'clock.",
+  "facts": [
+    "The office changed internet providers over the weekend, and a new router was installed.",
+    "Every site fails the same way. The browser says the site's server address could not be found.",
+    "He can still print to the network printer in the hallway.",
+    "His PC is the oldest in the office. A former IT person set it up years ago."
+  ],
+  "leak_terms": ["DNS", "name server", "name servers", "nameserver", "resolve", "resolves", "lookup"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "Has anything changed in the office in the last few days, even if it seems unrelated to your computer?",
+        "a": "Well, we switched internet companies. The new one came on Saturday and put in a new router. The owner said it would be faster. But that was for the whole office, and everybody else is working fine.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "When a website fails, what are the exact words on the screen?",
+             "a": "Hold on, I will read it to you. This site cannot be reached. Then under that: the server IP address could not be found. It says the same thing for every site I try.",
+             "facts": [1]},
+            {"q": "Was your computer working on Friday?",
+             "a": "All day Friday. I sent two bids out that afternoon."},
+            {"q": "Who installed the new router?",
+             "a": "A fellow from the new company. He was in and out in an hour on Saturday morning. The owner let him in."},
+            {"q": "Are your coworkers able to get online?",
+             "a": "All of them. That is what makes me think it is my cable or my port.",
+             "known": true}
+          ],
+          [
+            {"q": "Can you still reach anything inside the office, such as the shared printer?",
+             "a": "Let me try. I just sent a page to the printer in the hallway, and I can hear it running. So yes, printing works.",
+             "facts": [2]},
+            {"q": "Did the installer touch any of the computers on Saturday?",
+             "a": "Not that I heard. He worked in the closet where the old box was."},
+            {"q": "Have you restarted the computer this morning?",
+             "a": "First thing. It came back the same."},
+            {"q": "Does your email work?",
+             "a": "No. It will not send anything. It has been stuck since I sat down.",
+             "known": true}
+          ],
+          [
+            {"q": "Is your computer set up any differently from the others in the office?",
+             "a": "It is the oldest one here. Everybody else got new machines two years ago. Mine was set up years back by a fellow who used to do our IT, before he moved away.",
+             "facts": [3]},
+            {"q": "Is the network cable plugged in at the back of your computer?",
+             "a": "It is in, and there is a little green light blinking beside it."},
+            {"q": "What do you need the internet for this morning?",
+             "a": "Supplier prices. I cannot finish the bid without them."},
+            {"q": "Is your computer connected by a cable or by Wi-Fi?",
+             "a": "A cable. It has always been on a cable.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "What exactly does the browser say when a site will not open?",
+        "a": "It says: This site cannot be reached. Under that it says the server IP address could not be found. I get the same words on every site I try.",
+        "facts": [1],
+        "rounds": [
+          [
+            {"q": "Did the message change after you closed the browser and opened it again?",
+             "a": "No. I closed it and opened it twice. Same words."},
+            {"q": "Which browser do you use?",
+             "a": "The one with the blue icon that came with the computer."},
+            {"q": "Does the page take a long time before the message comes up?",
+             "a": "No. It comes up almost right away."},
+            {"q": "Will any website open at all?",
+             "a": "Not one. That is what I told the fellow who took my call.",
+             "known": true}
+          ],
+          [
+            {"q": "Does anything else on the computer still work over the network, such as printing?",
+             "a": "Printing does. I just printed a page on the hallway printer to see.",
+             "facts": [2]},
+            {"q": "Have you tried a different browser?",
+             "a": "I only have the one, as far as I know."},
+            {"q": "Did you clear anything in the browser?",
+             "a": "I would not know how. I have not changed a thing."},
+            {"q": "When did you first see the message?",
+             "a": "This morning, about eight thirty, as soon as I opened the browser."}
+          ],
+          [
+            {"q": "What does the small network icon near the clock look like?",
+             "a": "A little globe. When I point at it, it says: No internet access."},
+            {"q": "Does the supplier's site open on your phone?",
+             "a": "It comes right up on my phone. But my phone is not on the office Wi-Fi."},
+            {"q": "Has this message ever come up before today?",
+             "a": "Never. Not once in all the years I have had this computer."},
+            {"q": "Did your email stop working as well?",
+             "a": "Yes. Nothing will send.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Is anyone else in the office having trouble?",
+        "a": "No. Like I said, everybody else is online. It is only me.",
+        "known": true,
+        "rounds": [
+          [
+            {"q": "Is your computer the same age and model as theirs?",
+             "a": "No. Mine is the oldest in the office by several years. The fellow who used to do our IT set it up years ago. The others all got new ones two years back.",
+             "facts": [3]},
+            {"q": "Do the others connect by cable as well?",
+             "a": "The desks do. The owner's laptop is on Wi-Fi."},
+            {"q": "Have you tried your network cable in a coworker's computer?",
+             "a": "No. I did not want to pull things apart."},
+            {"q": "Is anyone else's email stuck?",
+             "a": "No. Theirs is all coming and going."}
+          ],
+          [
+            {"q": "Could you use a coworker's computer to finish your bid?",
+             "a": "My estimating program is only on this one."},
+            {"q": "Does a coworker's computer open the supplier sites you need?",
+             "a": "Yes. I looked over a shoulder. They come right up."},
+            {"q": "Are you plugged into the same wall of jacks as the others?",
+             "a": "Mine is on the same wall as two others. Theirs are fine."},
+            {"q": "Did the others have any trouble when they first sat down this morning?",
+             "a": "Nobody said a word about it. They just started working."}
+          ],
+          [
+            {"q": "Who set up the computers in the office?",
+             "a": "A store set up most of them. They came in ready to use."},
+            {"q": "Does anyone in the office look after the computers now?",
+             "a": "No. Nobody here does. We call you."},
+            {"q": "Is your desk far from the others?",
+             "a": "No. We are all in one big room."},
+            {"q": "How many people work there?",
+             "a": "Seven, counting the owner.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "Can you open a command prompt, then release and renew your lease?",
+        "a": "I have no idea how to do either of those.",
+        "rounds": [
+          [
+            {"q": "What are your IPv4 address and subnet mask?",
+             "a": "I build estimates. I do not know what those are."},
+            {"q": "Did you kick the cable loose under your desk?",
+             "a": "No. I have not been under there."},
+            {"q": "Is your network adapter set to full duplex?",
+             "a": "I do not know what that means."},
+            {"q": "Which port on the new router are you plugged into?",
+             "a": "I have never seen the new router. It is in a closet."}
+          ],
+          [
+            {"q": "Can you run a trace route to a public address?",
+             "a": "I do not know how to do that."},
+            {"q": "Did you install something you should not have?",
+             "a": "No. I do not install things on this computer."},
+            {"q": "What is the MAC address of your network card?",
+             "a": "I would not know where to look."},
+            {"q": "Are you sure the computer is plugged into the network?",
+             "a": "It is plugged in. It has been plugged in for years."}
+          ],
+          [
+            {"q": "Is the new router doing NAT correctly?",
+             "a": "I have no way of knowing that."},
+            {"q": "Why did you wait until now to call?",
+             "a": "I called as soon as I saw it. It is nine in the morning."},
+            {"q": "Have you checked the firewall rules?",
+             "a": "I do not know what those are."},
+            {"q": "Is a proxy configured on your computer?",
+             "a": "I do not have one of those, as far as I know."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The PC's DNS server setting points to servers that no longer answer",
+      "true": true,
+      "tests": [
+        {"text": "Ping a website by its numeric address, then by name, then read DNS Servers in ipconfig /all",
+         "outcome": "confirmed",
+         "result": "You pinged 198.51.100.25, the numeric address of the help desk's own website. Four replies came back in about 20 milliseconds each. You pinged the same site by its name. The answer read: Ping request could not find host. In ipconfig /all, the DHCP Enabled line read Yes, and the DNS Servers line listed 203.0.113.10 and 203.0.113.11. On a coworker's PC the DNS Servers line listed 192.168.1.1, the address of the new router. In plain words, numbers reached the internet from this PC and names did not, and this PC asks different servers than its neighbor does to turn names into numbers."},
+        {"text": "Restart the PC and try a website again",
+         "outcome": "inconclusive",
+         "result": "The PC restarted and reached the desktop in about a minute. The browser showed the same message as before: This site cannot be reached. The server IP address could not be found."},
+        {"text": "Open the same website in a second browser",
+         "outcome": "inconclusive",
+         "result": "You opened the second browser that comes with Windows and typed the supplier's address. It showed its own version of the message: the page could not be reached, and the site's address could not be found."}
+      ]
+    },
+    {
+      "text": "The network cable or the wall jack is faulty",
+      "tests": [
+        {"text": "Check the link lights and ping the router",
+         "outcome": "ruled_out",
+         "result": "The light beside the PC's network port was green and blinking. You typed ping 192.168.1.1. Four replies came back, each in less than 1 millisecond, with 0 percent loss."},
+        {"text": "Test the network cable with a cable tester",
+         "outcome": "ruled_out",
+         "result": "You connected both ends of the cable to the cable tester. The lights for pins 1 through 8 lit in order, one after another, on both halves of the tester."},
+        {"text": "Connect the help desk laptop to the same cable and wall jack",
+         "outcome": "ruled_out",
+         "result": "The help desk laptop's link lights came on. Within a few seconds it held the address 192.168.1.133, and a website opened on it."}
+      ]
+    },
+    {
+      "text": "The PC did not get an address from the new router",
+      "tests": [
+        {"text": "Run ipconfig and read the address and the default gateway",
+         "outcome": "ruled_out",
+         "result": "The Ethernet adapter showed the IPv4 address 192.168.1.108, the subnet mask 255.255.255.0, and the default gateway 192.168.1.1. A coworker's PC showed 192.168.1.104 with the same mask and the same gateway."},
+        {"text": "Look for this PC in the new router's list of connected devices",
+         "outcome": "ruled_out",
+         "result": "The new router's device list showed this PC by its computer name, with the address 192.168.1.108 and the label: Wired."},
+        {"text": "Release and renew the address with ipconfig",
+         "outcome": "ruled_out",
+         "result": "You typed ipconfig /release and then ipconfig /renew. Within three seconds the adapter again showed the address 192.168.1.108 and the default gateway 192.168.1.1."}
+      ]
+    },
+    {
+      "text": "The internet service is down",
+      "tests": [
+        {"text": "Open a website from a coworker's PC",
+         "outcome": "ruled_out",
+         "result": "On the PC at the next desk, the supplier's site and a news site each opened in about a second."},
+        {"text": "Read the status lights on the new router",
+         "outcome": "ruled_out",
+         "result": "The new router's Internet light was steady white. Its numbered port lights were blinking, and none of its lights was red or amber."},
+        {"text": "Ask the owner whether the new provider has reported any trouble",
+         "outcome": "ruled_out",
+         "result": "The owner opened the new provider's service page on her phone. It listed no outages for the area, and it showed the office's connection as active since Saturday at 10:40 AM."}
+      ]
+    },
+    {
+      "text": "The web browser is damaged",
+      "tests": [
+        {"text": "Try a second browser and the email program",
+         "outcome": "ruled_out",
+         "result": "The second browser reported that the page could not be reached and that the site's address could not be found. The email program showed: Cannot find the mail server, for sending and for receiving."},
+        {"text": "Open the browser in a private window with its add-ons switched off",
+         "outcome": "ruled_out",
+         "result": "A private window opened with no add-ons running, and the browser's own settings page came up at once. The supplier's site showed the same message there: This site cannot be reached."},
+        {"text": "Open a web page that is saved on the PC itself",
+         "outcome": "ruled_out",
+         "result": "A price sheet saved as a web page in his Documents folder opened at once in the browser, with its pictures and its layout in place."}
+      ]
+    },
+    {
+      "text": "The new router's firewall is blocking this PC",
+      "tests": [
+        {"text": "Ping a numeric internet address from this PC",
+         "outcome": "ruled_out",
+         "result": "You typed ping 198.51.100.25, an address out on the internet. Four replies came back in about 20 milliseconds each, with 0 percent loss."},
+        {"text": "Look for this PC in the router's list of blocked devices",
+         "outcome": "ruled_out",
+         "result": "The router's Access Control page showed the setting: Off. Under it, the list of blocked devices was empty."},
+        {"text": "Type a website's numeric address into the browser's address bar",
+         "outcome": "ruled_out",
+         "result": "You typed 198.51.100.25 into the browser's address bar. The help desk's home page opened in about a second, with its pictures in place."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Set the PC's DNS server setting back to automatic", "correct": true, "tool": 0, "part": 3},
+    {"text": "Replace the network cable", "tool": 3, "part": 0},
+    {"text": "Reset the new router to factory settings", "tool": 1, "part": 3},
+    {"text": "Reinstall the web browser", "tool": 2, "part": 3},
+    {"text": "Assign the PC a static IP address", "tool": 0, "part": 3}
+  ],
+  "tools": [
+    "Windows network adapter settings",
+    "Router administration page",
+    "Browser installer from its maker",
+    "None needed"
+  ],
+  "parts": [
+    "Cat 6 patch cable",
+    "Network adapter card",
+    "Replacement router",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Check the office's other PCs for the same hand-typed setting.",
+     "best": true},
+    {"text": "Type the new provider's DNS addresses into every PC in the office by hand.", "fits": [0]},
+    {"text": "Ask the owner to go back to the old internet provider.", "fits": [0, 2]},
+    {"text": "Give every PC in the office a static IP address.", "fits": [0, 4]},
+    {"text": "Clear the browser's history every week so that old pages are not shown by mistake.", "fits": [0, 3]},
+    {"text": "Restart this PC each morning before the first website is opened.", "fits": [0, 2]},
+    {"text": "Replace the network cables at the other desks before they fail as well.", "fits": [1]},
+    {"text": "Reset the router to factory settings on the first Monday of every month.", "fits": [2]},
+    {"text": "Install a second web browser on every PC in the office.", "fits": [3]},
+    {"text": "Keep a list of every PC's IP address taped inside the network closet.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "The customer had a theory ready: a bad cable or a bad port. You set it aside and asked what had changed in the office, and that brought out a new internet provider and a new router over the weekend. Your follow-ups then got the exact words on the screen, a second thing on the network that still worked, and the one way his PC differs from the others. Section 1.C.1 teaches the question about changes as the most useful one a technician asks, and it matters most when the change seems unrelated. The menus also offered questions the ticket had already answered. He had said that his coworkers are online and that his email will not send, and the ticket lists the PC as wired. Asking again uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. A numeric address answered and the same site's name did not, so the path to the internet was open and only the lookup of names was failing. That lookup is the job of DNS, the service Section 4.5 calls the phone book for the internet. The DNS Servers line then showed two addresses the new router never handed out, while the coworker's PC was using the router itself. Section 4.5 also teaches that DHCP hands out the DNS server address along with the IP address, which is why every other PC followed the new router and this one did not. A restart and a second browser both repeat the symptom. Neither one looks at where the PC sends its questions.",
+    "solution": "Setting the DNS server entry back to automatic lets DHCP supply the new router's address for name lookups, the same as on every other PC in the office. The cable and the jack carried traffic without loss, the PC already held a good address, the internet service was up, and the browser was not at fault, since every program failed the same way. A reset of the new router would have taken the whole office offline and left this PC unchanged.",
+    "tools": "The change is made in the Windows network adapter settings, in the IPv4 properties of the Ethernet adapter, where the typed-in DNS server addresses are replaced with the automatic option. Nothing on the router changes, and nothing is installed.",
+    "parts": "Nothing is replaced, since no part had failed. The cable, the network port, and the router were all working. The fault was two addresses typed into a settings window years ago.",
+    "recommendation": "A setting typed in by hand does not follow the network when the network changes. This PC failed for that reason, and any other PC set up the same way would fail as well. Checking the rest of the office takes a few minutes and finds the next one before its owner has to call. The other choices repeat the original mistake on every PC, undo a decision the owner made for good reasons, or add a routine that changes nothing."
+  }
+}

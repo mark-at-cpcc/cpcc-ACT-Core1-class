@@ -1,0 +1,327 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "3B",
+  "unit": 3,
+  "level": "High",
+  "title": "Online at Home, Offline at the Office",
+  "ticket_number": "43347",
+  "draws_on": "Section 3.5 and Section 1.C.1",
+  "customer_name": "Tom",
+  "scenario": [
+    ["Opened", "Thursday, 8:55 AM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "Medium"],
+    ["Category as logged", "Network: office router problem"],
+    ["Customer", "Tom Brennan, outside sales representative"],
+    ["Business", "Flooring distributor, fourteen employees"],
+    ["Device", "Company laptop, about five years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Works from", "The office two days a week. Client sites and home the rest."],
+    ["Reported by", "Chat message from his phone"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Tom Brennan, by chat message",
+  "complaint": "Laptop will not get online at the office. It says connected but no internet. Works perfectly at home and at the coffee shop, so it has to be the office network. Can someone reboot the router?",
+  "facts": [
+    "At a client's warehouse last week, their IT person connected the laptop by cable and typed some numbers into its network settings.",
+    "The trouble began on his first morning back at the office after that visit.",
+    "At the office the laptop connects by a network cable through its docking station. Everywhere else it uses Wi-Fi.",
+    "The coworkers at the desks beside his are online, through the same kind of docking station."
+  ],
+  "leak_terms": ["static", "manual", "manually", "10.20.30"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "Since it last worked at the office, has anyone changed a setting on it or connected it somewhere new?",
+        "a": "Not me. But last week I spent two days at a client's warehouse, and their IT guy plugged me into a cable at one of their desks. He typed some numbers into my network settings so I could get into their inventory system. It worked great there.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "Did the laptop first fail at the office before that visit or after it?",
+             "a": "After. I was at their warehouse Tuesday and Wednesday of last week. This Monday was my first morning back at my desk, and it would not get online. I worked from my phone all day. Today it is doing the same thing.",
+             "facts": [1]},
+            {"q": "What does the client's inventory system let you do?",
+             "a": "I can see what they have in stock before I write up an order. It saves me a phone call."},
+            {"q": "Did their IT person say anything when he finished?",
+             "a": "He told me I was all set and went back to his own desk."},
+            {"q": "Does the laptop work at home?",
+             "a": "Perfectly. Like I said in my message, home and the coffee shop are both fine.",
+             "known": true}
+          ],
+          [
+            {"q": "How is the laptop connected at your desk, and how is it connected everywhere else?",
+             "a": "At my desk it sits in the docking station, and the dock has a network cable going to the wall. Everywhere else I am on Wi-Fi. Home, the coffee shop, all of it.",
+             "facts": [2]},
+            {"q": "What does the network icon near the clock look like at the office?",
+             "a": "A little globe. When I point at it, it says: No internet."},
+            {"q": "What else is connected to the laptop at your desk?",
+             "a": "Two monitors, a keyboard, and a mouse. Those all work."},
+            {"q": "What message does the laptop show when it will not get online?",
+             "a": "Connected, no internet. The same thing I put in the chat.",
+             "known": true}
+          ],
+          [
+            {"q": "Are the people who sit near you online right now?",
+             "a": "Yes. Dana on my left and Chris on my right are both working. They have the same docking stations I do.",
+             "facts": [3]},
+            {"q": "Do you remember any of the numbers he typed in?",
+             "a": "No. A few rows of numbers with dots in them. I did not write anything down."},
+            {"q": "Have you tried the office Wi-Fi?",
+             "a": "I have never used the Wi-Fi here. I do not have the password for it."},
+            {"q": "Do you think the problem is the office network?",
+             "a": "It has to be. The laptop works everywhere but here.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "How do you connect at the office compared with at home?",
+        "a": "At the office the laptop sits in a docking station with a network cable. At home I just use Wi-Fi. The same goes for the coffee shop.",
+        "facts": [2],
+        "rounds": [
+          [
+            {"q": "Is the docking station's network cable plugged in at both ends?",
+             "a": "It is in the dock, and the other end goes into the wall. I pushed on both. They are in."},
+            {"q": "Do the monitors and the keyboard on the docking station work?",
+             "a": "Yes. Both monitors come on and I can type. It is only the internet."},
+            {"q": "Have you tried a different network cable at your desk?",
+             "a": "No. I do not have another one."},
+            {"q": "Does it get online at the coffee shop?",
+             "a": "Every time. I was there yesterday afternoon sending quotes.",
+             "known": true}
+          ],
+          [
+            {"q": "Are the coworkers at the desks beside yours online on their docking stations?",
+             "a": "Same docks as mine, yes. The two people next to me are both online right now.",
+             "facts": [3]},
+            {"q": "How long have you had this docking station?",
+             "a": "Since I started here. Three years, give or take."},
+            {"q": "Does the laptop click firmly into the docking station?",
+             "a": "It snaps in, and the power light on the dock comes on."},
+            {"q": "Is the wall jack at your desk the one you have always used?",
+             "a": "Same jack. It has a sticker on it with my desk number."}
+          ],
+          [
+            {"q": "Which Wi-Fi do you use at home?",
+             "a": "My own. The router the cable company gave me."},
+            {"q": "Is the laptop charging while it sits in the docking station?",
+             "a": "Yes. The battery picture has the little plug on it."},
+            {"q": "Has the docking station ever given you trouble before?",
+             "a": "No. It has always worked."},
+            {"q": "Does the laptop say it is connected when it is at the office?",
+             "a": "It says connected. Then it adds: No internet.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Is anyone else at the office having trouble getting online?",
+        "a": "No, and that is the strange part. Dana and Chris sit on either side of me, on the same docking stations, and they are both online. It is only my desk.",
+        "facts": [3],
+        "rounds": [
+          [
+            {"q": "Has the office internet been slow or dropping lately?",
+             "a": "Not that anyone has said. The others are working the same as always."},
+            {"q": "Did anyone restart the office router this week?",
+             "a": "No. The office manager did not want to knock everyone else offline."},
+            {"q": "Is your desk in the same room as the others?",
+             "a": "Same room. We are all along one wall."},
+            {"q": "Is the laptop fine at home?",
+             "a": "Yes. Home is perfect. So is the coffee shop.",
+             "known": true}
+          ],
+          [
+            {"q": "At your desk, is the laptop on Wi-Fi or on a cable?",
+             "a": "On a cable, through the docking station. Wi-Fi is what I use everywhere else.",
+             "facts": [2]},
+            {"q": "Could you trade desks with a coworker for a few minutes?",
+             "a": "Chris is on a call. Maybe later this morning."},
+            {"q": "Do the others have the same model of laptop as you?",
+             "a": "Yes. The company bought them all at once."},
+            {"q": "Does the office have a guest Wi-Fi?",
+             "a": "There is one for visitors. I have never had to use it."}
+          ],
+          [
+            {"q": "Who looks after the office network?",
+             "a": "Nobody, really. The office manager calls you when something stops working."},
+            {"q": "Did the trouble start for everyone at once, or only for you?",
+             "a": "Only for me. Nobody else has had a problem."},
+            {"q": "Is there a spare desk with a docking station you could try?",
+             "a": "The desk by the window is empty. I have not tried it."},
+            {"q": "How many people work in the office?",
+             "a": "Fourteen of us, counting the warehouse crew.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "What are your subnet mask and default gateway?",
+        "a": "My what?",
+        "rounds": [
+          [
+            {"q": "Is your adapter set for DHCP?",
+             "a": "I sell flooring. I do not know what that is."},
+            {"q": "Did you break something in the network settings?",
+             "a": "I did not touch any settings. I never do."},
+            {"q": "Can you run ipconfig /all and paste the output here?",
+             "a": "I am typing on my phone. I would not know how to do that anyway."},
+            {"q": "What is the IP address of the office router?",
+             "a": "No idea. Is that written on it somewhere?"}
+          ],
+          [
+            {"q": "Is the network controller showing in Device Manager?",
+             "a": "I do not know what Device Manager is."},
+            {"q": "Why are you so sure it is the router?",
+             "a": "It works everywhere but here. What else would it be?"},
+            {"q": "Which DNS servers are you using?",
+             "a": "You are asking the wrong person."},
+            {"q": "Is your laptop getting a 169.254 address?",
+             "a": "I could not tell you. Where would I even see that?"}
+          ],
+          [
+            {"q": "Did you flush the DNS cache?",
+             "a": "I do not know what that means."},
+            {"q": "Are you sure you connected the laptop the right way?",
+             "a": "I connect it the same way every morning."},
+            {"q": "What VLAN is your desk on?",
+             "a": "I have never heard that word."},
+            {"q": "Has the lease on your address expired?",
+             "a": "I do not know what kind of lease you mean."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "A static IP address from another network is set on the wired adapter",
+      "true": true,
+      "tests": [
+        {"text": "Run ipconfig /all on the docked laptop and read the Ethernet adapter",
+         "outcome": "confirmed",
+         "result": "Under Ethernet adapter, the lines read: DHCP Enabled: No. IPv4 Address: 10.20.30.50. Subnet Mask: 255.255.255.0. Default Gateway: 10.20.30.1. On the coworker's laptop at the next desk, the same lines read: DHCP Enabled: Yes. IPv4 Address: 192.168.1.118. Default Gateway: 192.168.1.1. In plain words, the wired adapter on this laptop was not set to receive an address automatically, and the address it held began with different numbers from its neighbor's."},
+        {"text": "Ping the office router at 192.168.1.1 from the docked laptop",
+         "outcome": "inconclusive",
+         "result": "You typed ping 192.168.1.1 with the laptop in its docking station. Four lines came back, and each one ended: Destination host unreachable. In plain words, none of the four test messages reached the office router."},
+        {"text": "Take the laptop out of the docking station and join the office Wi-Fi",
+         "outcome": "inconclusive",
+         "result": "The office manager gave you the Wi-Fi password. With the laptop out of the docking station and on the office Wi-Fi, a website opened in about a second. Back in the docking station, the icon by the clock returned to the globe, and the same website did not open."}
+      ]
+    },
+    {
+      "text": "The office router is not handing out IP addresses",
+      "tests": [
+        {"text": "Run ipconfig /all on a coworker's laptop and read its lease",
+         "outcome": "ruled_out",
+         "result": "On the laptop at the next desk, the DHCP Enabled line read Yes and the IPv4 address was 192.168.1.118. The Lease Obtained line showed 8:41 this morning."},
+        {"text": "Open the router's administration page and read its address pool",
+         "outcome": "ruled_out",
+         "result": "The router's status page listed its DHCP server as Enabled, with a pool from 192.168.1.100 to 192.168.1.200. The page counted 14 addresses handed out and 87 still free."},
+        {"text": "Connect the help desk laptop to the network cable at the customer's desk",
+         "outcome": "ruled_out",
+         "result": "With the help desk laptop on the cable from the customer's desk, its link lights came on. Within a few seconds it held the address 192.168.1.140, and a website opened."}
+      ]
+    },
+    {
+      "text": "The docking station or its network cable is bad",
+      "tests": [
+        {"text": "Put a coworker's laptop in the customer's docking station",
+         "outcome": "ruled_out",
+         "result": "The coworker's laptop, the same model, snapped into the customer's docking station. Its wired connection read Connected within a few seconds, with the address 192.168.1.118, and a website opened."},
+        {"text": "Test the desk's network cable with a cable tester",
+         "outcome": "ruled_out",
+         "result": "You connected both ends of the desk's network cable to the cable tester. The lights for pins 1 through 8 lit in order, one after another, on both halves of the tester."},
+        {"text": "Read the lights on the docking station's network jack with the laptop docked",
+         "outcome": "ruled_out",
+         "result": "With the customer's laptop docked, the green light on the network jack was steady and the orange light flickered. Windows listed one wired adapter, named Ethernet, with the laptop in the docking station and out of it. In plain words, the docking station passes the laptop's own network port through to the cable."}
+      ]
+    },
+    {
+      "text": "The laptop's wired network adapter has failed",
+      "tests": [
+        {"text": "Check the Ethernet adapter in Device Manager",
+         "outcome": "ruled_out",
+         "result": "Device Manager listed the Ethernet adapter under Network adapters with no warning icon on it. Its status box read: This device is working properly."},
+        {"text": "Read the adapter's status in the Windows list of network connections",
+         "outcome": "ruled_out",
+         "result": "The Ethernet entry read: Unidentified network. Its Status window showed a speed of 1.0 Gbps, and the Sent and Received counters were both climbing as you watched."},
+        {"text": "Test the laptop's own network port with a loopback plug",
+         "outcome": "ruled_out",
+         "result": "You took the laptop out of the docking station and pushed a loopback plug into its own network port. The light beside the port came on within a second and stayed on."}
+      ]
+    },
+    {
+      "text": "The DNS server setting on the laptop is wrong",
+      "tests": [
+        {"text": "Ping the office router by its numeric address, 192.168.1.1",
+         "outcome": "ruled_out",
+         "result": "You typed ping 192.168.1.1, an address made only of numbers, with no name to look up. Four lines came back, each ending: Destination host unreachable."},
+        {"text": "Open a website by its name, then by its numeric address",
+         "outcome": "ruled_out",
+         "result": "You typed the name of a news site into the browser, and the page did not open. You then typed that site's numeric address into the address bar. That page did not open either."},
+        {"text": "Ping the laptop at the next desk by its numeric address",
+         "outcome": "ruled_out",
+         "result": "You typed ping 192.168.1.118, the address of the laptop at the next desk. Four lines came back, each ending: Destination host unreachable."}
+      ]
+    },
+    {
+      "text": "The office router is blocking this laptop",
+      "tests": [
+        {"text": "Join the office Wi-Fi with the same laptop",
+         "outcome": "ruled_out",
+         "result": "With the laptop out of the docking station and joined to the office Wi-Fi, a website opened in about a second. The Wi-Fi status showed the address 192.168.1.152 and the default gateway 192.168.1.1."},
+        {"text": "Look for a blocked-devices list on the router's administration page",
+         "outcome": "ruled_out",
+         "result": "The router's Access Control page showed the setting: Off. Under it, the list of blocked devices was empty."},
+        {"text": "Find the laptop in the router's list of connected devices while it is on Wi-Fi",
+         "outcome": "ruled_out",
+         "result": "While the laptop was on the office Wi-Fi, the router's device list showed it by its computer name with the address 192.168.1.152. No block mark appeared beside it."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Set the wired adapter back to automatic addressing", "correct": true, "tool": 0, "part": 3},
+    {"text": "Replace the docking station", "tool": 3, "part": 0},
+    {"text": "Restart the office router", "tool": 3, "part": 3},
+    {"text": "Replace the network cable", "tool": 3, "part": 1},
+    {"text": "Reinstall the network adapter driver", "tool": 1, "part": 3}
+  ],
+  "tools": [
+    "Windows network adapter settings",
+    "Driver package from the laptop maker",
+    "Loopback plug",
+    "None needed"
+  ],
+  "parts": [
+    "Docking station",
+    "Cat 6 patch cable",
+    "USB-to-Ethernet adapter",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Ask the customer to have that setting put back before he leaves a client site.",
+     "best": true},
+    {"text": "Add a second manual address for the office network to the wired adapter.", "fits": [0]},
+    {"text": "Stop using the docking station at the office and stay on Wi-Fi from now on.", "fits": [0, 1]},
+    {"text": "Reserve an address for this laptop on the office router so it always gets the same one.", "fits": [0, 2]},
+    {"text": "Disable the wired adapter so that the laptop can only connect by Wi-Fi.", "fits": [0, 4]},
+    {"text": "Restart the office router each morning before the rest of the staff arrives.", "fits": [0, 2]},
+    {"text": "Order a second docking station to keep in the supply closet as a spare.", "fits": [1]},
+    {"text": "Ask the internet provider to replace the office router with a newer model.", "fits": [2]},
+    {"text": "Replace the network cables at the neighboring desks while you are there.", "fits": [3]},
+    {"text": "Check the laptop maker's site for a new network driver every month.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "The customer had already decided that the office network was the problem, and you checked before accepting it. You asked what had changed since the laptop last worked at the office, and that one question brought out a visit to a client site and a change made to the laptop there. Your follow-ups then established when the trouble began, how the laptop connects in each place, and whether the desks around his were working. Section 1.C.1 teaches this as identifying the problem: ask about changes, and find what is different between where it works and where it does not. The menus also offered questions the ticket had already answered. His message said the laptop works at home, what it shows on the screen, and what he believes is wrong. Asking again uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. The ipconfig /all listing showed DHCP Enabled: No on the wired adapter, with an address and a gateway that begin 10.20.30, while the laptop at the next desk held a 192.168.1 address handed out by the office router. Section 3.5 teaches both halves of this. A static address is typed in by hand and stays until someone changes it, and a device can only reach its router when both are on the same network. His docking station passes the laptop's own network port through, so that address was in use at his desk too. The failed ping and the working Wi-Fi are true observations, but they show only that the wired side cannot reach the router. Neither one says why.",
+    "solution": "Setting the wired adapter back to obtain its address automatically lets the office router hand it a 192.168.1 address, the same way it does for every other laptop in the room. Nothing had failed. The docking station carried a coworker's laptop, the cable passed the tester, the adapter was healthy, and the router was serving everyone else, so the other four repairs would have changed nothing.",
+    "tools": "The repair is one change in the Windows network adapter settings: the IPv4 properties of the Ethernet adapter, set to obtain an address automatically. No test instrument and no driver package is needed, since no hardware and no software had failed.",
+    "parts": "Nothing was replaced, since nothing had failed. The fault was a setting, and a setting is repaired by changing it back. A new docking station, cable, or adapter would have been money spent on parts that were working.",
+    "recommendation": "The setting was changed for a good reason: it let the customer reach a client's system. The trouble came from carrying it back to the office. Asking him to have it put back before he leaves a client site deals with that where it starts. All he has to do is ask. The other choices give up the wired connection, add settings that will fail somewhere else, or build a routine around a router that was never at fault."
+  }
+}

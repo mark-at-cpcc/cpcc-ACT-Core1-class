@@ -1,0 +1,325 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "4A",
+  "unit": 4,
+  "level": "Intermediate",
+  "title": "Wi-Fi That Quits at Lunchtime",
+  "ticket_number": "44410",
+  "draws_on": "Section 4.5",
+  "customer_name": "Keisha",
+  "scenario": [
+    ["Opened", "Wednesday, 1:25 PM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "Medium"],
+    ["Category as logged", "Wireless: intermittent connection"],
+    ["Customer", "Keisha Brown, closing coordinator"],
+    ["Business", "Title company, nine employees"],
+    ["Device", "Laptop, about two years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Network", "Office Wi-Fi from one all-in-one router. It offers a 2.4 GHz network and a 5 GHz network."],
+    ["Reported by", "Phone"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Keisha Brown, by phone",
+  "complaint": "My Wi-Fi keeps dropping and my video calls freeze. It is worst around lunch. Mornings are usually fine. I lost a lender on a closing call twice today.",
+  "facts": [
+    "The drops come in a bunch between about 11:30 and 1:00. Each one lasts a minute or two and clears by itself.",
+    "Her desk is against the break room wall.",
+    "Her laptop is joined to the network named Office-2.4. A coworker across the room, whose laptop never drops, is on Office-5G.",
+    "The Wi-Fi icon shows full bars even at the moment a drop begins."
+  ],
+  "leak_terms": ["microwave", "oven", "interference", "interfering", "interferes", "interfere"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "When does it drop? Is there a pattern to it?",
+        "a": "There is. It starts around eleven thirty and it is over by one. In that stretch it drops five or six times, a minute or two each time, and then it comes back by itself. Before eleven I almost never see it.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "Where in the office is your desk?",
+             "a": "In the back corner. My desk is pushed right up against the break room wall.",
+             "facts": [1]},
+            {"q": "What are you usually doing when it drops?",
+             "a": "Video calls, mostly. Closings with lenders and buyers. The picture freezes, and then everyone asks whether I am still there."},
+            {"q": "What does the laptop show when it drops?",
+             "a": "The little Wi-Fi fan by the clock turns into a globe for a minute. Then it turns back."},
+            {"q": "Is the connection all right in the mornings?",
+             "a": "Mornings are usually fine. That is what I told the person who answered.",
+             "known": true}
+          ],
+          [
+            {"q": "Which Wi-Fi network name is your laptop joined to?",
+             "a": "Let me look. It says Office-2.4. There is another one in the list called Office-5G. Marcus sits across the room and his never drops, so I asked him this morning. He is on the 5G one.",
+             "facts": [2]},
+            {"q": "Do you use the laptop anywhere besides your desk?",
+             "a": "I carry it to the conference room for signings. I do not remember it ever dropping in there."},
+            {"q": "Has anyone changed anything on the router lately?",
+             "a": "Not that I know of. Nobody here touches it."},
+            {"q": "Do your video calls freeze when it happens?",
+             "a": "Yes. That is the whole problem. They freeze, and I have to call back in.",
+             "known": true}
+          ],
+          [
+            {"q": "When a drop starts, how many bars does the Wi-Fi icon show?",
+             "a": "All of them. I looked the last time it happened. The bars were full, and then the whole thing went to the globe.",
+             "facts": [3]},
+            {"q": "How far is your desk from the router?",
+             "a": "The router is on a shelf in the hallway. Thirty feet from me, maybe, with one wall in between."},
+            {"q": "Do you do anything to bring the connection back?",
+             "a": "Sometimes I turn the Wi-Fi off and back on. Mostly I wait, and it comes back."},
+            {"q": "Is your phone on the office Wi-Fi as well?",
+             "a": "No. I keep my phone on its own data."}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Does it happen to anyone else in the office?",
+        "a": "Not that I have heard. Marcus sits across the room, and his has never dropped. I asked him this morning.",
+        "rounds": [
+          [
+            {"q": "Are you and Marcus joined to the same Wi-Fi network name?",
+             "a": "No. Mine says Office-2.4. He told me his is on the one called Office-5G.",
+             "facts": [2]},
+            {"q": "Does Marcus use the same kind of laptop?",
+             "a": "The same one. We both got them at the same time."},
+            {"q": "Is anyone else on video calls at midday?",
+             "a": "Marcus is on them all day. Nobody else much."},
+            {"q": "Is it worse around lunch?",
+             "a": "Yes. Lunch is the worst of it, like I said.",
+             "known": true}
+          ],
+          [
+            {"q": "Do the others work on laptops or on desktop computers?",
+             "a": "Desktops with cables, mostly. Marcus and I have the laptops."},
+            {"q": "Has anyone else complained about the internet?",
+             "a": "No. I am the only one who has said anything."},
+            {"q": "Does Marcus sit closer to the router than you do?",
+             "a": "About the same, I would say. He is on the other side of the room from me."},
+            {"q": "How many people work in the office?",
+             "a": "Nine of us.",
+             "known": true}
+          ],
+          [
+            {"q": "How long has this been going on?",
+             "a": "A few months now. I cannot tell you exactly when it began."},
+            {"q": "Could you work from another spot for a day?",
+             "a": "I could sit in the conference room, I suppose, if nobody has it booked."},
+            {"q": "Is the laptop plugged into power when it drops?",
+             "a": "Yes. It stays on the charger at my desk."},
+            {"q": "Do you know the office Wi-Fi password?",
+             "a": "The office manager has it written down. I can ask her."}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "How many bars of signal do you have right now?",
+        "a": "All of them. It was full the last time it dropped, too. I looked, and the bars were all there right up until it went to the globe.",
+        "facts": [3],
+        "rounds": [
+          [
+            {"q": "Does the number of bars change during the day?",
+             "a": "Not that I have noticed. It always looks full at my desk."},
+            {"q": "Is the router in the same room as you?",
+             "a": "No. It is on a shelf out in the hallway."},
+            {"q": "Does the laptop say it is connected right now?",
+             "a": "Yes. Right now it is fine. It usually is by this time of the afternoon."},
+            {"q": "Is this a laptop?",
+             "a": "Yes, a laptop. It is the one the company gave me.",
+             "known": true}
+          ],
+          [
+            {"q": "What time of day did it last drop?",
+             "a": "About twelve forty today. It did it five or six times between eleven thirty and one, a minute or two each time, and it has been fine since.",
+             "facts": [0]},
+            {"q": "Is there anything large between you and the hallway?",
+             "a": "A filing cabinet and one wall. That is about it."},
+            {"q": "Have you tried sitting closer to the router?",
+             "a": "No. My desk is where my monitor and my files are."},
+            {"q": "Does the Wi-Fi icon ever show fewer bars?",
+             "a": "Only when I carry the laptop out to my car."}
+          ],
+          [
+            {"q": "Do web pages load quickly when it is working?",
+             "a": "Quick enough. I have no complaints when it is up."},
+            {"q": "Are you on a video call right now?",
+             "a": "No. I am on the desk phone with you."},
+            {"q": "Does the laptop get warm?",
+             "a": "A little, on long calls. Nothing unusual."},
+            {"q": "Do the drops interrupt your video calls?",
+             "a": "Every time. That is why I am calling.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "Which 802.11 standard is your access point using?",
+        "a": "I do not know what that is.",
+        "rounds": [
+          [
+            {"q": "What channel width is the router set to?",
+             "a": "I have no idea. I do closings."},
+            {"q": "Is your adapter set to roam aggressively?",
+             "a": "I do not know what that means."},
+            {"q": "Did you change something in the wireless settings?",
+             "a": "No. I would not know where those are."},
+            {"q": "Can you log in to the router and read me the client list?",
+             "a": "I do not have a way to do that."}
+          ],
+          [
+            {"q": "Is the laptop using WPA2 or WPA3?",
+             "a": "You would have to ask whoever set it up."},
+            {"q": "Are you sure you are not just out of range?",
+             "a": "I am sitting at my own desk, where I sit every day."},
+            {"q": "What is the signal strength in dBm?",
+             "a": "It shows bars. I do not see any numbers."},
+            {"q": "Have you updated the wireless driver?",
+             "a": "I would not know how to do that."}
+          ],
+          [
+            {"q": "Is the router broadcasting on channel 6 or channel 11?",
+             "a": "I could not tell you."},
+            {"q": "Why do you take video calls on Wi-Fi at all?",
+             "a": "It is a laptop. Nobody gave me any other way to connect it."},
+            {"q": "What is your DHCP lease time?",
+             "a": "I do not know what a lease time is."},
+            {"q": "Is band steering turned on?",
+             "a": "I have never heard of that."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The break room microwave is interfering with the 2.4 GHz network",
+      "true": true,
+      "tests": [
+        {"text": "With the laptop on Office-2.4, ping the router continuously while the microwave runs for one minute",
+         "outcome": "confirmed",
+         "result": "With the laptop on Office-2.4, you started a continuous ping to the router at 192.168.1.1. Replies came back in 2 to 4 milliseconds. A coworker started the microwave in the break room. Within a few seconds most replies turned to: Request timed out, and the few that arrived took 300 to 900 milliseconds. The Wi-Fi icon showed full bars the whole time. When the microwave stopped after one minute, the replies returned to 2 to 4 milliseconds. You repeated the test once and saw the same pattern."},
+        {"text": "Read the Wi-Fi signal bars at her desk at mid-morning",
+         "outcome": "inconclusive",
+         "result": "At 10:15 the Wi-Fi icon at her desk showed all of its bars. The Wi-Fi status window listed the network as Office-2.4 and the signal quality as Excellent."},
+        {"text": "Turn the laptop's Wi-Fi off and back on during a drop",
+         "outcome": "inconclusive",
+         "result": "During a drop at 12:10 you switched Wi-Fi off and then on. The laptop rejoined Office-2.4 in about ten seconds, and a web page opened. Four minutes later the icon changed to the globe again for about a minute."}
+      ]
+    },
+    {
+      "text": "The laptop is too far from the router",
+      "tests": [
+        {"text": "Read the signal strength at her desk during a drop",
+         "outcome": "ruled_out",
+         "result": "At 12:15, while a video call was frozen, the Wi-Fi status window at her desk showed the signal quality as Excellent, with all bars lit. At 10:15 it had read the same."},
+        {"text": "Measure the distance and count the walls between her desk and the router",
+         "outcome": "ruled_out",
+         "result": "You paced about thirty feet from her desk to the router's shelf in the hallway, with one interior wall between them. The coworker across the room sat about the same distance from the router."},
+        {"text": "Compare her signal with the signal on the coworker's laptop across the room",
+         "outcome": "ruled_out",
+         "result": "Her laptop and the coworker's laptop both showed all bars. Each Wi-Fi status window listed the signal quality as Excellent."}
+      ]
+    },
+    {
+      "text": "The router is overloaded at lunch",
+      "tests": [
+        {"text": "Count the devices on the router's client list at mid-morning and at noon",
+         "outcome": "ruled_out",
+         "result": "The router's client list showed nine devices at 10:00 and nine devices at 12:05. The same nine names appeared both times."},
+        {"text": "Ask the rest of the office whether their connections slow down at noon",
+         "outcome": "ruled_out",
+         "result": "Seven coworkers reported no slowdowns at midday. The coworker across the room reported that his video calls ran through the lunch hour without freezing."},
+        {"text": "Read the processor and memory use on the router's status page at noon",
+         "outcome": "ruled_out",
+         "result": "At 12:05 the router's status page showed processor use at 6 percent and memory use at 31 percent. At 10:00 it had shown 5 percent and 30 percent."}
+      ]
+    },
+    {
+      "text": "The laptop's wireless adapter is failing",
+      "tests": [
+        {"text": "Have her work from the conference room through one lunch hour",
+         "outcome": "ruled_out",
+         "result": "She worked in the conference room from 11:30 to 1:00 on the same laptop, joined to the same network name. Her two video calls ran to the end without a freeze, and the Wi-Fi icon did not change once."},
+        {"text": "Check the wireless adapter in Device Manager",
+         "outcome": "ruled_out",
+         "result": "Device Manager listed the wireless adapter under Network adapters with no warning icon on it. Its status box read: This device is working properly."},
+        {"text": "Run the laptop maker's built-in diagnostics on the wireless adapter",
+         "outcome": "ruled_out",
+         "result": "The built-in diagnostics ran the wireless test for about two minutes. The result line read: Wireless module: Passed."}
+      ]
+    },
+    {
+      "text": "The internet service drops at midday",
+      "tests": [
+        {"text": "Watch a wired PC during one of her drops",
+         "outcome": "ruled_out",
+         "result": "At 12:12 her Wi-Fi icon changed to the globe. On the wired PC at the next desk, a streaming video kept playing, and a new web page opened in about a second."},
+        {"text": "Ping the router from her laptop during a drop",
+         "outcome": "ruled_out",
+         "result": "During the drop at 12:12 you typed ping 192.168.1.1 on her laptop. All four lines read: Request timed out. That address belongs to the router on the hallway shelf, inside the office."},
+        {"text": "Read the modem's status lights during one of her drops",
+         "outcome": "ruled_out",
+         "result": "During the drop at 12:12 the modem's Power, Online, and Link lights stayed steady. None of them blinked off or changed color."}
+      ]
+    },
+    {
+      "text": "The DHCP lease keeps expiring",
+      "tests": [
+        {"text": "Run ipconfig /all and read the lease times",
+         "outcome": "ruled_out",
+         "result": "For the Wi-Fi adapter, the Lease Obtained line showed 8:07 this morning and the Lease Expires line showed 8:07 tomorrow morning. The address was 192.168.1.124."},
+        {"text": "Read the laptop's address before a drop and after it",
+         "outcome": "ruled_out",
+         "result": "Before the 12:12 drop the laptop's address was 192.168.1.124. After the connection returned, the address was still 192.168.1.124, and the Lease Obtained line still showed 8:07 this morning."},
+        {"text": "Read the lease length on the router's administration page",
+         "outcome": "ruled_out",
+         "result": "The router's DHCP page showed a lease time of 24 hours. At 12:07 the laptop appeared in the router's list of leases with 20 hours remaining."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Move the laptop to the 5 GHz network", "correct": true, "tool": 0, "part": 3},
+    {"text": "Replace the laptop's wireless adapter", "tool": 1, "part": 0},
+    {"text": "Replace the router", "tool": 2, "part": 1},
+    {"text": "Add a Wi-Fi range extender", "tool": 2, "part": 2},
+    {"text": "Assign the laptop a static IP address", "tool": 0, "part": 3}
+  ],
+  "tools": [
+    "Windows Wi-Fi settings",
+    "Phillips screwdriver and ESD wrist strap",
+    "Web setup page of the new device",
+    "None needed"
+  ],
+  "parts": [
+    "Wireless adapter card",
+    "Replacement router",
+    "Range extender",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Have the laptop forget the old network so it cannot switch back.",
+     "best": true},
+    {"text": "Ask the staff not to use the microwave during business hours.", "fits": [0]},
+    {"text": "Move the router to a shelf in the break room so it sits closer to her desk.", "fits": [0, 3]},
+    {"text": "Hide the network name so that fewer devices try to join it.", "fits": [0, 2]},
+    {"text": "Shorten the DHCP lease on the router so the laptop renews its address more often.", "fits": [0, 4]},
+    {"text": "Buy a faster internet plan so that video calls have more room.", "fits": [0, 2]},
+    {"text": "Keep a spare wireless adapter card in the supply closet for this laptop.", "fits": [1]},
+    {"text": "Replace the router every two years so that it never gets old.", "fits": [2]},
+    {"text": "Add a second range extender at the other end of the office.", "fits": [3]},
+    {"text": "Give every laptop in the office a static IP address of its own.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "You asked for the pattern first, and the pattern told you where to look: a run of short drops between eleven thirty and one, and almost none before. Then you asked where she sits, which network name her laptop is joined to, and what the signal looked like when a drop began. Timing, place, and settings are what Section 1.C.1 means by identifying the problem before forming a theory. The menus also offered questions the ticket had already answered. She had said that mornings are fine, that lunch is the worst of it, and that her video calls freeze. Asking again uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. Replies from the router stopped while the microwave ran and came back when it stopped, twice, with the signal bars full the whole time. A microwave oven puts out radio noise in the same 2.4 GHz band that Office-2.4 uses, and Section 4.5 names microwaves under the symptom intermittent wireless connection. Full bars at mid-morning and a connection that returns after Wi-Fi is switched off and on are both true, but neither one tests for interference. Signal strength measures how strong the router is at her desk. It does not measure what other radio signals are in the room.",
+    "solution": "Moving the laptop to Office-5G takes it off the band the microwave disturbs. Section 4.5 teaches that 5 GHz has less interference at the cost of range, and thirty feet with one wall is well inside that range. The adapter worked through a lunch hour in the conference room, the router was serving nine devices without strain, the signal was already full, and the address never changed, so none of the other four repairs touches the fault.",
+    "tools": "The whole repair is done in Windows Wi-Fi settings: choose Office-5G from the list of networks, enter the password, and connect. Nothing is opened and no new device is set up, so no hand tools and no setup page are needed.",
+    "parts": "Nothing is replaced. The laptop and the router both already support 5 GHz, so the fix is a choice between two networks that are already there. A new adapter, router, or extender would have been money spent on equipment that was working.",
+    "recommendation": "Windows remembers every network it has joined and rejoins whichever one it finds. As long as Office-2.4 is on the laptop's list, the laptop can rejoin it, and the lunchtime drops would return with nobody knowing why. Having the laptop forget that network removes that chance. The other choices ask a whole office to change its habits around one desk, put the router where it helps no one else, or change settings that had nothing to do with the fault."
+  }
+}

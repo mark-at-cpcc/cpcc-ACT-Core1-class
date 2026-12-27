@@ -1,0 +1,326 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "5A",
+  "unit": 5,
+  "level": "Intermediate",
+  "title": "Plugged In All Day and Still Running Down",
+  "ticket_number": "45502",
+  "draws_on": "Section 5.5 and Section 1.5",
+  "customer_name": "Angela",
+  "scenario": [
+    ["Opened", "Tuesday, 3:20 PM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "Medium"],
+    ["Category as logged", "Laptop: battery replacement requested"],
+    ["Customer", "Angela Ruiz, real estate agent"],
+    ["Business", "Real estate office, twelve agents and staff"],
+    ["Device", "Company laptop, about two years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Charging", "USB-C"],
+    ["Reported by", "Text message"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Angela Ruiz, by text message",
+  "complaint": "My laptop battery has gone bad. It is plugged in all day and by three o'clock it is almost dead. Can I get a new battery? I have showings all week and I need it to last.",
+  "facts": [
+    "The charger that came with the laptop was lost on a trip two weeks ago. She has been using the small charger from her phone.",
+    "Windows shows a slow charger notice when she plugs the laptop in.",
+    "Away from power, the battery still lasts about as long as it always did.",
+    "Left plugged in overnight with the lid closed, the laptop reaches 100 percent."
+  ],
+  "leak_terms": ["watt", "watts", "wattage", "65 W", "20 W", "underpowered"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "Tell me about the charger you are using. Is it the one that came with the laptop?",
+        "a": "No. I left that one in a hotel room about two weeks ago. I have been using the little white one from my phone. The plug fits and the laptop shows the charging symbol, so I figured it was fine.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "Does Windows show any message when you plug that charger in?",
+             "a": "Yes, down by the clock. It pops up and says: Slow charger. I close it. The battery symbol still shows the plug, so I did not think much of it.",
+             "facts": [1]},
+            {"q": "How does the phone charger compare in size with the one you lost?",
+             "a": "It is tiny. A little cube. The old one was a brick about the size of a deck of cards."},
+            {"q": "Where do you usually work with the laptop?",
+             "a": "At my desk in the mornings, then out at showings, then back at my desk."},
+            {"q": "Is the laptop plugged in while you work at your desk?",
+             "a": "All day. That is what makes no sense to me.",
+             "known": true}
+          ],
+          [
+            {"q": "When you are away from power, how long does the battery last compared with a few months ago?",
+             "a": "About the same as it always has. I get five hours or so at an open house, the same as last year. It is at my desk, plugged in, that it goes down.",
+             "facts": [2]},
+            {"q": "What do you run on the laptop during the day?",
+             "a": "Listings, email, video calls with clients, and a lot of browser tabs."},
+            {"q": "How low does it get by the end of the day?",
+             "a": "Ten or fifteen percent by three. Some days it warns me and I have to stop."},
+            {"q": "How old is the laptop?",
+             "a": "About two years. The office bought it for me when I started.",
+             "known": true}
+          ],
+          [
+            {"q": "If you leave it plugged in overnight with the lid closed, where is the battery in the morning?",
+             "a": "At a hundred percent. Every morning it is full. Then I start working, and it slides down all day.",
+             "facts": [3]},
+            {"q": "Does the laptop get hot while it is plugged in?",
+             "a": "Warm on the bottom during video calls. Nothing that worries me."},
+            {"q": "Is the charging symbol on the battery icon while it is plugged in?",
+             "a": "Yes. The little plug is there the whole time, even while the number goes down."},
+            {"q": "Do you still have the box the laptop came in?",
+             "a": "No. That is long gone."}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "How long does the battery last when you are not plugged in at all?",
+        "a": "Five hours or so. That part has not changed. It is about what I have always gotten at an open house.",
+        "facts": [2],
+        "rounds": [
+          [
+            {"q": "Does the battery percentage ever jump around or drop all at once?",
+             "a": "No. It goes down a little at a time, nice and even."},
+            {"q": "Has the laptop ever shut off with charge still showing?",
+             "a": "No. It has never shut off by itself."},
+            {"q": "Is the bottom of the laptop bulging or lifting off the desk?",
+             "a": "No. It sits flat. All four feet touch."},
+            {"q": "Do you want the battery replaced?",
+             "a": "That is what I asked for, yes. A new battery.",
+             "known": true}
+          ],
+          [
+            {"q": "Does the battery fill up if you leave it charging overnight?",
+             "a": "Yes. With the lid closed, it is at a hundred percent by morning.",
+             "facts": [3]},
+            {"q": "How do you use the laptop at an open house?",
+             "a": "A sign-in sheet, the listing, and a slideshow of the house. Nothing heavy."},
+            {"q": "Do you shut the laptop down between showings?",
+             "a": "I just close the lid."},
+            {"q": "Is the screen brightness turned all the way up?",
+             "a": "About three quarters. I have never changed it."}
+          ],
+          [
+            {"q": "Has the battery ever been replaced?",
+             "a": "No. It is the one the laptop came with."},
+            {"q": "Has the laptop been dropped or bumped lately?",
+             "a": "No. It rides in a padded bag."},
+            {"q": "Have you noticed the laptop running slower lately?",
+             "a": "No. It is as quick as ever."},
+            {"q": "Is the battery nearly empty by mid-afternoon?",
+             "a": "By three, yes. That is when I texted you.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Does it charge at all, for example overnight?",
+        "a": "Overnight, yes. I leave it plugged in with the lid closed, and it is at a hundred percent in the morning.",
+        "facts": [3],
+        "rounds": [
+          [
+            {"q": "What time do you plug it in at night?",
+             "a": "Around nine, when I finish my email."},
+            {"q": "At night, do you shut the laptop down or only close the lid?",
+             "a": "I close the lid. I never shut it down."},
+            {"q": "Do you plug it into the same outlet at night as during the day?",
+             "a": "No. At home it is the kitchen counter. At work it is the strip under my desk."},
+            {"q": "Is it plugged in during the workday too?",
+             "a": "All day long. And it still runs down.",
+             "known": true}
+          ],
+          [
+            {"q": "Does the laptop show any message about charging when you plug it in?",
+             "a": "A little box by the clock. It says: Slow charger. Then it goes away.",
+             "facts": [1]},
+            {"q": "Does the battery number go up at all while you work at your desk?",
+             "a": "No. It only goes down. Slower than when it is unplugged, maybe, but down."},
+            {"q": "Is the laptop hot in the morning after charging all night?",
+             "a": "No. It is cool."},
+            {"q": "Do you use the laptop while it charges at home?",
+             "a": "No. Once I close it for the night, I am done."}
+          ],
+          [
+            {"q": "Have you tried a different outlet at the office?",
+             "a": "I moved it to the outlet by the window last week. No difference."},
+            {"q": "Does anyone else in the office have the same model of laptop?",
+             "a": "Two or three of the other agents do, I think."},
+            {"q": "Is the power strip under your desk switched on?",
+             "a": "Yes. My monitor and my lamp are on it, and they work."},
+            {"q": "Does the laptop charge through a USB-C plug?",
+             "a": "Yes. The small oval one.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "How many charge cycles does the battery report?",
+        "a": "How would I know that?",
+        "rounds": [
+          [
+            {"q": "What is the battery's full charge capacity?",
+             "a": "I have no idea what that is."},
+            {"q": "Did you let the battery run all the way down too often?",
+             "a": "I use it the way I have always used it."},
+            {"q": "Can you run a battery report from the command line?",
+             "a": "I sell houses. I do not know what that is."},
+            {"q": "Is the laptop set to the balanced power plan?",
+             "a": "I have never changed anything like that."}
+          ],
+          [
+            {"q": "Is your USB-C port negotiating power delivery?",
+             "a": "I do not know what that means."},
+            {"q": "Have you been charging it the wrong way?",
+             "a": "I plug it in. I do not know another way to do it."},
+            {"q": "What is the firmware version of the battery controller?",
+             "a": "I could not tell you."},
+            {"q": "Is battery saver configured to start at twenty percent?",
+             "a": "If it is, I did not set it."}
+          ],
+          [
+            {"q": "Did you calibrate the battery after you got the laptop?",
+             "a": "Nobody ever told me to."},
+            {"q": "Which power profile is active in the firmware?",
+             "a": "I do not know what a power profile is."},
+            {"q": "Why did you wait until the battery was almost dead to tell us?",
+             "a": "It was fine this morning. It gets like this every afternoon."},
+            {"q": "Are the battery cells lithium-ion or lithium-polymer?",
+             "a": "It is whatever came inside it."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The charger does not supply enough wattage for this laptop",
+      "true": true,
+      "tests": [
+        {"text": "Read the output printed on the charger and compare it with the input printed on the laptop",
+         "outcome": "confirmed",
+         "result": "The small print on the charger read: Output 20 W. The label on the bottom of the laptop read: Input 65 W. In plain words, the charger was built to supply less than a third of what the laptop was built to take in. With the charger connected and a video call running, the battery fell from 62 percent to 55 percent in thirty minutes, and Windows showed the notice: Slow charger."},
+        {"text": "Plug the charger into a different wall outlet",
+         "outcome": "inconclusive",
+         "result": "You moved the charger from the power strip to a wall outlet across the room. The charging symbol appeared on the battery icon within two seconds. With the same video call running, the battery percentage kept falling at the same pace as before."},
+        {"text": "Leave the laptop charging overnight with the lid closed",
+         "outcome": "inconclusive",
+         "result": "The laptop went on the charger at 9:00 PM at 12 percent, with the lid closed. At 7:00 AM the battery icon read 100 percent, and the charging symbol was still showing."}
+      ]
+    },
+    {
+      "text": "The battery is worn out",
+      "tests": [
+        {"text": "Run the laptop's built-in battery health check",
+         "outcome": "ruled_out",
+         "result": "The battery health check finished in about a minute. It reported the full charge capacity at 91 percent of the design capacity, and the condition line read: Good."},
+        {"text": "Time the battery from full on a normal working load, unplugged",
+         "outcome": "ruled_out",
+         "result": "Unplugged at 100 percent with email, a browser, and a video call running, the laptop reached 10 percent after 4 hours and 50 minutes. The maker's sheet for this model lists about 5 hours for that kind of use."},
+        {"text": "Inspect the laptop's case for swelling",
+         "outcome": "ruled_out",
+         "result": "The laptop sat flat on the desk with all four feet touching. The bottom cover had no bulge, the trackpad clicked evenly, and the lid closed without a gap."}
+      ]
+    },
+    {
+      "text": "The charging port is damaged or dirty",
+      "tests": [
+        {"text": "Inspect the USB-C port with a light and check how the plug fits",
+         "outcome": "ruled_out",
+         "result": "Under a flashlight the port's center tab was straight and its contacts were bright, with no lint packed inside. The plug clicked in firmly and did not wobble."},
+        {"text": "Move the plug gently in the port while watching the battery icon",
+         "outcome": "ruled_out",
+         "result": "You moved the plug gently up, down, and side to side for a minute. The charging symbol stayed on the battery icon the whole time and did not flicker."},
+        {"text": "Move the charger to the laptop's second USB-C port",
+         "outcome": "ruled_out",
+         "result": "You moved the charger to the USB-C port on the other side of the laptop. The charging symbol appeared within two seconds, and Windows showed the notice: Slow charger."}
+      ]
+    },
+    {
+      "text": "A runaway program is draining the battery",
+      "tests": [
+        {"text": "Open Task Manager and sort the list by power usage",
+         "outcome": "ruled_out",
+         "result": "With her usual programs open and no call running, the processor stood at about 3 percent. Every line in the Power usage column read Very low, and no program stayed at the top of the list."},
+        {"text": "Read the battery usage by app in Windows Settings",
+         "outcome": "ruled_out",
+         "result": "For the past week, the Battery usage page listed the browser at 38 percent, the video call program at 31 percent, and email at 9 percent. Every other program was at 3 percent or less."},
+        {"text": "Close every program and read the processor and disk use in Task Manager",
+         "outcome": "ruled_out",
+         "result": "With every program closed, Task Manager showed the processor at 1 to 2 percent and the disk at 0 percent. No background process rose above 1 percent during five minutes of watching."}
+      ]
+    },
+    {
+      "text": "The USB-C cable is damaged",
+      "tests": [
+        {"text": "Use a known-good USB-C cable with the same charger",
+         "outcome": "ruled_out",
+         "result": "With a known-good cable from the help desk kit on her charger, the charging symbol appeared at once. Windows showed the notice: Slow charger, and with a video call running the battery percentage kept falling."},
+        {"text": "Inspect the cable and both of its plugs",
+         "outcome": "ruled_out",
+         "result": "The cable's jacket had no kinks, cuts, or flattened spots along its length. Both plugs were straight, and their metal shells were clean and bright."},
+        {"text": "Flex the cable gently along its length while watching the battery icon",
+         "outcome": "ruled_out",
+         "result": "You flexed the cable slowly from one end to the other. The charging symbol stayed on the battery icon the whole time."}
+      ]
+    },
+    {
+      "text": "The wall outlet or the power strip is dead",
+      "tests": [
+        {"text": "Plug a lamp into the same power strip",
+         "outcome": "ruled_out",
+         "result": "A desk lamp plugged into the next socket on the strip lit at full brightness and stayed lit. The switch on the strip glowed red."},
+        {"text": "Read the battery icon with the charger connected at her desk",
+         "outcome": "ruled_out",
+         "result": "With the charger in the power strip and the plug in the laptop, the battery icon showed the charging symbol. The text beside it read: Plugged in."},
+        {"text": "Plug the charger straight into a wall outlet",
+         "outcome": "ruled_out",
+         "result": "With the charger in the wall outlet behind her desk, the charging symbol appeared within two seconds. The laptop behaved the same as it had on the power strip."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Provide a charger with the wattage the laptop requires", "correct": true, "tool": 3, "part": 0},
+    {"text": "Replace the battery", "tool": 0, "part": 1},
+    {"text": "Clean the charging port", "tool": 1, "part": 3},
+    {"text": "Replace the USB-C cable", "tool": 3, "part": 2},
+    {"text": "Reinstall Windows", "tool": 2, "part": 3}
+  ],
+  "tools": [
+    "Precision screwdriver set and plastic pry tool",
+    "Non-metal pick and compressed air",
+    "Windows installation USB drive",
+    "None needed"
+  ],
+  "parts": [
+    "65 W USB-C power adapter",
+    "Laptop battery",
+    "USB-C cable",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Put the laptop's asset tag on the replacement so the two stay together.",
+     "best": true},
+    {"text": "Turn on battery saver and leave it on all day, plugged in or not.", "fits": [0, 1]},
+    {"text": "Tell the customer to charge the laptop only while it is shut down.", "fits": [0, 3]},
+    {"text": "Order a spare battery so that a fresh one is always available.", "fits": [0, 1]},
+    {"text": "Dim the screen to its lowest setting so that the battery drains more slowly.", "fits": [0, 4]},
+    {"text": "Replace the laptop, since a two-year-old model is due for a newer one.", "fits": [0, 2]},
+    {"text": "Have the battery replaced every year from now on.", "fits": [1]},
+    {"text": "Blow out both ports with compressed air at the start of every month.", "fits": [2]},
+    {"text": "Buy cables in packs of three so that a spare is always in the bag.", "fits": [3]},
+    {"text": "Reinstall Windows twice a year to keep the laptop running fast.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "You asked about the charger before anything else, and the answer changed the whole ticket: the original was lost two weeks ago, and a phone charger has been used in its place. Then you checked that story three ways: a notice from Windows, how long the battery lasts away from power, and what happens overnight. Section 5.5 calls this starting at the wall. Power is checked first, before the battery and long before software. The menus also offered questions the ticket had already answered. She had said the laptop is plugged in all day, and the ticket gives its age. Asking again uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. The charger is marked 20 W and the laptop is marked 65 W, and Windows said the same thing in two words: Slow charger. Section 1.5 teaches wattage as total output capacity and warns that undersizing produces faults that look like everything except a power problem. Here it looked like a worn battery. A second outlet changes nothing about what the charger can supply, and a full battery after a night with the lid closed shows only that 20 W is enough for a laptop that is asleep. Neither one measures the charger against a working load.",
+    "solution": "A charger rated for the laptop's 65 W input ends the shortfall: the laptop runs and the battery fills at the same time. The battery held 91 percent of its design capacity, the port and the cable carried power without a flicker, no program was misbehaving, and the outlet was live. Replacing, cleaning, or reinstalling any of those would have cost time and money and left a 20 W charger feeding a 65 W laptop.",
+    "tools": "A charger plugs in by hand, so no tools are needed, and nothing on the laptop is opened. The screwdriver set and the pry tool are for a battery swap, and that battery was healthy.",
+    "parts": "The one part is a 65 W USB-C power adapter, matching the input printed on the laptop. USB-C plugs all look alike, but the chargers behind them do not all supply the same power. The rating on the label is what counts, and the shape of the plug tells you nothing.",
+    "recommendation": "This fault began when a charger and its laptop were separated. An asset tag on the new charger marks it as part of this laptop, so it is easier to keep track of and harder to swap for a look-alike. The other choices treat a battery that was never the problem, slow the customer's work down, or replace a laptop that is healthy."
+  }
+}

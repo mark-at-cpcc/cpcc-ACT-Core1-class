@@ -1,0 +1,328 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "5B",
+  "unit": 5,
+  "level": "High",
+  "title": "The Virtual Machine That Stopped Starting",
+  "ticket_number": "45549",
+  "draws_on": "Section 5.5 and Section 1.5",
+  "customer_name": "Chris",
+  "scenario": [
+    ["Opened", "Tuesday, 10:35 AM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "Medium"],
+    ["Category as logged", "Software: reinstall requested"],
+    ["Customer", "Chris Lawson, bookkeeper"],
+    ["Business", "Landscaping company, eleven employees"],
+    ["Device", "Desktop PC, about three years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Software", "A Type 2 hypervisor. An older accounting program runs in a Windows 10 virtual machine."],
+    ["Reported by", "Email"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Chris Lawson, by email",
+  "complaint": "The virtual computer I use for our old accounting program will not start. It gives an error about hardware acceleration. It worked last week. I already uninstalled and reinstalled the virtual machine program and that did not fix it.",
+  "facts": [
+    "Last Thursday the PC maker's update tool installed a BIOS update, and the PC restarted itself.",
+    "The virtual machine failed the very next time he opened it after that update.",
+    "The error says that virtualization support (VT-x) is not available.",
+    "Everything else on the PC works, and a second, rarely used virtual machine fails the same way."
+  ],
+  "leak_terms": ["default", "defaults", "disabled", "turned off", "switched off"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "Was anything installed or updated on this PC after the virtual machine last worked?",
+        "a": "One thing, now that I think about it. Last Thursday the update program from the company that made the PC popped up and said a BIOS update was ready. I clicked Install. The PC restarted itself, showed a progress bar on a black screen, and came back up.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "When did you next open the virtual machine after that update?",
+             "a": "Friday morning, to enter the week's invoices. That was the first time I opened it after the update, and it was the first time it failed. It has failed every time since.",
+             "facts": [1]},
+            {"q": "Did the update finish, or did it show an error?",
+             "a": "It finished. It said the update was successful, and then Windows came up like normal."},
+            {"q": "Did the update tool install anything else that day?",
+             "a": "Not that it showed me. Only that one item."},
+            {"q": "Did the virtual machine work last week?",
+             "a": "Yes. Like I wrote, it worked last week. Wednesday for certain.",
+             "known": true}
+          ],
+          [
+            {"q": "When the virtual machine fails to start, what does the error say, word for word?",
+             "a": "I have it on the screen. It says: Hardware acceleration is not available. Under that: Virtualization support, VT-x, is not available on this computer.",
+             "facts": [2]},
+            {"q": "How far does the virtual machine get before the error appears?",
+             "a": "Nowhere. I press Start, and the error box is there in a second. I never see the Windows 10 logo."},
+            {"q": "Is the accounting data stored inside the virtual machine?",
+             "a": "Yes. Eight years of books. That is why I am being careful."},
+            {"q": "Have you tried reinstalling the virtual machine program?",
+             "a": "Yes, on Monday. I said so in my email. It took an hour and changed nothing.",
+             "known": true}
+          ],
+          [
+            {"q": "Do you have a second virtual machine, and does it start?",
+             "a": "There is one more, an old test copy I almost never open. I tried it just now. Same error. Everything else on the PC is fine: email, the browser, my spreadsheets.",
+             "facts": [3]},
+            {"q": "How much does the office depend on the old accounting program?",
+             "a": "Payroll runs out of it every other Friday. This Friday is one of those."},
+            {"q": "Who set up the virtual machine originally?",
+             "a": "The IT person we used to have. He left about two years ago."},
+            {"q": "Which operating system runs inside the virtual machine?",
+             "a": "Windows 10. The accounting program will not run on anything newer.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "What is the exact wording of the error message?",
+        "a": "It says: Hardware acceleration is not available. Then a second line: Virtualization support, VT-x, is not available on this computer.",
+        "facts": [2],
+        "rounds": [
+          [
+            {"q": "Does the error have a number or a code with it?",
+             "a": "No number. Only those two lines and an OK button."},
+            {"q": "Does the error come up right away or after a wait?",
+             "a": "Right away. Within a second of pressing Start."},
+            {"q": "Has this error ever appeared before?",
+             "a": "Never. Not in the three years I have used this setup."},
+            {"q": "Does the error mention hardware acceleration?",
+             "a": "Yes. That is the first line of it, like I wrote.",
+             "known": true}
+          ],
+          [
+            {"q": "Do you get the same error from any other virtual machine?",
+             "a": "There is an old test copy I never use. I just tried it. Same two lines. The rest of the PC works fine, by the way.",
+             "facts": [3]},
+            {"q": "Can you open the virtual machine program itself?",
+             "a": "Yes. The program opens and lists both virtual machines. The error only comes when I press Start."},
+            {"q": "Did you change any setting inside the virtual machine program?",
+             "a": "No. I do not go into its settings."},
+            {"q": "Is there a Details button on the error box?",
+             "a": "There is. It opens a long page of text that I cannot follow."}
+          ],
+          [
+            {"q": "Have you restarted the PC since the error first appeared?",
+             "a": "Several times. No change."},
+            {"q": "Does the PC itself start up normally?",
+             "a": "Yes. Windows 11 comes up the way it always does."},
+            {"q": "Have you had any trouble with the PC's display?",
+             "a": "No. Both monitors are fine."},
+            {"q": "Did reinstalling the program change the error?",
+             "a": "No. The same error before and after, as I said.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Do the other programs on the computer work normally?",
+        "a": "Yes. Email, the browser, the spreadsheets, the printer. All fine. I also have an old test virtual machine I never use, and I tried it this morning. It fails the same way.",
+        "facts": [3],
+        "rounds": [
+          [
+            {"q": "Is the PC slower than usual?",
+             "a": "No. It is as fast as ever."},
+            {"q": "Has the PC shown any warnings about memory or disk space?",
+             "a": "No warnings. Nothing like that."},
+            {"q": "Does the accounting program run anywhere else in the office?",
+             "a": "No. Only inside that virtual machine on my PC."},
+            {"q": "Is the old accounting program the one inside the virtual machine?",
+             "a": "Yes. That is the whole reason the virtual machine exists.",
+             "known": true}
+          ],
+          [
+            {"q": "What does the screen say when the virtual machine will not start?",
+             "a": "Two lines. Hardware acceleration is not available. And then: Virtualization support, VT-x, is not available on this computer.",
+             "facts": [2]},
+            {"q": "How often do you use the test virtual machine?",
+             "a": "Once a year, maybe. It is a leftover from when we were setting things up."},
+            {"q": "Do you back up the virtual machine?",
+             "a": "It copies itself to an external drive every Friday night."},
+            {"q": "Does anyone else use this PC?",
+             "a": "No. It is mine."}
+          ],
+          [
+            {"q": "Is the PC still under warranty?",
+             "a": "I believe so. We bought the long plan."},
+            {"q": "Is Windows 11 up to date on the PC?",
+             "a": "I think so. It has not asked me for anything lately."},
+            {"q": "How much memory does the PC have?",
+             "a": "Sixteen, I think. I remember the number sixteen from when we bought it."},
+            {"q": "Did the virtual machine work before this week?",
+             "a": "Yes. It worked last week.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "Is that a Type 1 or a Type 2 hypervisor?",
+        "a": "It is the one the last IT person installed.",
+        "known": true,
+        "rounds": [
+          [
+            {"q": "How many virtual CPUs are assigned to the guest?",
+             "a": "I do not know what that means."},
+            {"q": "Did you delete something from the virtual machine's folder?",
+             "a": "No. I never go into that folder."},
+            {"q": "Is nested paging enabled in the VM's settings?",
+             "a": "I could not tell you."},
+            {"q": "Which virtual disk format is the guest using?",
+             "a": "I have no idea."}
+          ],
+          [
+            {"q": "Is Hyper-V turned on in Windows Features?",
+             "a": "I do not know what that is."},
+            {"q": "Why did you reinstall it before calling us?",
+             "a": "It seemed like the obvious thing to try. I was trying to save you a trip."},
+            {"q": "What chipset is on the motherboard?",
+             "a": "I would have to open the case, and I am not going to do that."},
+            {"q": "Are the guest additions installed?",
+             "a": "You would have to ask the fellow who set it up."}
+          ],
+          [
+            {"q": "Can you export the VM's log and email it to me?",
+             "a": "I do not know where it keeps a log."},
+            {"q": "Is the processor an Intel or an AMD?",
+             "a": "I could not say. There was a sticker on the front, but it wore off."},
+            {"q": "Did you assign too much memory to the guest?",
+             "a": "I have never assigned anything to anything."},
+            {"q": "Is the host running in S mode?",
+             "a": "I do not know what S mode is."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "Virtualization extensions are turned off in firmware",
+      "true": true,
+      "tests": [
+        {"text": "Read the Virtualization line in Task Manager, then check the setting in firmware setup",
+         "outcome": "confirmed",
+         "result": "In Task Manager, under Performance and then CPU, the Virtualization line read: Disabled. You restarted the PC and pressed the setup key during the standby period. In firmware setup, on the Advanced page, the line Virtualization Technology (VT-x) read: Disabled. In plain words, the processor feature that virtual machines depend on was switched off at the level below Windows."},
+        {"text": "Uninstall and reinstall the hypervisor, then start the virtual machine",
+         "outcome": "inconclusive",
+         "result": "The uninstall and the fresh install each finished without an error. On its first start, the virtual machine showed the same two lines: Hardware acceleration is not available. Virtualization support, VT-x, is not available on this computer."},
+        {"text": "Create a new, empty virtual machine and start it",
+         "outcome": "inconclusive",
+         "result": "You created a new virtual machine with no disk attached and pressed Start. The same two-line error appeared within a second, before the new virtual machine showed any screen of its own."}
+      ]
+    },
+    {
+      "text": "The virtual machine's disk file is corrupted",
+      "tests": [
+        {"text": "Start a new virtual machine that has no disk file attached",
+         "outcome": "ruled_out",
+         "result": "A new virtual machine with no disk file attached showed the same two-line error within a second of pressing Start. It had no disk file to read."},
+        {"text": "Run the hypervisor's check on the virtual disk file",
+         "outcome": "ruled_out",
+         "result": "The hypervisor's disk tool checked the accounting machine's disk file from start to finish in about four minutes. Its last line read: No errors found."},
+        {"text": "Open the virtual disk file in the hypervisor's disk tool and list its contents",
+         "outcome": "ruled_out",
+         "result": "The disk tool opened the 61 GB disk file and listed the folders inside it, among them Windows, Users, and the accounting program's folder. The file was last changed on Wednesday of last week at 4:52 PM."}
+      ]
+    },
+    {
+      "text": "The host PC does not have enough free memory",
+      "tests": [
+        {"text": "Compare free memory in Task Manager with the memory assigned to the virtual machine",
+         "outcome": "ruled_out",
+         "result": "Task Manager showed 16 GB of memory installed, with 11 GB available. The virtual machine's settings page showed 4 GB assigned to it."},
+        {"text": "Close every other program and start the virtual machine again",
+         "outcome": "ruled_out",
+         "result": "With every other program closed, Task Manager showed 13 GB of memory available. The virtual machine showed the same two-line error within a second of pressing Start."},
+        {"text": "Run the Windows memory diagnostic on the host",
+         "outcome": "ruled_out",
+         "result": "The Windows memory diagnostic ran both of its passes, which took about twenty minutes. Its report read: No memory errors were detected."}
+      ]
+    },
+    {
+      "text": "The host drive is full",
+      "tests": [
+        {"text": "Check free space on the drive that holds the virtual machine",
+         "outcome": "ruled_out",
+         "result": "File Explorer showed the drive that holds the virtual machine with 212 GB free of 476 GB. The bar under the drive was blue and less than half filled."},
+        {"text": "Read the size of the virtual machine's folder and the limit on its disk file",
+         "outcome": "ruled_out",
+         "result": "The virtual machine's folder held 63 GB in all. Its settings page listed 80 GB as the largest size its disk file is allowed to reach."},
+        {"text": "Look for low disk space warnings in Windows Storage settings",
+         "outcome": "ruled_out",
+         "result": "Storage settings showed no warning for any drive. The line for the main drive read: 212 GB free. The Recycle Bin and the temporary files together held less than 1 GB."}
+      ]
+    },
+    {
+      "text": "The hypervisor program is damaged",
+      "tests": [
+        {"text": "Run the installer's repair check on the fresh installation",
+         "outcome": "ruled_out",
+         "result": "The installer's repair check on Monday's fresh installation ended with the line: All files verified. On Start, the virtual machine then showed the same two-line error."},
+        {"text": "Open the hypervisor and work through its menus",
+         "outcome": "ruled_out",
+         "result": "The hypervisor opened in three seconds and listed both virtual machines. Its settings pages, its file menu, and its disk tool each opened without an error message."},
+        {"text": "Install the hypervisor's newest version over the current one",
+         "outcome": "ruled_out",
+         "result": "The newest version installed over the current one without an error, and the About box showed the new version number. On Start, the virtual machine showed the same two-line error."}
+      ]
+    },
+    {
+      "text": "A Windows update is blocking the hypervisor",
+      "tests": [
+        {"text": "Read the Windows Update history for the past two weeks",
+         "outcome": "ruled_out",
+         "result": "Windows Update history listed no quality update, feature update, or driver update in the past two weeks. The only entries were daily definition updates for the built-in antivirus."},
+        {"text": "Check whether a Windows virtualization feature has been switched on",
+         "outcome": "ruled_out",
+         "result": "In Windows Features, the boxes for Hyper-V, Virtual Machine Platform, and Windows Hypervisor Platform were all empty. None of the three was installed."},
+        {"text": "Uninstall the newest Windows update and start the virtual machine",
+         "outcome": "ruled_out",
+         "result": "The newest Windows update on the list had been installed three weeks earlier. You uninstalled it and restarted the PC. On Start, the virtual machine showed the same two-line error."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Turn virtualization extensions back on in firmware setup", "correct": true, "tool": 0, "part": 3},
+    {"text": "Rebuild the virtual machine", "tool": 3, "part": 3},
+    {"text": "Add memory to the host", "tool": 2, "part": 0},
+    {"text": "Reinstall Windows on the host", "tool": 1, "part": 3},
+    {"text": "Remove the firmware update", "tool": 0, "part": 3}
+  ],
+  "tools": [
+    "Firmware (UEFI) setup",
+    "Windows 11 installation USB drive",
+    "Phillips screwdriver and ESD wrist strap",
+    "Windows 10 installation image"
+  ],
+  "parts": [
+    "Memory module",
+    "Solid-state drive",
+    "CMOS battery",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Write this PC's required settings in the asset notes for the next visit.",
+     "best": true},
+    {"text": "Tell the customer never to install a firmware update on this PC again.", "fits": [0, 4]},
+    {"text": "Reinstall the hypervisor after every update, whatever kind of update it is.", "fits": [0, 1]},
+    {"text": "Add memory to the host so the virtual machine has more room to start.", "fits": [0, 2]},
+    {"text": "Move the accounting program to a Type 1 hypervisor on a new server.", "fits": [0, 1]},
+    {"text": "Turn off Secure Boot so that firmware changes cannot block the hypervisor.", "fits": [0, 4]},
+    {"text": "Rebuild the virtual machine completely at the start of every year.", "fits": [1]},
+    {"text": "Double the host's memory again when the next version of Windows arrives.", "fits": [2]},
+    {"text": "Reinstall Windows on the host once a year to keep it clean.", "fits": [3]},
+    {"text": "Uninstall the PC maker's update tool so that nothing can be offered again.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "The customer asked for a reinstall and had already tried one. You asked a better question: what was installed or updated after the last good day. That brought out a BIOS update the customer had not connected to the problem at all. Your follow-ups tied the first failure to that update, got the exact wording of the error, and showed that a second virtual machine fails the same way while the rest of the PC works. Section 1.C.1 teaches the question about changes as the most useful one in troubleshooting, and it matters most when the customer does not think the change is related. The menus also offered questions the ticket had already answered. His email said it worked last week and that he had reinstalled the program, and the ticket names the operating system inside the virtual machine. Asking again uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. Task Manager reported Virtualization: Disabled, and firmware setup showed the setting itself switched off. Section 1.5 lists virtualization extensions, VT-x or AMD-V, among the common firmware settings and notes that they are commonly disabled by default. A firmware update can return every setting to its default, and that is what happened here on Thursday. Section 5.5 teaches that the hypervisor is the layer that creates and manages virtual machines, and it cannot do that without those extensions. Reinstalling the hypervisor and starting an empty virtual machine both repeat the error. They show that the fault is not in the program or in the virtual machine's files, but neither one looks at the firmware.",
+    "solution": "Turning the virtualization setting back on in firmware setup restores exactly what the update took away, and both virtual machines start again. Nothing inside the virtual machine was harmed, the host had memory and disk space to spare, and the hypervisor was a fresh install. Rebuilding the virtual machine or reinstalling Windows would have put eight years of books at risk for no gain. Removing the update would have traded current firmware for old firmware to avoid changing one setting.",
+    "tools": "The setting is found in firmware (UEFI) setup, which is reached by pressing the setup key during the standby period at power-on, as Section 1.5 describes. No installation media and no hand tools are needed, since nothing is reinstalled and the case stays closed.",
+    "parts": "Nothing is replaced. The fault was one setting. Memory, a drive, or a CMOS battery would each have been a part bought for a PC that had no failed part.",
+    "recommendation": "This PC needs one firmware setting that most PCs can do without, and nobody had written that down. The next firmware update, or the next technician, could switch it off again. A line in the asset notes turns a morning of troubleshooting into a two-minute fix. The other choices block updates the PC should have, repeat work that fixed nothing, or spend money on hardware the fault never touched."
+  }
+}
