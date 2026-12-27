@@ -1,0 +1,326 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "6A",
+  "unit": 6,
+  "level": "Intermediate",
+  "title": "Print That Rubs Off",
+  "ticket_number": "46603",
+  "draws_on": "Section 6.5 and Section 2.5",
+  "customer_name": "Lorraine",
+  "scenario": [
+    ["Opened", "Thursday, 11:15 AM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "Medium"],
+    ["Category as logged", "Printer: print quality"],
+    ["Customer", "Lorraine Petty, front office coordinator"],
+    ["Business", "Dance studio, six employees"],
+    ["Device", "Desktop PC with a color laser printer attached by USB"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Printer", "About one year old. Used by the front office only."],
+    ["Reported by", "Phone"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Lorraine Petty, by phone",
+  "complaint": "We are printing recital certificates and the print wipes right off with my thumb. Black smudges on everything. This printer is only a year old, and the recital is Saturday.",
+  "facts": [
+    "Ordinary letters on regular paper come out fine, including one printed this morning.",
+    "The trouble began with the heavy card stock that was bought for the certificates.",
+    "Nobody changed anything in the print window. Its paper type line still says Plain.",
+    "The print comes out sharp and in the right places. It smears only when it is rubbed."
+  ],
+  "leak_terms": ["media type", "media setting", "mismatch", "does not match", "temperature", "heat"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "Does this happen on everything you print, or only on the certificates?",
+        "a": "Only the certificates. I printed a letter to a parent this morning on regular paper, and it was perfect. I rubbed it just now to be sure. Nothing came off.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "What are the certificates printed on?",
+             "a": "Heavy card stock. I bought a pack of it just for the recital, the thick cream-colored kind. Yesterday was the first time we ever put it in this printer, and that is when the smearing started.",
+             "facts": [1]},
+            {"q": "How many certificates do you need to print?",
+             "a": "Eighty-four. One for every dancer."},
+            {"q": "Was the letter you printed this morning in black or in color?",
+             "a": "Both. Black text, with our logo in purple at the top."},
+            {"q": "How old is the printer?",
+             "a": "A year. We bought it last summer, like I said.",
+             "known": true}
+          ],
+          [
+            {"q": "When you print a certificate, what does the paper type line in the print window say?",
+             "a": "Let me open it. It says Plain. Nobody here changes anything in that window. We just press Print.",
+             "facts": [2]},
+            {"q": "Which tray do you load the card stock into?",
+             "a": "The main tray, the same drawer the regular paper goes in. I take the regular paper out first."},
+            {"q": "Which program are the certificates made in?",
+             "a": "The word processor. It is a template the owner made years ago."},
+            {"q": "Is the printer connected to your computer by a cable?",
+             "a": "Yes. A cable from the printer to the back of my computer.",
+             "known": true}
+          ],
+          [
+            {"q": "Before anyone touches a certificate, how does the print on it look?",
+             "a": "It looks beautiful. The names are sharp, the gold border is where it belongs, and nothing is missing. It is only when a finger goes across it that it smears.",
+             "facts": [3]},
+            {"q": "Does the printer make any unusual noise with the card stock?",
+             "a": "It sounds a little slower pulling it in. No grinding or anything like that."},
+            {"q": "Has any certificate jammed in the printer?",
+             "a": "One, yesterday. I pulled it out the front, and it has been fine since."},
+            {"q": "Does the print come off when you rub it?",
+             "a": "Right off. That is exactly the problem.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "When did you first notice the smudging?",
+        "a": "Yesterday afternoon, when we started on the certificates. The first few off the printer smeared as soon as we stacked them.",
+        "rounds": [
+          [
+            {"q": "Was anything different about the paper for those first certificates?",
+             "a": "Yes. They are on heavy card stock I bought for the recital. Yesterday was the first time that paper ever went into this printer.",
+             "facts": [1]},
+            {"q": "Who printed the first ones?",
+             "a": "I did, with one of the teachers helping me stack."},
+            {"q": "Had the printer been used earlier that day?",
+             "a": "All morning. Class schedules and a few letters. No trouble."},
+            {"q": "Are the certificates for the recital?",
+             "a": "Yes. The recital is Saturday. That is what they are for.",
+             "known": true}
+          ],
+          [
+            {"q": "Did you turn the printer off and on after you saw the smudges?",
+             "a": "I did, last night and again this morning. It did not help."},
+            {"q": "Did the smudging get worse as you printed more?",
+             "a": "No. Every one of them was the same."},
+            {"q": "Did you stop printing once you noticed?",
+             "a": "After about ten. I did not want to waste the good paper."},
+            {"q": "Had the printer ever smudged before yesterday?",
+             "a": "Never. Not once in the year we have had it."}
+          ],
+          [
+            {"q": "Have you printed anything since the certificates?",
+             "a": "A letter to a parent this morning, on regular paper. That one came out fine. Nothing rubbed off.",
+             "facts": [0]},
+            {"q": "Was a new toner cartridge put in recently?",
+             "a": "No. They are the ones that came with it. The screen says they are about half full."},
+            {"q": "Did anyone move the printer this week?",
+             "a": "No. It has been on the same table since we bought it."},
+            {"q": "Do the smudges come off on your hands?",
+             "a": "On my thumb, yes. Black, every time.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Is the printer showing an error or a warning light?",
+        "a": "No. The screen on it says Ready, and the light is green.",
+        "rounds": [
+          [
+            {"q": "How does the print look when a certificate first comes out?",
+             "a": "Sharp and clean. Everything is where it should be. It only smears when somebody rubs it.",
+             "facts": [3]},
+            {"q": "Does the printer's screen show the toner levels?",
+             "a": "Four little bars. They are all about half."},
+            {"q": "Has the printer shown a jam message this week?",
+             "a": "Once, yesterday. I pulled the sheet out and pressed OK."},
+            {"q": "Is it a color printer?",
+             "a": "Yes. A color laser.",
+             "known": true}
+          ],
+          [
+            {"q": "Is there a maintenance message anywhere in the printer's menu?",
+             "a": "I looked through the menu. I did not see anything like that."},
+            {"q": "Does the green light blink while it prints?",
+             "a": "It blinks while the pages come out and then goes steady."},
+            {"q": "Are there loose black specks inside the paper tray?",
+             "a": "No. The tray is clean."},
+            {"q": "Does the printer sound normal when it starts up?",
+             "a": "The same whir and click it has always made."}
+          ],
+          [
+            {"q": "Does the printer's own test page print cleanly?",
+             "a": "I have never printed one. I would not know where to find it."},
+            {"q": "Is the printer plugged straight into the wall?",
+             "a": "Into a power strip, along with my computer."},
+            {"q": "Has the printer been dropped or bumped?",
+             "a": "No. Nobody touches it but me."},
+            {"q": "Is the printer about a year old?",
+             "a": "Yes. A year this summer.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "What is the page count on the fuser?",
+        "a": "The what?",
+        "rounds": [
+          [
+            {"q": "Is the transfer belt seated correctly?",
+             "a": "I do not know what that is."},
+            {"q": "Did someone on your staff break the printer?",
+             "a": "Nobody broke anything. We are trying to print certificates."},
+            {"q": "Which print language is the driver using, PCL or PostScript?",
+             "a": "I could not tell you."},
+            {"q": "What is the printer's duty cycle?",
+             "a": "I have no idea what that means."}
+          ],
+          [
+            {"q": "Have you run a calibration cycle?",
+             "a": "I do not know how to do that."},
+            {"q": "Did you buy the cheapest toner you could find?",
+             "a": "It is the toner that came in the box with the printer."},
+            {"q": "Is the fuser a 110-volt unit?",
+             "a": "I do not know what a fuser is."},
+            {"q": "What is the firmware version of the printer?",
+             "a": "I would not know where to look for that."}
+          ],
+          [
+            {"q": "Is the drum past its rated life?",
+             "a": "I do not know what the drum is or how long it lasts."},
+            {"q": "Why did you keep printing after the first one smeared?",
+             "a": "I thought it only needed to dry."},
+            {"q": "What is the print resolution set to, in dots per inch?",
+             "a": "I have never looked at that."},
+            {"q": "Are the developer units seated?",
+             "a": "I do not know what those are."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The paper type setting does not match the card stock",
+      "true": true,
+      "tests": [
+        {"text": "Print one certificate with the paper type set to Heavy",
+         "outcome": "confirmed",
+         "result": "In the print window you changed the paper type from Plain to Heavy and printed one certificate on the card stock. The printer paused a few seconds longer than usual before it pulled the sheet in. The print was sharp. You rubbed the names and the border hard with your thumb, and nothing smeared or came off. A certificate printed a minute earlier, with the setting on Plain, smeared at the first rub."},
+        {"text": "Print the printer's own test page on plain paper",
+         "outcome": "inconclusive",
+         "result": "The printer's test page came out on plain paper in about fifteen seconds. Its text and its color bars were sharp, and rubbing them with a thumb left the page clean."},
+        {"text": "Take out the black toner cartridge, rock it, and put it back",
+         "outcome": "inconclusive",
+         "result": "You removed the black cartridge, rocked it side to side five times, and clicked it back in. The next certificate came out sharp, and its print smeared when rubbed, the same as before."}
+      ]
+    },
+    {
+      "text": "The fuser is failing",
+      "tests": [
+        {"text": "Rub a plain-paper page fresh from the same printer",
+         "outcome": "ruled_out",
+         "result": "A letter on plain paper came out of the printer, and you rubbed it at once with your thumb. The text and the logo stayed exactly as printed, and your thumb stayed clean."},
+        {"text": "Print twenty plain pages in a row and rub the first and the last",
+         "outcome": "ruled_out",
+         "result": "Twenty plain pages printed without a pause. You rubbed page one and page twenty. Neither one smeared, and neither left a mark on your thumb."},
+        {"text": "Look for a fuser or service message on the printer's display",
+         "outcome": "ruled_out",
+         "result": "The display read Ready. The Supplies page in the printer's menu listed the fuser at 91 percent of its life remaining, with no service message."}
+      ]
+    },
+    {
+      "text": "The toner cartridge is defective",
+      "tests": [
+        {"text": "Remove the black cartridge and inspect it and the space around it",
+         "outcome": "ruled_out",
+         "result": "The cartridge had no cracks, and its shutter moved freely. The space it sits in was clean, with no spilled toner on the floor of the printer or on the cartridge itself."},
+        {"text": "Read the toner levels on the printer's display",
+         "outcome": "ruled_out",
+         "result": "The display showed four bars, one for each color. Each bar stood at about half."},
+        {"text": "Print a plain-paper page with large blocks of black and of each color",
+         "outcome": "ruled_out",
+         "result": "The blocks of black, cyan, magenta, and yellow printed solid and even from edge to edge on plain paper. None of them smeared when rubbed."}
+      ]
+    },
+    {
+      "text": "The printer driver is wrong or corrupted",
+      "tests": [
+        {"text": "Compare a printed certificate with the same certificate on the screen",
+         "outcome": "ruled_out",
+         "result": "Every name, the gold border, and the studio's logo sat on the printed certificate exactly where they sat on the screen. No character was garbled, and nothing was missing or out of place."},
+        {"text": "Check the printer in Device Manager",
+         "outcome": "ruled_out",
+         "result": "Device Manager listed the printer under Print queues by its model name, with no warning icon on it. Its status box read: This device is working properly."},
+        {"text": "Print a Windows test page on plain paper",
+         "outcome": "ruled_out",
+         "result": "The Windows test page printed on plain paper with its logo, its text, and its list of driver files all sharp and in place. Rubbing the page left it clean."}
+      ]
+    },
+    {
+      "text": "The card stock is damp",
+      "tests": [
+        {"text": "Print on a sheet from a sealed, unopened pack",
+         "outcome": "ruled_out",
+         "result": "You opened a sealed pack of the same card stock and printed one certificate on the top sheet. The print was sharp, and it smeared at the first rub of a thumb."},
+        {"text": "Feel and flex sheets from the open pack",
+         "outcome": "ruled_out",
+         "result": "The sheets from the open pack were flat, stiff, and dry to the touch. None was wavy or curled at the edges, and they fanned apart without sticking."},
+        {"text": "Ask where and how the card stock has been stored",
+         "outcome": "ruled_out",
+         "result": "The open pack had been kept in its wrapper on a shelf in the front office, an air-conditioned room, since it was bought four days earlier."}
+      ]
+    },
+    {
+      "text": "The imaging drum is damaged",
+      "tests": [
+        {"text": "Look for a mark that repeats at a fixed interval down the page",
+         "outcome": "ruled_out",
+         "result": "You laid three certificates side by side. No spot, line, or smudge appeared at the same place on all three, and nothing repeated at a regular spacing down any one page."},
+        {"text": "Print a full page of solid gray on plain paper",
+         "outcome": "ruled_out",
+         "result": "The page of solid gray printed even from top to bottom on plain paper. It had no streaks, no light patches, and no repeated marks."},
+        {"text": "Inspect the surface of the imaging drum",
+         "outcome": "ruled_out",
+         "result": "With the cartridge out, the drum's green surface was smooth and evenly colored under a flashlight. It had no scratches, nicks, or fingerprints."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Change the paper type setting to match the card stock", "correct": true, "tool": 0, "part": 3},
+    {"text": "Replace the fuser", "tool": 1, "part": 0},
+    {"text": "Replace the toner cartridge", "tool": 3, "part": 1},
+    {"text": "Reinstall the printer driver", "tool": 2, "part": 3},
+    {"text": "Replace the imaging drum", "tool": 3, "part": 2}
+  ],
+  "tools": [
+    "Printing preferences in Windows",
+    "Phillips screwdriver and ESD wrist strap",
+    "Driver package from the printer maker",
+    "None needed"
+  ],
+  "parts": [
+    "Fuser assembly",
+    "Toner cartridge",
+    "Imaging drum",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Save a print preset for these certificates so the staff can pick it by name.",
+     "best": true},
+    {"text": "Print each certificate twice so that a clean copy is always available.", "fits": [0, 2]},
+    {"text": "Tell the staff to let each certificate sit for an hour before anyone handles it.", "fits": [0, 3]},
+    {"text": "Schedule a fuser replacement for the end of the recital season.", "fits": [0, 1]},
+    {"text": "Raise the toner density setting so that more toner goes onto each page.", "fits": [0, 2]},
+    {"text": "Have every certificate laminated as soon as it comes out of the printer.", "fits": [0, 4]},
+    {"text": "Order a second fuser now so that a spare is on the shelf.", "fits": [1]},
+    {"text": "Switch to a different brand of toner for the next order.", "fits": [2]},
+    {"text": "Check the printer maker's site for a new driver before every big print job.", "fits": [3]},
+    {"text": "Replace the imaging drum once a year whether or not it shows wear.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "You began by finding out how much of the printing was affected, and the answer narrowed everything: plain letters were fine, and only the certificates smeared. Then you asked what the certificates are printed on, what the print window is set to, and how the print looks before anyone touches it. Section 6.5 teaches this as reading a symptom: establish exactly what fails and what does not before you form a theory. The menus also offered questions the ticket had already answered. She had told you that the print rubs off and that the printer is a year old, and the ticket says it is attached by a cable. Asking again uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. With the paper type set to Heavy, the same printer, the same toner, and the same card stock produced a certificate that would not smear. Section 6.5 lists two causes for toner that rubs off: a fuser that is not reaching temperature, or the wrong media type selected. Section 2.5 explains why the setting matters. Fusing is the step that melts toner into the page, and a thicker sheet needs more heat than the Plain setting gives it. A clean test page on plain paper shows that the fuser works on plain paper, which the morning's letter had already shown. Rocking the cartridge changes nothing about fusing. Neither one tests the setting.",
+    "solution": "Changing the paper type to match the card stock tells the printer to slow down and put more heat into the thicker sheet, and the toner bonds. Section 6.5 gives the order: verify that the media setting matches what is loaded, then evaluate the fuser. The fuser, the toner, the driver, and the drum all produced perfect plain pages, so replacing or reinstalling any of them would have cost money and left the certificates smearing.",
+    "tools": "The setting is in the printing preferences that open from the print window in Windows. No hand tools are needed, since the printer is never opened. A driver package is for a driver that is wrong, and this one was putting every character in its place.",
+    "parts": "Nothing is replaced. The printer was working exactly as it was told to. A fuser, a cartridge, or a drum would each have been a good part swapped for another good part.",
+    "recommendation": "The setting will be wrong again the next time someone loads card stock, unless the right choice is easy to find. A preset saved under a name the staff will recognize makes the correct setting a single choice in the print window, and plain paper keeps its own setting. The other choices work around smearing that no longer happens, change a setting that was never the problem, or replace a part that has most of its life left."
+  }
+}

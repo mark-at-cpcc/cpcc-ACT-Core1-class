@@ -1,0 +1,325 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "7B",
+  "unit": 7,
+  "level": "High",
+  "title": "The Trackpad That Is Hard to Click",
+  "ticket_number": "47756",
+  "draws_on": "Section 6.5 and Section 5.5",
+  "customer_name": "Walter",
+  "scenario": [
+    ["Opened", "Tuesday, 2:10 PM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "Low"],
+    ["Category as logged", "Laptop: mouse settings"],
+    ["Customer", "Walter Greene, bookkeeper"],
+    ["Business", "Self-employed. Works from a home office."],
+    ["Device", "Laptop, about four years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Connection", "Home Wi-Fi"],
+    ["Reported by", "Phone"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Walter Greene, by phone",
+  "complaint": "My trackpad is hard to click and the pointer jumps around by itself sometimes. I think a setting got changed. Can you fix the mouse settings?",
+  "facts": [
+    "The laptop no longer sits flat. It rocks on the desk when he types.",
+    "The trackpad sits higher on one side, and a gap has opened along the front edge of the palm rest.",
+    "It has grown worse over several weeks. The laptop stays plugged in day and night and runs warm.",
+    "A plug-in mouse works perfectly."
+  ],
+  "leak_terms": ["battery", "batteries", "swollen", "swelling", "swell", "bulge", "bulging", "bulged", "expanded"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "Before we look at settings, tell me about the laptop itself. Does the case look or feel any different?",
+        "a": "Funny you ask. It does not sit flat anymore. It rocks a little on the desk when I type, like a table with one short leg. I folded a piece of cardboard and put it under one corner.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "Look closely at the trackpad and the area around it. What do you see?",
+             "a": "Now that I look, the trackpad is not level. The left side sits higher than the right. And there is a gap along the front edge of the palm rest that I could slide a business card into.",
+             "facts": [1]},
+            {"q": "Which corner did you put the cardboard under?",
+             "a": "The front right. That seemed to steady it."},
+            {"q": "Has the laptop been dropped, or has anything been spilled on it?",
+             "a": "No. It has not left this desk in two years."},
+            {"q": "Is the trackpad hard to click?",
+             "a": "Yes. That is what I called about. I have to press hard, and sometimes it does not click at all.",
+             "known": true}
+          ],
+          [
+            {"q": "How long has it been like this, and is it changing?",
+             "a": "Three or four weeks, and it gets a little worse every week. I should say the laptop stays plugged in all day and all night, and it runs warm. It always has.",
+             "facts": [2]},
+            {"q": "What do you use the laptop for?",
+             "a": "Bookkeeping for six clients. Spreadsheets and the accounting site."},
+            {"q": "Is the laptop on a hard desk or on something soft?",
+             "a": "A wooden desk. Nothing under it but the cardboard."},
+            {"q": "Does the pointer move by itself?",
+             "a": "Sometimes, yes. It jumps across the screen when I am not touching anything.",
+             "known": true}
+          ],
+          [
+            {"q": "If you plug in a regular mouse, does the pointer behave?",
+             "a": "I have an old one in the drawer. Give me a second. Yes. With the mouse it goes exactly where I point, and the buttons click fine.",
+             "facts": [3]},
+            {"q": "Does the keyboard feel any different?",
+             "a": "The keys near the bottom feel a little stiff. I had not thought about it until now."},
+            {"q": "Does the lid close all the way?",
+             "a": "It closes, but it does not sit as tight at the front as it used to."},
+            {"q": "Do you think a setting was changed?",
+             "a": "That was my guess. I do not know what else would do it.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Does a plug-in mouse work normally?",
+        "a": "I dug one out of the drawer to check. It works perfectly. The pointer goes where I point, and the buttons click.",
+        "facts": [3],
+        "rounds": [
+          [
+            {"q": "With the mouse plugged in, does the pointer still jump by itself?",
+             "a": "Now and then, if my hand is resting near the trackpad. With my hands off the laptop, no."},
+            {"q": "Is the mouse wired, or does it have a small receiver?",
+             "a": "It has a wire. It is an old one."},
+            {"q": "Could you work with that mouse for a few days?",
+             "a": "I could. I would rather have the trackpad fixed."},
+            {"q": "Is the trackpad the part that is hard to click?",
+             "a": "Yes. The trackpad. The mouse buttons are fine.",
+             "known": true}
+          ],
+          [
+            {"q": "Does tapping on the trackpad work, even when clicking does not?",
+             "a": "Tapping works most of the time. It is pressing down that is hard."},
+            {"q": "When did the clicking first get hard?",
+             "a": "A few weeks back. I did not write it down."},
+            {"q": "Have you cleaned the trackpad?",
+             "a": "I wiped it with a cloth last week. No change."},
+            {"q": "Is the pointer speed the same as it used to be?",
+             "a": "As far as I can tell. It is the jumping that bothers me."}
+          ],
+          [
+            {"q": "Does the pointer jump more while you are typing?",
+             "a": "Yes, now that you mention it. Mostly while I type."},
+            {"q": "Do you rest your palms on the laptop when you type?",
+             "a": "I suppose I do. Everybody does."},
+            {"q": "Have you used this mouse with the laptop before?",
+             "a": "Years ago. I stopped when I got used to the trackpad."},
+            {"q": "Do you want the mouse settings looked at?",
+             "a": "Yes. That is what I asked for.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "When did this start, and is it getting worse?",
+        "a": "Three or four weeks ago. And yes, it is worse now than when it started. At first it was only a stiff click now and then.",
+        "rounds": [
+          [
+            {"q": "Is the laptop plugged in most of the time?",
+             "a": "All of the time. Day and night, for two years now. It runs warm, too. And as I said, this has been getting worse for weeks.",
+             "facts": [2]},
+            {"q": "Did anything happen around the time it started?",
+             "a": "Nothing I can point to. No new programs, no drops, no spills."},
+            {"q": "Is it worse at any particular time of day?",
+             "a": "Later in the day, maybe. I could not swear to it."},
+            {"q": "Does the pointer jump around sometimes?",
+             "a": "Sometimes. Like I told you.",
+             "known": true}
+          ],
+          [
+            {"q": "Did Windows install updates around the time it started?",
+             "a": "It updates itself whenever it likes. I did not notice anything special."},
+            {"q": "Has anyone else used the laptop?",
+             "a": "My grandson played a game on it last month. That is the only time."},
+            {"q": "Did the trouble come on suddenly or little by little?",
+             "a": "Little by little. Each week a bit stiffer."},
+            {"q": "Have you restarted the laptop lately?",
+             "a": "Every Monday morning. It does not help."}
+          ],
+          [
+            {"q": "Does it happen in every program?",
+             "a": "Everywhere. The spreadsheet, the browser, the desktop."},
+            {"q": "Have you changed anything in the mouse settings yourself?",
+             "a": "No. I would not know where they are. That is why I think somebody else did."},
+            {"q": "Do you use the laptop anywhere besides your desk?",
+             "a": "No. It stays right here."},
+            {"q": "How old is the laptop?",
+             "a": "Four years this spring.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "What driver version is the trackpad using?",
+        "a": "I could not tell you.",
+        "rounds": [
+          [
+            {"q": "Is palm rejection enabled?",
+             "a": "I do not know what that is."},
+            {"q": "Did someone else get into your settings and change them?",
+             "a": "Not that I know of. That is what I want you to find out."},
+            {"q": "Is it a precision touchpad?",
+             "a": "It is the one that came on the laptop."},
+            {"q": "What is the pointer acceleration set to?",
+             "a": "I have no idea."}
+          ],
+          [
+            {"q": "Have you tried rolling back the HID driver?",
+             "a": "I do not know what that means."},
+            {"q": "Are you sure you are not pressing in the wrong spot?",
+             "a": "I have used this laptop for four years. I know where to press."},
+            {"q": "Is tap-to-click toggled on in the registry?",
+             "a": "I would not know where to look."},
+            {"q": "What is the polling rate of the touchpad?",
+             "a": "I do not understand the question."}
+          ],
+          [
+            {"q": "Did you install any pointer utilities?",
+             "a": "I do not install anything. I do books."},
+            {"q": "Is the firmware up to date on the touchpad controller?",
+             "a": "I could not say."},
+            {"q": "Why did you not call sooner?",
+             "a": "It was only a nuisance until this week."},
+            {"q": "Does the touchpad show up under Human Interface Devices?",
+             "a": "I do not know what those are."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The battery is swollen and is pressing on the trackpad from underneath",
+      "true": true,
+      "tests": [
+        {"text": "Power the laptop off, unplug it, set it on a flat table, and look at the case without pressing on it",
+         "outcome": "confirmed",
+         "result": "With the laptop powered off and unplugged on a flat table, the front right corner sat about three millimeters off the surface, and the laptop rocked at a touch. The bottom cover was bowed outward under the palm rest. The seam along the front edge of the palm rest had opened, and through the gap a dark, rounded shape could be seen pushing up from inside. The left edge of the trackpad stood higher than the right. You did not press on any of it."},
+        {"text": "Update the trackpad driver from the laptop maker's site",
+         "outcome": "inconclusive",
+         "result": "The newest trackpad driver installed without an error, and the laptop restarted. The click was as stiff as before, and within ten minutes the pointer moved twice with no hand on the trackpad."},
+        {"text": "Clean the surface of the trackpad with a dry cloth",
+         "outcome": "inconclusive",
+         "result": "You wiped the trackpad with a dry microfiber cloth until it was free of smudges. The click was as stiff as before, and the pointer still moved by itself now and then."}
+      ]
+    },
+    {
+      "text": "A trackpad setting was changed",
+      "tests": [
+        {"text": "Review the touchpad settings in Windows",
+         "outcome": "ruled_out",
+         "result": "In Touchpad settings, the cursor speed sat at the middle mark, tap to click was on, and two-finger scrolling was on. Each line matched the factory settings listed in the laptop maker's guide."},
+        {"text": "Restore the touchpad settings to their defaults and try the click",
+         "outcome": "ruled_out",
+         "result": "You pressed Reset under Touchpad settings. Nothing on the page changed. The click took the same hard press as before, and the pointer moved by itself once in the next five minutes."},
+        {"text": "Check the Mouse settings for swapped buttons and pointer options",
+         "outcome": "ruled_out",
+         "result": "In Mouse settings, the primary button was Left and the pointer speed sat at the middle mark. No pointer trail and no snap-to option was switched on."}
+      ]
+    },
+    {
+      "text": "The trackpad driver is corrupted",
+      "tests": [
+        {"text": "Check the trackpad in Device Manager",
+         "outcome": "ruled_out",
+         "result": "Device Manager listed the touchpad under Human Interface Devices with no warning icon on it. Its status box read: This device is working properly."},
+        {"text": "Uninstall the trackpad driver and let Windows install it again",
+         "outcome": "ruled_out",
+         "result": "The driver was removed, and after a restart Windows installed it again by itself. The click was as stiff as before, and the pointer wandered once while your hands were off the laptop."},
+        {"text": "Start Windows in Safe Mode and try the trackpad",
+         "outcome": "ruled_out",
+         "result": "In Safe Mode, with only the basic drivers loaded, the click took the same hard press. The pointer moved by itself twice in ten minutes."}
+      ]
+    },
+    {
+      "text": "The trackpad itself is worn out",
+      "tests": [
+        {"text": "Run the laptop maker's built-in trackpad diagnostic",
+         "outcome": "ruled_out",
+         "result": "The diagnostic asked you to trace four lines and a circle, and the pointer followed your finger along each one. Its report read: Tracking passed. Buttons passed. It listed no fault code."},
+        {"text": "Tap and swipe on every part of the trackpad's surface",
+         "outcome": "ruled_out",
+         "result": "Light taps registered on every part of the surface, from corner to corner. Two-finger scrolling worked from edge to edge, and the pointer followed a slow circle without a skip."},
+        {"text": "Look at the trackpad's surface and edges under a bright light",
+         "outcome": "ruled_out",
+         "result": "Under a bright light the surface had an even matte finish, with no shiny or worn patch. The right edge sat level with the palm rest. The left edge sat about a millimeter above it."}
+      ]
+    },
+    {
+      "text": "Malware is moving the pointer",
+      "tests": [
+        {"text": "Run a full antivirus scan",
+         "outcome": "ruled_out",
+         "result": "The full scan ran for 48 minutes and checked about 410,000 files. Its report read: No threats found."},
+        {"text": "Watch the pointer in firmware setup, before Windows starts",
+         "outcome": "ruled_out",
+         "result": "In firmware setup, which runs before Windows loads, the pointer moved across the screen twice in five minutes with no hand on the trackpad."},
+        {"text": "Review the installed programs and the startup items for anything unfamiliar",
+         "outcome": "ruled_out",
+         "result": "The list of installed programs held nothing added in the past year. The startup list held four items, each from the laptop's maker or from the accounting site's sync tool."}
+      ]
+    },
+    {
+      "text": "A wireless mouse receiver is sending stray input",
+      "tests": [
+        {"text": "Look for a receiver and remove every USB device",
+         "outcome": "ruled_out",
+         "result": "No receiver was in any port. You unplugged the wired mouse and a flash drive, which left every port empty. In the next ten minutes the pointer moved by itself three times."},
+        {"text": "Turn Bluetooth off and watch the pointer",
+         "outcome": "ruled_out",
+         "result": "The Bluetooth list held no paired mouse. With Bluetooth turned off in Windows, the pointer still moved by itself twice in ten minutes."},
+        {"text": "Check Device Manager for more than one pointing device",
+         "outcome": "ruled_out",
+         "result": "With every USB device removed, Device Manager listed a single pointing device: the built-in touchpad."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Replace the battery", "correct": true, "tool": 0, "part": 0},
+    {"text": "Replace the trackpad", "tool": 0, "part": 1},
+    {"text": "Reinstall the trackpad driver", "tool": 1, "part": 3},
+    {"text": "Restore the default mouse settings", "tool": 3, "part": 3},
+    {"text": "Reinstall Windows", "tool": 2, "part": 3}
+  ],
+  "tools": [
+    "Precision screwdriver set and plastic pry tool",
+    "Driver installer from the laptop maker",
+    "Windows installation USB drive",
+    "None needed"
+  ],
+  "parts": [
+    "Replacement battery",
+    "Trackpad assembly",
+    "Bottom cover",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Take the old part to a local recycling drop-off site that accepts it.",
+     "best": true},
+    {"text": "Keep working on the laptop with a plug-in mouse until the new part arrives.", "fits": [0, 1]},
+    {"text": "Press the trackpad back into place and tape the bottom cover down flat.", "fits": [0, 1]},
+    {"text": "Keep the laptop on its charger so that the battery always stays full.", "fits": [0]},
+    {"text": "Put the old battery in the office trash, since it no longer has any use.", "fits": [0]},
+    {"text": "Mail the old battery back to its maker in a regular padded envelope.", "fits": [0]},
+    {"text": "Order a second trackpad so that a spare is ready for next time.", "fits": [1]},
+    {"text": "Check the laptop maker's site for a new trackpad driver every month.", "fits": [2]},
+    {"text": "Write down the mouse settings so they can be put back if they change.", "fits": [3]},
+    {"text": "Reinstall Windows once a year to keep the pointer running smoothly.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "The customer asked for a settings change, and you looked at the laptop first. One question about the case brought out that it no longer sits flat. Your follow-ups found a trackpad that is no longer level, a gap along the palm rest, weeks of slow worsening on a laptop that never leaves its charger, and a plug-in mouse that works perfectly. Section 5.5 teaches the habit: a physical inspection comes before a software fix. The menus also offered questions the ticket had already answered. He had told you that the click is hard, that the pointer jumps, and that he suspects a setting. Asking again uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. A bottom cover bowed outward, a seam opened along the palm rest, and a trackpad lifted on one edge are the signs Section 6.5 names in its danger box: a lithium-ion battery that has visibly expanded, is separating a case seam, or is lifting a trackpad. The stiff click and the wandering pointer are that pressure reaching the trackpad from below. The test itself was the safe one: powered off, unplugged, and looked at without pressing. A new driver and a clean surface change nothing underneath the trackpad, so neither one could settle anything.",
+    "solution": "Replacing the battery removes the pressure, and it removes a hazard. Section 6.5 is direct about it: a bulging battery is removed from service immediately. Power the laptop down, stop charging it, and do not press on or puncture the cell. The settings were untouched, the driver was sound, the trackpad tracked perfectly, and Windows was never involved, since the pointer wandered before Windows loaded. A new trackpad would have been pushed out of place by the same battery.",
+    "tools": "The bottom cover comes off with a precision screwdriver set, and a plastic pry tool releases its clips without a metal edge near the cell. The laptop is powered off and unplugged first. Nothing is pressed, bent, or forced, since a swollen cell must never be punctured.",
+    "parts": "The part is a replacement battery made for this model. The trackpad and the bottom cover are not replaced. Once the pressure is gone the trackpad sits level again, and the cover can be checked for fit when it goes back on.",
+    "recommendation": "A swollen lithium-ion battery is still a hazard after it comes out of the laptop. It does not go in the trash, and it does not go in the mail. A drop-off site that accepts such batteries is the safe place for it, and Section 6.5 says to follow your organization's disposal procedure. The other choices keep a hazard in service, put pressure on it, keep charging it, or hand it to people who do not know what it is."
+  }
+}

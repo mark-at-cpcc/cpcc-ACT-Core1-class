@@ -1,0 +1,326 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "7A",
+  "unit": 7,
+  "level": "Intermediate",
+  "title": "It Charges, but the Monitors Stay Dark",
+  "ticket_number": "47701",
+  "draws_on": "Section 2.5, Section 5.5, and Section 6.5",
+  "customer_name": "Naomi",
+  "scenario": [
+    ["Opened", "Wednesday, 9:05 AM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "Medium"],
+    ["Category as logged", "Docking station: no display"],
+    ["Customer", "Naomi Feld, paralegal"],
+    ["Business", "Law office, eight employees"],
+    ["Device", "Company laptop, about two years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Desk setup", "USB-C docking station with two monitors, a keyboard, and a mouse"],
+    ["Reported by", "Chat message"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Naomi Feld, by chat message",
+  "complaint": "Since Monday, when I dock my laptop both monitors say No Signal. I do not understand it. It all worked last week, and I have not changed anything on the computer.",
+  "facts": [
+    "The cable between the dock and the laptop was swapped on Monday. The dock's own cable went home in her bag.",
+    "The replacement is a thin cable that came with a phone.",
+    "The laptop charges through the dock, and the keyboard and mouse on the dock work. Only the monitors fail.",
+    "A monitor plugged straight into the laptop's HDMI port works."
+  ],
+  "leak_terms": ["carry video", "carries video", "rated for video", "charge-only", "charging cable", "phone cable"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "It worked last week. What is different about the setup since then, even something small?",
+        "a": "Something small? Well, the cable. The one that goes from the dock to my laptop went home in my laptop bag on Friday, and it is still there. On Monday I found another one in my desk drawer that fits, so I have been using that.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "Tell me about the cable from your drawer. Where did it come from?",
+             "a": "It came with a phone I had a couple of years ago. It is white and a lot thinner than the one from the dock. The ends are the same shape, so it plugs right in.",
+             "facts": [1]},
+            {"q": "Where is the dock's own cable now?",
+             "a": "On my kitchen table, I think. Still in the bag."},
+            {"q": "Did anything else change over the weekend?",
+             "a": "Not that I know of. Same desk, same dock, same monitors."},
+            {"q": "Did both monitors work last week?",
+             "a": "Yes. All last week, right through Friday.",
+             "known": true}
+          ],
+          [
+            {"q": "With the drawer cable connected, what works through the dock and what does not?",
+             "a": "The laptop charges. The keyboard and the mouse on the dock both work. It is only the two monitors. Those do nothing.",
+             "facts": [2]},
+            {"q": "Does the dock's power light come on?",
+             "a": "Yes. There is a little white light on the front, and it is on."},
+            {"q": "Do you close the laptop's lid when you dock it?",
+             "a": "Usually. I have tried it open and closed. No difference."},
+            {"q": "What do the monitors show when you dock the laptop?",
+             "a": "No Signal, both of them. Like I said in the chat.",
+             "known": true}
+          ],
+          [
+            {"q": "If you plug one monitor straight into the laptop, without the dock, does it show a picture?",
+             "a": "Let me try. The laptop has an HDMI port on the side, and one of the monitor cords fits it. All right, it is in. Yes. The monitor came right on, and I can see my desktop on it.",
+             "facts": [3]},
+            {"q": "Are the monitors' own power lights on?",
+             "a": "Both are on. Amber, not blue. They turn blue when they have a picture."},
+            {"q": "Have you restarted the laptop while it is docked?",
+             "a": "Twice on Monday and once today. Still No Signal."},
+            {"q": "Does the laptop sit on a docking station at your desk?",
+             "a": "Yes. The dock is how everything on my desk connects.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "What works through the dock right now, and what does not?",
+        "a": "The laptop charges, and the keyboard and the mouse on the dock work fine. The two monitors are the only things that do not.",
+        "facts": [2],
+        "rounds": [
+          [
+            {"q": "Does the keyboard on the dock ever lag or skip?",
+             "a": "No. It types like it always has."},
+            {"q": "Is the laptop's battery filling while it sits on the dock?",
+             "a": "Yes. It was at a hundred percent by ten this morning."},
+            {"q": "Is anything else plugged into the dock?",
+             "a": "No. Only the keyboard, the mouse, and the two monitors."},
+            {"q": "Do both monitors fail, or only one?",
+             "a": "Both. They both say No Signal.",
+             "known": true}
+          ],
+          [
+            {"q": "Does a monitor work when it is plugged straight into the laptop?",
+             "a": "I just tried it. The laptop has an HDMI port on the side. One monitor is plugged into it now, and it is showing my desktop.",
+             "facts": [3]},
+            {"q": "Does the laptop's own screen work while it is docked?",
+             "a": "Yes. Everything stays on the laptop's screen."},
+            {"q": "Are the monitor cords pushed all the way into the back of the dock?",
+             "a": "They look the same as always. I pushed on them and nothing moved."},
+            {"q": "Which sockets on the dock do the monitors use?",
+             "a": "The two wide ones on the back. I could not tell you what they are called."}
+          ],
+          [
+            {"q": "Has the dock been moved this week?",
+             "a": "No. It stays right where it is."},
+            {"q": "Did Windows install updates over the weekend?",
+             "a": "The laptop was shut down in my bag all weekend."},
+            {"q": "Does the dock feel warm?",
+             "a": "A little. It always has."},
+            {"q": "Did the monitors work through the dock last week?",
+             "a": "Yes. They worked fine last week.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "What do the monitors themselves show?",
+        "a": "Both say No Signal in a little box, and then the screens go dark. Their power lights stay on.",
+        "known": true,
+        "rounds": [
+          [
+            {"q": "Does either monitor show a picture when it is plugged straight into the laptop?",
+             "a": "I tried that a minute ago with the HDMI port on the side of the laptop. The monitor came on and showed my desktop.",
+             "facts": [3]},
+            {"q": "What color are the monitors' power lights?",
+             "a": "Amber. They turn blue when there is a picture."},
+            {"q": "Do the monitors show their own menu when you press their buttons?",
+             "a": "Yes. The menu comes up, and it looks sharp."},
+            {"q": "Are both monitors the same model?",
+             "a": "Yes. They were bought as a pair."}
+          ],
+          [
+            {"q": "Which input is each monitor set to?",
+             "a": "I have never changed it. I would not know where to look."},
+            {"q": "Do the monitors go dark right away or after a while?",
+             "a": "After a few seconds. They say No Signal, and then they go to sleep."},
+            {"q": "Are the monitors plugged into a power strip?",
+             "a": "Into the strip under my desk. Their lights are on."},
+            {"q": "How old are the monitors?",
+             "a": "About two years. They came with the dock."}
+          ],
+          [
+            {"q": "Have the monitors ever done this before?",
+             "a": "Never. Not until Monday."},
+            {"q": "Is anything else plugged into the monitors?",
+             "a": "No. Only the cords that go to the dock, and their power cords."},
+            {"q": "Did anyone adjust the monitors last week?",
+             "a": "No. The cleaners dust them. That is all."},
+            {"q": "Did this start on Monday?",
+             "a": "Monday morning, yes.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "Does your laptop's USB-C port support DisplayPort Alt Mode?",
+        "a": "I have no idea what that means.",
+        "rounds": [
+          [
+            {"q": "Is the dock a Thunderbolt dock or a plain USB-C dock?",
+             "a": "It is the one the office gave me. That is all I know."},
+            {"q": "Did you plug something in the wrong way?",
+             "a": "The plugs fit either way up. I do not see how I could."},
+            {"q": "What is the dock's firmware version?",
+             "a": "I would not know where to find that."},
+            {"q": "Is the laptop sending the picture at sixty hertz?",
+             "a": "I do not know what that is."}
+          ],
+          [
+            {"q": "Have you updated the graphics driver?",
+             "a": "I do not know how to do that."},
+            {"q": "Did you break one of the monitors?",
+             "a": "No. Nobody has touched them."},
+            {"q": "Is multi-stream transport enabled on the dock?",
+             "a": "You are using words I do not know."},
+            {"q": "How many watts does the dock deliver to the laptop?",
+             "a": "I could not tell you."}
+          ],
+          [
+            {"q": "Which graphics chip is in the laptop?",
+             "a": "I have never looked."},
+            {"q": "Why did you not report this on Monday?",
+             "a": "I hoped it would start working again by itself. It did not."},
+            {"q": "Are the monitors daisy-chained?",
+             "a": "I could not say."},
+            {"q": "What resolution and refresh rate are the monitors set to?",
+             "a": "Whatever they were set to when they were put on my desk."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The cable between the dock and the laptop does not carry video",
+      "true": true,
+      "tests": [
+        {"text": "Connect the dock to the laptop with a USB-C cable that is rated for video",
+         "outcome": "confirmed",
+         "result": "You took a USB-C cable from the help desk kit, one sold as rated for video, and connected the dock to the laptop with it. Both monitors lit within three seconds, and Windows played its connection sound. Display settings showed three screens, numbered 1, 2, and 3. You put the thin white cable back. Both monitors returned to No Signal, and Display settings showed one screen."},
+        {"text": "Restart the laptop while it is docked",
+         "outcome": "inconclusive",
+         "result": "The laptop restarted on the dock and reached the sign-in screen on its own display. Both monitors showed No Signal and then went dark. The laptop's battery icon showed that it was charging."},
+        {"text": "Look the cable between the dock and the laptop over for damage",
+         "outcome": "inconclusive",
+         "result": "The thin white cable had no kinks, cuts, or flattened spots along its length. Both plugs were straight and clean, and each clicked firmly into its port."}
+      ]
+    },
+    {
+      "text": "The docking station has failed",
+      "tests": [
+        {"text": "Dock a coworker's laptop using that laptop's own cable",
+         "outcome": "ruled_out",
+         "result": "A coworker's laptop, connected to this dock by the cable from the coworker's own desk, lit both monitors within three seconds. The keyboard and the mouse on the dock worked on it as well."},
+        {"text": "Read the status light on the dock and try each of its USB ports",
+         "outcome": "ruled_out",
+         "result": "The dock's front light was steady white. A flash drive opened on the laptop from each of the dock's USB ports, and the laptop's battery icon showed that it was charging through the dock."},
+        {"text": "Read how Windows lists the dock's devices in Device Manager",
+         "outcome": "ruled_out",
+         "result": "Device Manager listed the dock's USB hub, its network adapter, and its audio device, with no warning icon on any of them. Each status box read: This device is working properly."}
+      ]
+    },
+    {
+      "text": "The display driver is faulty",
+      "tests": [
+        {"text": "Plug one monitor straight into the laptop's HDMI port and check Device Manager",
+         "outcome": "ruled_out",
+         "result": "With one monitor on the laptop's HDMI port, the monitor showed the Windows desktop at once. Device Manager listed the display adapter with no warning icon, and its status box read: This device is working properly."},
+        {"text": "Read the display adapter's driver details in Device Manager",
+         "outcome": "ruled_out",
+         "result": "The display adapter's driver was four months old and named the laptop's maker as its provider. Windows Update listed no newer display driver."},
+        {"text": "Play a full-screen video on the laptop's own display",
+         "outcome": "ruled_out",
+         "result": "A full-screen video played on the laptop's own display for two minutes. The picture was smooth, with no flicker, no stray colors, and no error box."}
+      ]
+    },
+    {
+      "text": "The monitors are set to the wrong input",
+      "tests": [
+        {"text": "Step through the input menu on each monitor",
+         "outcome": "ruled_out",
+         "result": "Each monitor's menu listed two inputs, HDMI and DisplayPort, with HDMI selected. The cords from the dock were in the HDMI sockets. Switching each monitor to DisplayPort and back brought up the same No Signal box."},
+        {"text": "Run each monitor's automatic input search",
+         "outcome": "ruled_out",
+         "result": "Each monitor searched its inputs for about five seconds and then showed: No Signal. Neither one stopped on any input."},
+        {"text": "Follow each monitor's cord from the monitor to the dock",
+         "outcome": "ruled_out",
+         "result": "Each monitor had one video cord in its HDMI socket, and each of those cords ran to a socket marked HDMI on the back of the dock. Both ends of both cords were fully seated."}
+      ]
+    },
+    {
+      "text": "The laptop's USB-C port is damaged",
+      "tests": [
+        {"text": "Inspect the port and test it with a coworker's dock and cable",
+         "outcome": "ruled_out",
+         "result": "Under a flashlight the port's center tab was straight and its contacts were clean. Connected to a coworker's dock by that dock's own cable, the customer's laptop lit both of the coworker's monitors within three seconds."},
+        {"text": "Move the plug gently in the port and watch the charging icon",
+         "outcome": "ruled_out",
+         "result": "You moved the plug gently in the port for a minute. The charging icon stayed on, and the keyboard on the dock kept typing without a break."},
+        {"text": "Connect the customer's dock to the laptop's second USB-C port",
+         "outcome": "ruled_out",
+         "result": "With the dock moved to the USB-C port on the other side of the laptop, the laptop charged and the dock's keyboard and mouse worked. Both monitors showed No Signal."}
+      ]
+    },
+    {
+      "text": "Windows is set to show the laptop screen only",
+      "tests": [
+        {"text": "Press Windows + P and read the projection choice",
+         "outcome": "ruled_out",
+         "result": "The projection panel opened with its four choices. Extend was the one highlighted."},
+        {"text": "Open Display settings and press Detect",
+         "outcome": "ruled_out",
+         "result": "Display settings showed a single screen, numbered 1. After you pressed Detect, a message reported that no other display was found."},
+        {"text": "Choose Duplicate, then Extend again, in the projection panel",
+         "outcome": "ruled_out",
+         "result": "You chose Duplicate and then Extend. The laptop's screen blinked once each time. Both monitors stayed on No Signal."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Replace the cable between the dock and the laptop", "correct": true, "tool": 3, "part": 0},
+    {"text": "Replace the docking station", "tool": 3, "part": 1},
+    {"text": "Reinstall the display driver", "tool": 1, "part": 3},
+    {"text": "Replace the monitors' video cables", "tool": 3, "part": 2},
+    {"text": "Change the Windows display settings", "tool": 3, "part": 3}
+  ],
+  "tools": [
+    "Phillips screwdriver and ESD wrist strap",
+    "Driver installer from the laptop maker",
+    "Cable tester",
+    "None needed"
+  ],
+  "parts": [
+    "USB-C cable rated for video",
+    "USB-C docking station",
+    "HDMI cables",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Tag the replacement and ask that it always stay attached to the dock.",
+     "best": true},
+    {"text": "Tell the customer to restart the laptop every time she docks it.", "fits": [0, 4]},
+    {"text": "Have the customer use one monitor only, plugged straight into the laptop.", "fits": [0, 3]},
+    {"text": "Order a second docking station for the customer to keep at home.", "fits": [0, 1]},
+    {"text": "Update the display driver every week so the monitors keep working.", "fits": [0, 2]},
+    {"text": "Ask the customer to leave the laptop on the dock and stop taking it home.", "fits": [0, 1]},
+    {"text": "Replace the docking stations at the other desks before they fail too.", "fits": [1]},
+    {"text": "Set Windows to install every driver update without asking.", "fits": [2]},
+    {"text": "Keep a box of spare monitor cords in the supply closet.", "fits": [3]},
+    {"text": "Write the display settings on a card and tape it to the monitor.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "You asked what was different since last week, even something small, and the small thing mattered most: the cable between the dock and the laptop had been swapped on Monday. Then you asked where the replacement came from, what still works through the dock, and whether a monitor works when the dock is taken out of the path. Section 1.C.1 teaches the question about changes as the most useful one in troubleshooting, and customers often do not count a swapped cable as a change. The menus also offered questions the ticket had already answered. She had told you that both monitors say No Signal and that everything worked last week, and the ticket describes the dock. Asking again uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. With a USB-C cable rated for video in place, both monitors lit and Windows found all three screens. With the thin white cable back, they went dark again. Section 2.5 lists video over USB-C among the video connections, and the lesson of this ticket is that the shape of a plug does not tell you what the cable carries. Some USB-C cables are built for charging and basic data only. A restart changes nothing about the cable, and a cable with no visible damage can still be the wrong kind. Neither test asks what the cable is able to carry.",
+    "solution": "Replacing the cable between the dock and the laptop with one rated for video restores both monitors. Section 6.5 teaches the habit behind it in its table of display symptoms: swap the cable first, since it is the cheapest variable and the most common cause. The dock drove a coworker's laptop, the display adapter showed a picture over HDMI, the monitors were on the right input, and Windows was already set to Extend, so the other four repairs had nothing to fix.",
+    "tools": "A cable is swapped by hand, so no tools are needed. Nothing is opened and nothing is installed. A cable tester checks network cable, and it has no part in this repair.",
+    "parts": "The part is a USB-C cable rated for video, the kind the dock shipped with. Look for the rating on the package or the symbol on the plug, since two USB-C cables can look alike and carry very different things.",
+    "recommendation": "This fault began when the dock's own cable left the desk. A tag on the replacement, and a request that it stay attached to the dock, keeps the right cable where the dock needs it and stops a look-alike from taking its place. The other choices add a chore that changes nothing, give up half of the customer's screen space, or spend money on equipment that was working."
+  }
+}

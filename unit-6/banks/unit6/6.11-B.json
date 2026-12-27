@@ -1,0 +1,327 @@
+{
+  "format": "cpcc-ticket-sim-1",
+  "id": "6B",
+  "unit": 6,
+  "level": "High",
+  "title": "No Bootable Device",
+  "ticket_number": "46655",
+  "draws_on": "Section 6.5 and Section 1.5",
+  "customer_name": "Greg",
+  "scenario": [
+    ["Opened", "Monday, 7:40 AM"],
+    ["Status", "Open. Assigned to you."],
+    ["Priority", "High"],
+    ["Category as logged", "Windows: will not start, reinstall requested"],
+    ["Customer", "Greg Hollis, parts counter manager"],
+    ["Business", "Auto repair shop, nine employees"],
+    ["Device", "Desktop tower with a SATA solid-state drive, about four years old"],
+    ["Operating system", "Windows 11 Pro"],
+    ["Connection", "Wired Ethernet"],
+    ["Reported by", "Phone"],
+    ["Work on record", "None"]
+  ],
+  "complaint_via": "Greg Hollis, by phone",
+  "complaint": "My computer will not start Windows. Black screen, white letters, says no bootable device. It put on Windows updates Thursday night, so I figure the update wrecked it. All my parts orders are on there.",
+  "facts": [
+    "After Thursday night's update, the PC started normally on Friday and ran all morning.",
+    "On Friday afternoon the tower was carried to a new spot with its cords still attached, and it was knocked hard against the counter.",
+    "The PC was switched off on Friday after lunch. The first power-on after that, on Saturday morning, was the first failure.",
+    "The message appears right after the maker's logo, before any Windows logo."
+  ],
+  "leak_terms": ["cable", "cables", "data cable", "loose", "loosened", "reseat", "reseated", "half out"],
+  "interview": {
+    "pass": 3,
+    "streams": [
+      {
+        "role": "best",
+        "q": "Tell me what happened with the computer between the last time it started normally and now.",
+        "a": "Not much, as I see it. It put its updates on Thursday night. Friday morning it started right up and I ran it all morning, same as any day. The next time I turned it on was Saturday, to catch up on orders, and all I got was the black screen.",
+        "facts": [0],
+        "rounds": [
+          [
+            {"q": "Was the computer touched at all on Friday afternoon?",
+             "a": "Touched? We moved it. We rearranged the whole parts counter Friday after lunch. Two of the guys picked the tower up with the cords still on it. The cords pulled tight, and it got knocked hard against the corner of the counter.",
+             "facts": [1]},
+            {"q": "Did the updates on Thursday night finish?",
+             "a": "As far as I could tell. Friday morning it said the updates were installed, and everything opened like normal."},
+            {"q": "What did you work on Friday morning?",
+             "a": "Parts orders, same as always. Invoices, the supplier sites, email."},
+            {"q": "Did Windows put on updates Thursday night?",
+             "a": "Thursday night, yes. That is what I told the person who answered the phone.",
+             "known": true}
+          ],
+          [
+            {"q": "When was the computer last switched off, and when was it next switched on?",
+             "a": "It went off Friday right after lunch. Saturday morning was the first time anybody pressed the power button after that, and it came up with the black screen.",
+             "facts": [2]},
+            {"q": "Have you tried starting it more than once?",
+             "a": "Five or six times. Same white letters every time."},
+            {"q": "Is there a backup of the parts orders anywhere?",
+             "a": "No. I keep meaning to set one up."},
+            {"q": "Are your parts orders stored on that computer?",
+             "a": "All of them. That is what has me worried.",
+             "known": true}
+          ],
+          [
+            {"q": "From the moment you press the power button, what appears on the screen, in order?",
+             "a": "The computer maker's logo for a second or two. Then the black screen with the white letters. I never get the Windows logo or the little spinning dots.",
+             "facts": [3]},
+            {"q": "Is anything plugged into the front of the tower?",
+             "a": "My USB stick. It has the shop's price sheets on it. It has sat in that front port for a year."},
+            {"q": "Do the fans and the lights come on when you press the power button?",
+             "a": "Yes. The fan spins up and the light on the front comes on, same as always."},
+            {"q": "What does the message on the black screen say?",
+             "a": "No bootable device. White letters, like I said.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "What exactly does the screen say, word for word?",
+        "a": "White letters on a black screen. It says: No bootable device found. Press any key to restart. That is all of it.",
+        "known": true,
+        "rounds": [
+          [
+            {"q": "Does the Windows logo appear at any point before that message?",
+             "a": "No. I get the computer maker's logo for a second, and then the white letters. Windows never shows up at all.",
+             "facts": [3]},
+            {"q": "Does pressing a key do anything?",
+             "a": "The screen blinks and the same message comes back."},
+            {"q": "Is there a beep when it starts?",
+             "a": "One short beep, the same as it has always made."},
+            {"q": "Are there any other words or numbers on the screen?",
+             "a": "No. Just those two lines."}
+          ],
+          [
+            {"q": "When did you first see this message?",
+             "a": "Saturday morning. The computer had been switched off since Friday right after lunch, and Saturday was the first time anybody turned it on after that.",
+             "facts": [2]},
+            {"q": "Does the message come up fast or after a long wait?",
+             "a": "Fast. A few seconds after I press the button."},
+            {"q": "Has this computer ever shown that message before?",
+             "a": "Never. Four years and not one problem."},
+            {"q": "Is the screen black with white letters?",
+             "a": "Black with white letters. That is it.",
+             "known": true}
+          ],
+          [
+            {"q": "Does the monitor show the maker's logo clearly?",
+             "a": "Clear as ever. The monitor is fine."},
+            {"q": "Do the lights on the keyboard flash when the computer starts?",
+             "a": "They flash once, like always."},
+            {"q": "Have you left it switched on while it shows that message?",
+             "a": "For a while on Saturday. It just sat there."},
+            {"q": "Do you want Windows reinstalled?",
+             "a": "If that is what it takes. That is what I asked for when I called.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "partial",
+        "q": "Is anything plugged in besides the keyboard, mouse, and monitor?",
+        "a": "The printer around back, and my USB stick in the front. The stick has the shop's price sheets on it. It is always in there.",
+        "rounds": [
+          [
+            {"q": "How long has that USB stick been plugged into the front?",
+             "a": "A year, give or take. I never take it out."},
+            {"q": "Is anything plugged in now that was not there last week?",
+             "a": "No. Same things as always."},
+            {"q": "What is on the USB stick?",
+             "a": "Price sheets from two suppliers. Nothing else."},
+            {"q": "Is this a tower computer?",
+             "a": "Yes. A tower. It sits on the floor by the counter.",
+             "known": true}
+          ],
+          [
+            {"q": "Did the computer start normally at any time after the Thursday update?",
+             "a": "Friday morning it did. It came right up, and I used it until lunch.",
+             "facts": [0]},
+            {"q": "Is the printer turned on?",
+             "a": "It is on. It has nothing to print, but it is on."},
+            {"q": "Does the mouse light up?",
+             "a": "The red light under it is on."},
+            {"q": "Is the monitor plugged into the tower or into something else?",
+             "a": "Into the back of the tower."}
+          ],
+          [
+            {"q": "Do you have another computer at the shop?",
+             "a": "There is one in the office. The owner uses it for the books."},
+            {"q": "Is the tower plugged into a power strip?",
+             "a": "A strip under the counter. Everything else on it is working."},
+            {"q": "Does the USB stick have a light on it?",
+             "a": "It blinks once when the computer starts."},
+            {"q": "Did the trouble follow a Windows update?",
+             "a": "That is how I see it. The updates went on Thursday night.",
+             "known": true}
+          ]
+        ]
+      },
+      {
+        "role": "dead",
+        "q": "Is that drive GPT or MBR?",
+        "a": "I sell brake pads.",
+        "rounds": [
+          [
+            {"q": "Is Secure Boot enabled?",
+             "a": "I do not know what that is."},
+            {"q": "Did you turn it off while the updates were still running?",
+             "a": "No. I let it finish. I always do."},
+            {"q": "Can you boot to the recovery environment and open a command prompt?",
+             "a": "I would not know how to start."},
+            {"q": "Is the firmware in UEFI mode or legacy mode?",
+             "a": "You are asking the wrong man."}
+          ],
+          [
+            {"q": "What is the model number of the solid-state drive?",
+             "a": "I have never seen the inside of that computer."},
+            {"q": "Did somebody delete the boot files?",
+             "a": "Nobody here would know how."},
+            {"q": "Is the boot partition marked active?",
+             "a": "I do not know what that means."},
+            {"q": "Which build of Windows 11 is installed?",
+             "a": "The one that came on it. That is all I know."}
+          ],
+          [
+            {"q": "Have you run a disk check from the command line?",
+             "a": "No. I do not know how."},
+            {"q": "Why do you not have a backup?",
+             "a": "Nobody ever showed me how to make one."},
+            {"q": "What does the SMART data on the drive say?",
+             "a": "I could not tell you."},
+            {"q": "Is the drive on the first SATA port?",
+             "a": "I have no idea what port it is on."}
+          ]
+        ]
+      }
+    ]
+  },
+  "theories": [
+    {
+      "text": "The drive's data cable came loose when the PC was moved",
+      "true": true,
+      "tests": [
+        {"text": "Read the list of detected drives in firmware setup, then inspect the cable at the drive",
+         "outcome": "confirmed",
+         "result": "In firmware setup, the storage page listed every SATA port as: Not detected. The boot list held one entry, the USB stick. You shut the PC down, unplugged it, put on the ESD wrist strap, and took off the side panel. The data cable at the back of the solid-state drive was tilted, with half of its plug out of the drive's connector. The power plug beside it was fully seated. In plain words, the PC's own startup program could not see any internal drive, and the cable that carries the drive's data was not fully plugged in."},
+        {"text": "Remove the USB stick and restart the PC",
+         "outcome": "inconclusive",
+         "result": "You pulled the USB stick from the front port and pressed the power button. The maker's logo appeared, and then the same two lines: No bootable device found. Press any key to restart."},
+        {"text": "Start the PC from a Windows installation USB drive and run Startup Repair",
+         "outcome": "inconclusive",
+         "result": "The PC started from the Windows installation USB drive. Startup Repair searched for about a minute and then reported that it could not find a Windows installation on this PC."}
+      ]
+    },
+    {
+      "text": "The Windows update damaged the startup files",
+      "tests": [
+        {"text": "Check whether firmware setup detects the drive at all",
+         "outcome": "ruled_out",
+         "result": "In firmware setup, the storage page showed no drive on any internal port. Each of its lines read: Not detected."},
+        {"text": "Ask a second person how the PC ran on Friday morning",
+         "outcome": "ruled_out",
+         "result": "The shop owner stated that the PC started normally on Friday morning and ran for about five hours. He watched the customer place three parts orders from it before lunch."},
+        {"text": "Start from a Windows installation USB drive and look for the Windows drive",
+         "outcome": "ruled_out",
+         "result": "The PC started from the Windows installation USB drive. On the screen that asks where to install Windows, the list of drives was empty."}
+      ]
+    },
+    {
+      "text": "The boot order now puts the USB stick first",
+      "tests": [
+        {"text": "Remove the USB stick and read the boot order in firmware setup",
+         "outcome": "ruled_out",
+         "result": "With the USB stick removed, the boot order page in firmware setup listed no devices at all. The line where the internal drive is normally named was blank."},
+        {"text": "Start the PC with the USB stick removed",
+         "outcome": "ruled_out",
+         "result": "With the USB stick out of the front port, the PC showed the maker's logo and then the same message: No bootable device found."},
+        {"text": "Open the one-time boot menu at power-on and read its choices",
+         "outcome": "ruled_out",
+         "result": "With the USB stick back in the front port, the one-time boot menu offered a single choice: USB storage device. No internal drive appeared on the menu."}
+      ]
+    },
+    {
+      "text": "The solid-state drive has failed",
+      "tests": [
+        {"text": "Connect the drive to the help desk's bench PC",
+         "outcome": "ruled_out",
+         "result": "You moved the solid-state drive to the help desk's bench PC. Its firmware listed the drive by model and size within a second of power-on. Windows on the bench PC then showed the drive's folders, among them one named Parts Orders."},
+        {"text": "Run the drive maker's diagnostic on the drive from the bench PC",
+         "outcome": "ruled_out",
+         "result": "On the bench PC, the drive maker's diagnostic read the whole drive in about six minutes. Its result line read: Passed. Health 96 percent."},
+        {"text": "Copy the customer's order files from the drive to the bench PC",
+         "outcome": "ruled_out",
+         "result": "On the bench PC, all 2,318 files in the Parts Orders folder copied to a backup folder without an error. A spreadsheet last saved on Friday morning opened and showed its figures."}
+      ]
+    },
+    {
+      "text": "The power supply is not powering the drive",
+      "tests": [
+        {"text": "Test the drive's power lead with a power supply tester",
+         "outcome": "ruled_out",
+         "result": "You unplugged the power lead from the drive and connected it to the power supply tester. The tester lit its lights for 3.3 volts, 5 volts, and 12 volts."},
+        {"text": "Watch the fans and the front light at power-on",
+         "outcome": "ruled_out",
+         "result": "At power-on the case fan, the processor fan, and the power supply fan all spun up at once. The front light came on steady and stayed on."},
+        {"text": "Read the voltages on the hardware monitor page in firmware setup",
+         "outcome": "ruled_out",
+         "result": "The hardware monitor page in firmware setup showed 3.31 volts, 5.04 volts, and 12.10 volts. Each reading had the word OK beside it."}
+      ]
+    },
+    {
+      "text": "Firmware settings reset to defaults",
+      "tests": [
+        {"text": "Read the date and time in firmware setup",
+         "outcome": "ruled_out",
+         "result": "The clock in firmware setup showed the correct day and the correct time, to the minute, when you held your phone beside it."},
+        {"text": "Read the boot mode and the fan setting in firmware setup",
+         "outcome": "ruled_out",
+         "result": "The boot mode read UEFI and Secure Boot read Enabled. The fan control line read Quiet, a choice that is not the factory setting on this model."},
+        {"text": "Watch the screen from power-on for a message about settings",
+         "outcome": "ruled_out",
+         "result": "At power-on the screen went from the maker's logo straight to the two-line message. No line about the clock, about settings, or about pressing F1 appeared in between."}
+      ]
+    }
+  ],
+  "solutions": [
+    {"text": "Reconnect the drive's data cable", "correct": true, "tool": 0, "part": 3},
+    {"text": "Reinstall Windows", "tool": 1, "part": 3},
+    {"text": "Replace the solid-state drive", "tool": 0, "part": 0},
+    {"text": "Change the boot order", "tool": 3, "part": 3},
+    {"text": "Replace the power supply", "tool": 0, "part": 1}
+  ],
+  "tools": [
+    "Phillips screwdriver and ESD wrist strap",
+    "Windows installation USB drive",
+    "Power supply tester",
+    "Firmware (UEFI) setup"
+  ],
+  "parts": [
+    "SATA solid-state drive",
+    "ATX power supply",
+    "CMOS battery",
+    "None needed"
+  ],
+  "recommendations": [
+    {"text": "Advise shutting the PC down and unplugging it before anyone moves it again.",
+     "best": true},
+    {"text": "Remove last week's Windows updates and turn automatic updating off permanently.", "fits": [0, 1]},
+    {"text": "Tell the customer to unplug every USB device before each startup of the PC.", "fits": [0, 3]},
+    {"text": "Reinstall Windows anyway, so that the PC starts over with a clean set of files.", "fits": [0, 1]},
+    {"text": "Replace the solid-state drive every year so that it never has a chance to wear out.", "fits": [0, 2]},
+    {"text": "Leave the side panel off from now on so that the inside of the PC is easy to reach.", "fits": [0, 4]},
+    {"text": "Keep a Windows installation USB drive taped inside the parts counter.", "fits": [1]},
+    {"text": "Buy a second solid-state drive now and keep it in a drawer as a spare.", "fits": [2]},
+    {"text": "Write the boot order on a card and tape it to the top of the tower.", "fits": [3]},
+    {"text": "Plug the tower into its own wall outlet, away from the other equipment.", "fits": [4]}
+  ],
+  "feedback": {
+    "interview": "The customer named a cause, the Windows update, and you asked for the whole story instead. That showed the PC had run normally for a full morning after the update. Your follow-ups then found what really happened on Friday afternoon, when the PC was next switched on, and how far it gets before the message appears. Section 6.5 teaches this under identifying the problem: almost nothing breaks on its own, so ask what moved, what updated, and what was unplugged, and put the events in order. The menus also offered questions the ticket had already answered. He had told you about the Thursday update, what the black screen says, and that his parts orders are on the PC. Asking again uses one of your four questions and tells you nothing new.",
+    "theory": "You were right to record this theory as confirmed. Firmware setup listed no internal drive at all, and the drive's data cable was sitting half out of its connector. Section 6.5 gives the first move for a system that will not boot from the expected drive: check whether firmware sees the drive at all, and if it does not, the problem is physical or firmware, not the operating system. That one reading rules out the Windows update, which cannot hide a drive from firmware. Removing the USB stick rules out only the stick. Startup Repair finding no Windows installation fits a failed drive, a cable that has come off, and damaged files alike, so it cannot tell them apart.",
+    "solution": "Pushing the data cable fully back into the drive is the whole repair, and firmware lists the drive again at the next power-on. The drive itself was healthy and held every file, the power lead was live, the boot order had nothing to choose from, and the firmware settings were intact. Reinstalling Windows would have been the costly mistake. The PC could not see the drive to install to, and once it could, a reinstall would have put the only copy of the parts orders at risk. Section 6.5 calls that out under Back Up First.",
+    "tools": "The side panel has to come off, so the repair needs a Phillips screwdriver, and any work inside a PC calls for an ESD wrist strap. The PC is shut down and unplugged before the panel is opened. Nothing is installed and no setting is changed.",
+    "parts": "Nothing is replaced. The drive, the power supply, and the firmware were all sound. The fault was one plug that was not all the way in.",
+    "recommendation": "The move made this fault. The tower was carried with its cords still attached, the cords pulled tight, and it was knocked hard. A PC that is shut down and unplugged first can be lifted and set down with nothing pulling on it, and that one habit prevents the next knock. The other choices blame an update that did no harm, add steps to every startup, replace a healthy drive, or leave the inside of the PC open to the dust of a repair shop."
+  }
+}

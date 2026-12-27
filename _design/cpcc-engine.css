@@ -47,3 +47,153 @@
 @media print {
     .confidence-row, .assessment-controls { display: none; }
 }
+
+/* ==========================================================================
+   D3 (11/29/2026) — the ticket simulator, cpcc-ticket-sim.js
+
+   A simulated ticket is built from classes that already exist in
+   cpcc-course-design.css: .ticket-card, .ticket-band, .table-container,
+   .field-label, .field-input, .quiz-btn, .question-number, .callout,
+   .assessment-controls, .btn-grade, .btn-reset. The rules below cover only
+   what those classes do not: the seven numbered sections, the conversation,
+   the attempt log, a confirmed choice, and the list of recommendations.
+   Every value is a token, as above.
+   ========================================================================== */
+.cpcc-ticket-sim [hidden] { display: none !important; }
+
+.ticket-sim-step {
+    margin-top: var(--space-xl);
+    padding-top: var(--space-lg);
+    border-top: 2px solid var(--neutral-300);
+}
+.ticket-body > .ticket-sim-step:first-child { margin-top: 0; padding-top: 0; border-top: none; }
+.ticket-sim-step.is-locked > h3 { color: var(--neutral-500); }
+.ticket-sim-note { color: var(--neutral-500); }
+
+/* 2 Customer Complaint */
+.ticket-sim-quote {
+    background: var(--neutral-100);
+    border-left: 4px solid var(--primary-main);
+    border-radius: var(--radius-sm);
+    padding: var(--space-md) var(--space-lg);
+    margin: var(--space-md) 0 var(--space-sm);
+}
+.ticket-sim-quote p { margin-bottom: 0; }
+
+/* 3 the conversation: the technician on the right, the customer on the left */
+.ticket-sim-log p {
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-md);
+    margin: 0 0 var(--space-sm);
+}
+.ticket-sim-log .ticket-sim-you { background: var(--primary-pale); margin-left: var(--space-2xl); }
+.ticket-sim-log .ticket-sim-them {
+    background: var(--neutral-100);
+    border: 1px solid var(--neutral-300);
+    margin-right: var(--space-2xl);
+    margin-bottom: var(--space-md);
+}
+.ticket-sim-who {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* a menu, the full text of the highlighted choice, and its button */
+.ticket-sim-form { margin: var(--space-md) 0; }
+.ticket-sim-form .field-input { margin-bottom: var(--space-sm); }
+.ticket-sim-preview {
+    font-size: 0.95rem;
+    margin: 0 0 var(--space-sm);
+    padding-left: var(--space-md);
+    border-left: 3px solid var(--neutral-300);
+}
+.ticket-sim-msg { font-weight: 600; margin: var(--space-sm) 0 0; }
+.ticket-sim-msg:empty { display: none; }
+
+/* a confirmed choice */
+.ticket-sim-chosen {
+    background: var(--neutral-100);
+    border: 1px solid var(--neutral-300);
+    border-radius: var(--radius-md);
+    padding: var(--space-sm) var(--space-md);
+    margin: var(--space-sm) 0;
+}
+
+/* 4 one theory attempt */
+.ticket-sim-attempt {
+    background: var(--white);
+    border: 1px solid var(--neutral-300);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    padding: var(--space-md) var(--space-lg);
+    margin: var(--space-md) 0;
+}
+.ticket-sim-attempt p { margin-bottom: var(--space-sm); }
+.ticket-sim-attempt p:last-child { margin-bottom: 0; }
+
+/* 6 the five recommendations */
+.ticket-sim-radio { border: none; margin: var(--space-md) 0; }
+.ticket-sim-radio label {
+    display: flex;
+    gap: var(--space-sm);
+    align-items: flex-start;
+    padding: var(--space-sm) var(--space-md);
+    margin-bottom: var(--space-sm);
+    border: 2px solid var(--neutral-300);
+    border-radius: var(--radius-sm);
+    background: var(--white);
+    cursor: pointer;
+}
+.ticket-sim-radio label:hover { border-color: var(--primary-main); }
+.ticket-sim-radio label.is-picked { border-color: var(--primary-dark); background: var(--primary-pale); }
+.ticket-sim-radio input { flex: none; margin-top: 0.45em; }
+
+/* 7 the marks */
+.ticket-sim-results { margin-top: var(--space-xl); }
+.ticket-sim-outcome {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.25rem;
+    margin-bottom: var(--space-xs);
+}
+
+/* a focus ring that does not depend on color alone */
+.cpcc-ticket-sim select:focus-visible,
+.cpcc-ticket-sim button:focus-visible,
+.cpcc-ticket-sim input:focus-visible,
+.cpcc-ticket-sim [tabindex="-1"]:focus-visible {
+    outline: 3px solid var(--primary-dark);
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    .ticket-sim-log .ticket-sim-you { margin-left: var(--space-md); }
+    .ticket-sim-log .ticket-sim-them { margin-right: var(--space-md); }
+    .cpcc-ticket-sim th, .cpcc-ticket-sim td { padding: var(--space-sm) var(--space-md); }
+}
+@media print {
+    .cpcc-ticket-sim .ticket-sim-form, .cpcc-ticket-sim .ticket-sim-radio, .cpcc-ticket-sim [data-sim-action] { display: none; }
+}
+
+/* ==========================================================================
+   D4 (12/26/2026) — two display corrections for the quiz engine, cpcc-quiz-engine.js
+   1 A bold label on the dark results panel took the page's black text color
+     (strong { color: var(--text-black) }) and could not be read against
+     --primary-dark. Bold and italic text there now take the panel's own color.
+   2 On a narrow screen the "How sure are you?" row could not wrap. Its label
+     broke one word to a line and the last button ran past the question card.
+     The row now wraps, and on a phone the label sits on its own line above
+     the three buttons.
+   No rule in cpcc-course-design.css is changed, and no new color is introduced.
+   ========================================================================== */
+.results-summary strong, .results-summary em { color: inherit; }
+
+.confidence-row { flex-wrap: wrap; }
+.confidence-label { white-space: nowrap; }
+@media (max-width: 600px) {
+    .confidence-label { flex: 1 0 100%; }
+}
